@@ -126,7 +126,16 @@ async function render(l, dir, trackIdx = 0) {
 
 async function upload(file, cap, ig) {
   const { api, ready } = ig;
-  const c = await api("POST", ig.igId + "/media", { media_type: "REELS", upload_type: "resumable", caption: cap, share_to_feed: "true" }, ig.token);
+  // Trial reels (permintaan pemilik 29 Nov 2026): Reel tayang dulu ke non-pengikut; dibagikan ke pengikut otomatis bila performanya bagus
+  // (graduation_strategy SS_PERFORMANCE). Matikan dengan env IG_TRIAL=off, atau IG_TRIAL=MANUAL untuk dibagikan manual dari aplikasi.
+  const tmode = (process.env.IG_TRIAL || "SS_PERFORMANCE").toUpperCase();
+  const base = { media_type: "REELS", upload_type: "resumable", caption: cap, share_to_feed: "true" };
+  let c, trial = tmode !== "OFF";
+  if (trial) {
+    try { c = await api("POST", ig.igId + "/media", { ...base, trial_params: JSON.stringify({ graduation_strategy: tmode === "MANUAL" ? "MANUAL" : "SS_PERFORMANCE" }) }, ig.token); }
+    catch (e) { console.log("Trial reel ditolak (" + e.message.slice(0, 160) + ") — diunggah sebagai Reel biasa."); trial = false; }
+  }
+  if (!c) c = await api("POST", ig.igId + "/media", base, ig.token);
   const size = fs.statSync(file).size;
   const r = await fetch(c.uri || `https://rupload.facebook.com/ig-api-upload/v23.0/${c.id}`, { method: "POST",
     headers: { Authorization: "OAuth " + ig.token, offset: "0", file_size: String(size) }, body: fs.readFileSync(file) });
@@ -139,7 +148,7 @@ async function upload(file, cap, ig) {
   const pub = await api("POST", ig.igId + "/media_publish", { creation_id: c.id }, ig.token);
   let permalink = "";
   try { permalink = (await api("GET", pub.id, { fields: "permalink" }, ig.token)).permalink || ""; } catch (e) {}
-  return { id: pub.id, permalink, at: new Date().toISOString() };
+  return { id: pub.id, permalink, at: new Date().toISOString(), ...(trial ? { trial: tmode === "MANUAL" ? "manual" : "auto" } : {}) };
 }
 
 async function main() {
