@@ -171,6 +171,11 @@ async function main() {
   if (!process.env.IG_TOKEN && !NO_IG) { console.log("Secret IG_TOKEN belum diatur — Reels dilewati."); return; }
   const igState = JSON.parse(fs.readFileSync(path.join(ROOT, "tools/ig-state.json"), "utf8"));
   const want = (process.argv.find((x) => x.startsWith("--slug=")) || "").slice(7);
+  // Maks. 1 Reel IG harian: jadwal GitHub bisa telat berjam-jam; bila Reel sudah tayang <16 jam lalu (mis. dijalankan manual), jadwal yang telat dilewati.
+  if (!NO_IG && !want) {
+    const last = Object.values(state.posted || {}).map((x) => x.at || "").sort().pop();
+    if (last && Date.now() - Date.parse(last) < 16 * 3600e3) { console.log("Reel IG terakhir tayang " + last + " (<16 jam) — dilewati agar tidak dobel."); return; }
+  }
   let live = all.filter((l) => !l.hidden && !l.sold && photosOf(l.slug).length >= 2 && (want ? l.slug === want : NO_IG || !state.posted[l.slug]));
   const igAt = (s) => (igState.posted && igState.posted[s] && igState.posted[s].at) || "9999";
   live.sort((x, y) => igAt(x.slug).localeCompare(igAt(y.slug)));
