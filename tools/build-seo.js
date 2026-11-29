@@ -399,9 +399,11 @@ ${copyScript}
   }
 
   // ---------- Halaman per area + daftar area (3 bahasa) ----------
+  const AREA_PRICE = {}, AREA_LIST = {};
   for (const L of LANGS) {
     const flags = (out[L].html.match(/<div class="langs"[\s\S]*?<\/div>/) || [""])[0];
     const list = areasFor(L);
+    AREA_LIST[L] = list;
     const common = { L, head, esc, flags, contact: out[L].contact, footer: out[L].footer, copyScript, kurs: KURS };
     {
       const file = langDir(L) + "area/index.html";
@@ -443,7 +445,7 @@ ${copyScript}
       for (const a of AR.AREAS.filter((a) => a.slug !== "kuta-selatan")) {
         const g = land.filter((x) => !used.has(x.c.slug) && AR.matches(a, x.c));
         if (!g.length) continue; g.forEach((x) => used.add(x.c.slug));
-        groups.push({ name: a.name[L], href: idAreas.some((z) => z.slug === a.slug) ? "area/" + a.slug + ".html" : "", g });
+        groups.push({ slug: a.slug, name: a.name[L], href: idAreas.some((z) => z.slug === a.slug) ? "area/" + a.slug + ".html" : "", g });
       }
       const rest = {};
       land.filter((x) => !used.has(x.c.slug)).forEach((x) => { (rest[x.c.areaKey] = rest[x.c.areaKey] || []).push(x); });
@@ -453,14 +455,17 @@ ${copyScript}
       }
       const rows = groups.map((gr) => {
         const v = gr.g.map((x) => x.v).sort((a, b) => a - b), mid = v.length >> 1;
-        return { name: gr.name, href: gr.href, n: v.length, min: v[0], max: v[v.length - 1], med: v.length % 2 ? v[mid] : (v[mid - 1] + v[mid]) / 2,
+        return { slug: gr.slug, name: gr.name, href: gr.href, n: v.length, min: v[0], max: v[v.length - 1], med: v.length % 2 ? v[mid] : (v[mid - 1] + v[mid]) / 2,
           items: gr.g.sort((a, b) => a.v - b.v).map((x) => ({ title: (out[L].cards.find((c) => c.slug === x.c.slug) || x.c).title, href: "listing/" + x.c.slug + ".html", v: x.v })) };
       }).sort((a, b) => b.n - a.n || b.med - a.med);
       const file = langDir(L) + "harga-tanah.html";
       const alts = Object.fromEntries(LANGS.map((k) => [k, url(k, "harga-tanah.html")]));
       const t = AR.PRICES[L];
       const d = new Date(Date.now() + 8 * 3600e3), date = d.toLocaleDateString({ id: "id-ID", en: "en-GB", ru: "ru-RU" }[L], { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
-      const jsonld = { "@context": "https://schema.org", "@graph": [AGENT, { "@type": "WebPage", name: t.h1, description: t.desc, url: alts[L], inLanguage: L, dateModified: d.toISOString().slice(0, 10) }] };
+      AREA_PRICE[L] = { date, rows };
+      const pfaq = AR.priceFaq(rows, L, date);
+      const jsonld = { "@context": "https://schema.org", "@graph": [AGENT, { "@type": "WebPage", name: t.h1, description: t.desc, url: alts[L], inLanguage: L, dateModified: d.toISOString().slice(0, 10) },
+        ...(pfaq.length ? [{ "@type": "FAQPage", mainEntity: pfaq.map((q) => ({ "@type": "Question", name: q[0], acceptedAnswer: { "@type": "Answer", text: q[1] } })) }] : [])] };
       let html = AR.renderPrices({ ...common, rows, date, root: rel(file, langDir(L)), i18nSrc: rel(file, "i18n.js"),
         seoBlock: seo({ L, pageUrl: alts[L], alts, desc: t.desc, ogTitle: t.h1, jsonld }) });
       html = setFlags(html, Object.fromEntries(LANGS.map((k) => [k, rel(file, langDir(k) + "harga-tanah.html")])), L);
@@ -479,8 +484,10 @@ ${copyScript}
           { "@type": "ListItem", position: 1, name: "Bali Are Property", item: url(L, "") },
           { "@type": "ListItem", position: 2, name: AR.L10N[L].eyebrow, item: url(L, "area/") },
           { "@type": "ListItem", position: 3, name: a.name[L], item: alts[L] }] }] };
+      const ap = AREA_PRICE[L] || { rows: [] }, faq = AR.areaFaq(a, L, ap.rows.find((r) => r.slug === a.slug), ap.date);
+      if (faq.length) jsonld["@graph"].push({ "@type": "FAQPage", mainEntity: faq.map((q) => ({ "@type": "Question", name: q[0], acceptedAnswer: { "@type": "Answer", text: q[1] } })) });
       const ogImg = avail.map((c) => photosOf(c.slug)[0]).find(Boolean);
-      let html = AR.renderArea({ ...common, area: a, list, root: rel(file, langDir(L)), i18nSrc: rel(file, "i18n.js"),
+      let html = AR.renderArea({ ...common, area: a, list, faq, root: rel(file, langDir(L)), i18nSrc: rel(file, "i18n.js"),
         seoBlock: seo({ L, pageUrl: alts[L], alts, desc, ogTitle: a.title[L], jsonld, image: ogImg ? BASE + ogImg : "" }) });
       html = setFlags(html, Object.fromEntries(LANGS.map((k) => [k, rel(file, langDir(k) + "area/" + a.slug + ".html")])), L);
       write(file, html);
@@ -639,7 +646,7 @@ ${copyScript}
           { "@type": "ListItem", position: 1, name: "Bali Are Property", item: url(L, "") },
           { "@type": "ListItem", position: 2, name: "News", item: url(L, "news.html") },
           { "@type": "ListItem", position: 3, name: a[L].title, item: alts[L] }] }] };
-      let html = NW.renderNewsItem({ ...common, item: a, i18nSrc: rel(file, "i18n.js"),
+      let html = NW.renderNewsItem({ ...common, item: a, areas: AREA_LIST[L] || [], i18nSrc: rel(file, "i18n.js"),
         seoBlock: seo({ L, pageUrl: alts[L], alts, desc: a[L].summary, ogTitle: a[L].title, jsonld }) });
       html = setFlags(html, Object.fromEntries(LANGS.map((k) => [k, rel(file, langDir(k) + "news/" + a.slug + ".html")])), L);
       write(file, html);

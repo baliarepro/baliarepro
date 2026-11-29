@@ -39,6 +39,9 @@ const CSS = `<style>
 .ar-hub h2{font-size:22px}
 .ar-hub p{margin:0;color:var(--muted);font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .ar-hub b{color:var(--sea);font-size:14px}
+.ar-about{padding-top:34px;display:grid;gap:12px}.ar-about h2{font-size:clamp(22px,3.4vw,28px)}.ar-about p{margin:0;max-width:72ch}
+.ar-faq{display:grid;gap:10px;margin-top:6px}.ar-faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.ar-faq summary{cursor:pointer;font-weight:700}.ar-faq details p{margin:8px 0 0;color:var(--muted)}
 .ask{background:var(--sea-soft);border-radius:20px;padding:28px 24px;margin-top:40px;display:grid;gap:10px}
 .ask h2{font-size:clamp(22px,3.4vw,30px)}
 .ask p{margin:0;color:var(--muted)}
@@ -89,12 +92,25 @@ ${copyScript}
 `;
 }
 
+const XT = {
+  id: { about: "Tentang", faq: "Pertanyaan umum", priceQ: (n) => `Berapa harga tanah per meter di ${n}?`, priceA: (n, a, b, m, d) => `Dari listing tanah yang sedang kami pasarkan (per ${d}), harga penawaran di ${n} berkisar ${a} – ${b} per m², dengan median ${m} per m². Ini harga penawaran, bukan harga transaksi atau NJOP.` },
+  en: { about: "About", faq: "Frequently asked questions", priceQ: (n) => `What is the land price per square meter in ${n}?`, priceA: (n, a, b, m, d) => `Based on the land listings we are marketing (as of ${d}), asking prices in ${n} range from ${a} to ${b} per m², with a median of ${m} per m². These are asking prices, not transaction prices or the tax value (NJOP).` },
+  ru: { about: "О районе", faq: "Частые вопросы", priceQ: (n) => `Сколько стоит земля за м² в районе ${n}?`, priceA: (n, a, b, m, d) => `По участкам, которые мы продаём (на ${d}), цены предложения в районе ${n} — от ${a} до ${b} за м², медиана ${m} за м². Это цены предложения, а не цены сделок и не кадастровая стоимость (NJOP).` }
+};
+const m2 = (v, L) => (L === "id" ? "Rp" + (v / 1e6).toLocaleString("id-ID", { maximumFractionDigits: 1 }) + " jt" : L === "en" ? "IDR " + (v / 1e6).toLocaleString("en-US", { maximumFractionDigits: 1 }) + "M" : (v / 1e6).toLocaleString("ru-RU", { maximumFractionDigits: 1 }) + " млн IDR");
+// Daftar FAQ halaman area: harga per m² (dari data listing, bila ada) + FAQ tetap di area-content.js
+function areaFaq(area, L, price, date) {
+  const out = [];
+  if (price && price.n >= 2) out.push([XT[L].priceQ(area.name[L]), XT[L].priceA(area.name[L], m2(price.min, L), m2(price.max, L), m2(price.med, L), date)]);
+  (area.faq || []).forEach((f) => f[L] && out.push(f[L]));
+  return out;
+}
 function linksBlock(list, cur, L, root, esc) {
   return `<ul class="ar-links">${list.filter((a) => a.slug !== cur).map((a) =>
     `<li><a href="${root}area/${a.slug}.html">${esc(a.name[L])}<small>${a.cards.filter((c) => !c.sold).length}</small></a></li>`).join("")}</ul>`;
 }
 
-function renderArea({ area, list, L, kurs, root, esc, ...rest }) {
+function renderArea({ area, list, L, kurs, root, esc, faq = [], ...rest }) {
   const t = L10N[L];
   const avail = area.cards.filter((c) => !c.sold), sold = area.cards.filter((c) => c.sold);
   const fixCard = (h) => h.replace(/href="listing\//g, `href="${root}listing/`).replace(/href="inquiry\.html/g, `href="${root}inquiry.html`);
@@ -116,6 +132,11 @@ ${byType.map(([k, cs]) => `  <section class="ar-type" aria-label="${esc(t.types[
 ${sold.length ? `  <section class="ar-type" aria-label="${esc(t.soldH)}">
     <h2>${esc(t.soldH)}<small>${sold.length}</small></h2>
     ${sold.map((c) => fixCard(c.cardHtml)).join("\n    ")}
+  </section>` : ""}
+${(area.more || faq.length) ? `  <section class="ar-about" aria-labelledby="h-about">
+    <h2 id="h-about">${esc(XT[L].about)} ${esc(area.name[L])}</h2>
+    ${((area.more && area.more[L]) || []).map((p) => `<p>${esc(p)}</p>`).join("\n    ")}
+    ${faq.length ? `<h3 style="margin-top:10px">${esc(XT[L].faq)}</h3><div class="ar-faq">${faq.map((q) => `<details><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join("")}</div>` : ""}
   </section>` : ""}
   <section class="ask" aria-labelledby="h-ask">
     <h2 id="h-ask">${esc(t.ask)} ${esc(area.name[L])}?</h2>
@@ -196,26 +217,57 @@ function renderSold({ cards, L, root, esc, ...rest }) {
 // ---------- Halaman "Harga tanah per m² per area" (permintaan pemilik 20 Nov 2026) ----------
 // Dari harga PENAWARAN listing tanah yang tersedia (bukan harga transaksi/NJOP). rows: [{name, href, n, min, med, max, items:[{title,href,v}]}]
 const PRICES = {
-  id: { title: "Harga Tanah per m² di Bali per Area (2026) | Bali Are Property", eyebrow: "Data harga tanah", h1: "Harga tanah per m² di Bali, per area",
+  id: { title: "Harga Tanah per Meter di Bali 2026 – Data per Area | Bali Are Property", eyebrow: "Data harga tanah", h1: "Harga tanah per meter di Bali (2026), per area",
     lead: "Kisaran harga tanah per meter persegi di Ungasan, Jimbaran, Pecatu–Uluwatu, Pandawa, Canggu, Ubud dan area lain, dihitung dari listing tanah yang sedang kami pasarkan.",
-    desc: "Kisaran harga tanah per m² di Bali per area (Ungasan, Jimbaran, Pecatu, Uluwatu, Pandawa, Canggu, Ubud) dari listing Bali Are Property. Diperbarui otomatis.",
+    desc: "Harga tanah per meter (m²) di Bali 2026 per area (Ungasan, Jimbaran, Pecatu, Uluwatu, Pandawa, Canggu, Ubud) dari listing Bali Are Property. Diperbarui otomatis.",
     upd: "Diperbarui", th: ["Area", "Listing", "Termurah", "Median", "Termahal"], per: "/m²", see: "Lihat listing", note: "Catatan: angka di atas adalah harga penawaran (asking price) listing tanah yang sedang tersedia di Bali Are Property, bukan harga transaksi atau NJOP. Harga sebenarnya sangat bergantung pada lokasi persis, lebar akses jalan, zona/ITR, view, kontur, dan legalitas. Gunakan sebagai gambaran awal, bukan penilaian (appraisal) resmi.",
     own: "Punya tanah di Bali?", ownP: "Ingin tahu kisaran harga tanah Anda atau ingin menjualnya? Konsultasi gratis dengan Bagoes — kami bandingkan dengan listing sekitar dan bantu pasarkan ke buyer lokal & internasional.", ownBtn: "Titip jual tanah", wa: "Tanya harga via WhatsApp",
     waText: "Halo Pak Bagoes, saya lihat halaman harga tanah per area di website. Saya ingin tahu kisaran harga tanah saya di ", all: "Lihat semua listing tanah", items: "listing" },
-  en: { title: "Bali Land Prices per m² by Area (2026) | Bali Are Property", eyebrow: "Land price data", h1: "Bali land prices per m², by area",
+  en: { title: "Bali Land Price per Square Meter (2026) – by Area | Bali Are Property", eyebrow: "Land price data", h1: "Bali land price per square meter (2026), by area",
     lead: "Price ranges per square metre for land in Ungasan, Jimbaran, Pecatu–Uluwatu, Pandawa, Canggu, Ubud and other areas, calculated from the land listings we are currently marketing.",
-    desc: "Bali land price ranges per m² by area (Ungasan, Jimbaran, Pecatu, Uluwatu, Pandawa, Canggu, Ubud) from Bali Are Property listings. Updated automatically.",
+    desc: "Bali land price per square meter (2026) by area (Ungasan, Jimbaran, Pecatu, Uluwatu, Pandawa, Canggu, Ubud) from Bali Are Property listings. Updated automatically.",
     upd: "Updated", th: ["Area", "Listings", "Lowest", "Median", "Highest"], per: "/m²", see: "See listings", note: "Note: the figures above are asking prices of land listings currently available at Bali Are Property, not transaction prices or the government tax value (NJOP). Actual prices depend heavily on exact location, road access width, zoning, view, slope and legal status. Use them as a first indication, not an official appraisal.",
     own: "Own land in Bali?", ownP: "Want to know what your land is worth or planning to sell? Free consultation with Bagoes — we compare it with nearby listings and market it to local and international buyers.", ownBtn: "List your land", wa: "Ask about prices on WhatsApp",
     waText: "Hello Pak Bagoes, I saw the land price by area page on your website. I'd like to know the price range for my land in ", all: "See all land listings", items: "listings" },
-  ru: { title: "Цены на землю на Бали за м² по районам (2026) | Bali Are Property", eyebrow: "Цены на землю", h1: "Цены на землю на Бали за м², по районам",
+  ru: { title: "Цена земли на Бали за м² (2026) — по районам | Bali Are Property", eyebrow: "Цены на землю", h1: "Цена земли на Бали за квадратный метр (2026), по районам",
     lead: "Диапазон цен за квадратный метр земли в Унгасане, Джимбаране, Пекату–Улувату, Пандаве, Чангу, Убуде и других районах — по участкам, которые мы сейчас продаём.",
     desc: "Цены на землю на Бали за м² по районам (Унгасан, Джимбаран, Пекату, Улувату, Пандава, Чангу, Убуд) по объектам Bali Are Property. Обновляется автоматически.",
     upd: "Обновлено", th: ["Район", "Объекты", "Мин.", "Медиана", "Макс."], per: "/м²", see: "Смотреть объекты", note: "Примечание: это цены предложения (asking price) участков, которые сейчас продаёт Bali Are Property, а не цены сделок и не кадастровая стоимость (NJOP). Реальная цена сильно зависит от точного расположения, ширины подъезда, зонирования, вида, рельефа и документов. Используйте как ориентир, а не официальную оценку.",
     own: "Есть земля на Бали?", ownP: "Хотите узнать стоимость участка или продать его? Бесплатная консультация с Багусом — сравним с соседними предложениями и предложим покупателям из Индонезии и других стран.", ownBtn: "Разместить участок", wa: "Спросить о цене в WhatsApp",
     waText: "Здравствуйте, Багус! Я посмотрел страницу цен на землю по районам. Хочу узнать стоимость моего участка в районе ", all: "Все участки", items: "объектов" }
 };
+// Ringkasan & FAQ halaman harga tanah (dihitung dari data listing; permintaan pemilik 29 Nov 2026 — SEO "harga tanah per meter di Bali")
+function priceStats(rows) {
+  const all = rows.flatMap((r) => r.items.map((i) => i.v)), big = rows.filter((r) => r.n >= 2);
+  const cheap = (big.length ? big : rows).slice().sort((a, b) => a.med - b.med)[0], dear = (big.length ? big : rows).slice().sort((a, b) => b.med - a.med)[0];
+  return { min: Math.min(...all), max: Math.max(...all), n: all.length, cheap, dear, top: rows.slice(0, 4) };
+}
+function priceSummary(rows, L) {
+  const s = priceStats(rows), f = (v) => m2(v, L) + "/m²";
+  return { id: `Ringkasnya: harga penawaran tanah di listing kami berkisar ${f(s.min)} – ${f(s.max)}. Median terendah di ${s.cheap.name} (${f(s.cheap.med)}), tertinggi di ${s.dear.name} (${f(s.dear.med)}).`,
+    en: `In short: asking prices for land in our listings range from ${f(s.min)} to ${f(s.max)}. The lowest median is in ${s.cheap.name} (${f(s.cheap.med)}), the highest in ${s.dear.name} (${f(s.dear.med)}).`,
+    ru: `Кратко: цены предложения на землю в наших объектах — от ${f(s.min)} до ${f(s.max)}. Самая низкая медиана — ${s.cheap.name} (${f(s.cheap.med)}), самая высокая — ${s.dear.name} (${f(s.dear.med)}).` }[L];
+}
+function priceFaq(rows, L, date) {
+  if (!rows.length) return [];
+  const s = priceStats(rows), f = (v) => m2(v, L) + "/m²", tops = s.top.map((r) => `${r.name} ${f(r.med)}`).join(", ");
+  return {
+    id: [[`Berapa harga tanah per meter di Bali (2026)?`, `Dari ${s.n} listing tanah yang sedang kami pasarkan (per ${date}), harga penawaran berkisar ${f(s.min)} – ${f(s.max)}. Median per area: ${tops}.`, 1],
+      [`Di area mana harga tanah paling terjangkau?`, `Dari listing kami saat ini, median terendah ada di ${s.cheap.name} (${f(s.cheap.med)}), sedangkan termahal di ${s.dear.name} (${f(s.dear.med)}).`],
+      [`1 are berapa meter persegi?`, `1 are = 100 m². Jadi harga per are dibagi 100 sama dengan harga per m² (misalnya Rp500 jt per are = Rp5 jt per m²).`],
+      [`Apakah ini sama dengan NJOP atau harga transaksi?`, `Tidak. Angka di halaman ini adalah harga penawaran (asking price) listing kami, bukan harga transaksi, NJOP, atau penilaian appraisal resmi.`]],
+    en: [[`What is the land price per square meter in Bali (2026)?`, `Across ${s.n} land listings we are currently marketing (as of ${date}), asking prices range from ${f(s.min)} to ${f(s.max)}. Median by area: ${tops}.`, 1],
+      [`Which area has the most affordable land?`, `In our current listings, the lowest median is in ${s.cheap.name} (${f(s.cheap.med)}) and the highest in ${s.dear.name} (${f(s.dear.med)}).`],
+      [`How many square meters is 1 are?`, `1 are = 100 m². So the price per are divided by 100 is the price per m² (e.g. IDR 500M per are = IDR 5M per m²).`],
+      [`Is this the same as NJOP or transaction prices?`, `No. The figures here are asking prices of our listings, not transaction prices, the tax value (NJOP) or an official appraisal.`]],
+    ru: [[`Сколько стоит земля на Бали за м² (2026)?`, `По ${s.n} участкам, которые мы сейчас продаём (на ${date}), цены предложения — от ${f(s.min)} до ${f(s.max)}. Медиана по районам: ${tops}.`, 1],
+      [`Где земля дешевле всего?`, `По нашим текущим объектам самая низкая медиана — ${s.cheap.name} (${f(s.cheap.med)}), самая высокая — ${s.dear.name} (${f(s.dear.med)}).`],
+      [`Сколько квадратных метров в 1 аре?`, `1 ар = 100 м². Цена за ар, делённая на 100, — это цена за м² (например, 500 млн IDR за ар = 5 млн IDR за м²).`],
+      [`Это кадастровая стоимость (NJOP) или цена сделки?`, `Нет. Здесь цены предложения наших объектов, а не цены сделок, не NJOP и не официальная оценка.`]]
+  }[L].map((q) => q);
+}
 const PRICE_CSS = `<style>
+.pt-sum{max-width:70ch;font-size:16px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--sand);border-radius:12px;padding:12px 14px;margin:4px 0 0}
 .pt{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
 .pt th,.pt td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 .pt thead th{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
@@ -237,6 +289,7 @@ function renderPrices({ rows, L, root, esc, date, ...rest }) {
     <h1>${esc(t.h1)}</h1>
     <p class="lead">${esc(t.lead)}</p>
     <div class="ar-stats"><span>${rows.reduce((a, r) => a + r.n, 0)} ${esc(t.items)}<small>${esc(t.upd)} ${esc(date)}</small></span></div>
+      ${rows.length ? `<p class="pt-sum">${esc(priceSummary(rows, L))}</p>` : ""}
   </header>
   <section class="ar-type">
     <div class="pt-w"><table class="pt"><thead><tr>${t.th.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>
@@ -245,6 +298,10 @@ function renderPrices({ rows, L, root, esc, date, ...rest }) {
       <td data-l="${esc(t.th[1])}">${r.n}</td><td class="n" data-l="${esc(t.th[2])}">${esc(fmt(r.min))}</td><td class="n" data-l="${esc(t.th[3])}"><b>${esc(fmt(r.med))}</b></td><td class="n" data-l="${esc(t.th[4])}">${esc(fmt(r.max))}</td></tr>`).join("\n    ")}
     </tbody></table></div>
     <p class="pt-note">${esc(t.note)}</p>
+  </section>
+  <section class="ar-about" aria-labelledby="h-pfaq">
+    <h2 id="h-pfaq">${esc(XT[L].faq)}</h2>
+    <div class="ar-faq">${priceFaq(rows, L, date).map((q) => `<details${q[2] ? " open" : ""}><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join("")}</div>
   </section>
   <section class="ask">
     <h2>${esc(t.own)}</h2>
@@ -258,4 +315,4 @@ function renderPrices({ rows, L, root, esc, date, ...rest }) {
   return shell({ L, root, esc, title: t.title, body, ...rest });
 }
 
-module.exports = { areaList, renderArea, renderAreaHub, renderSold, SOLD, renderPrices, PRICES, AREAS, matches, L10N, fmtIdr };
+module.exports = { areaFaq, priceFaq, areaList, renderArea, renderAreaHub, renderSold, SOLD, renderPrices, PRICES, AREAS, matches, L10N, fmtIdr };
