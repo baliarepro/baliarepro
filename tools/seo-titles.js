@@ -17,6 +17,11 @@ module.exports = {
     en: { t: "2-Bedroom Pool Villa for Sale 300 m from Berawa Beach, Bali", d: "Fully furnished 2BR villa, private pool, 145 m² land, 160 m² built, SHM + PBG & SLF, pink zone, ±300 m to Berawa Beach. IDR 5B (neg.) or 25-yr leasehold IDR 4.5B." },
     ru: { t: "Продажа виллы с 2 спальнями и бассейном у пляжа Берава, Бали", d: "Меблированная вилла, 2 спальни, бассейн, участок 145 м², дом 160 м², SHM + PBG и SLF, ±300 м до пляжа Берава. 5 млрд IDR (торг) или аренда 25 лет 4,5 млрд." }
   },
+  "villa-baru-2-lantai-3-kamar-private-pool-di-munggu": {
+    id: { t: "Dijual Villa Baru 3 Kamar Private Pool di Munggu, Bali", d: "Villa baru 2 lantai 3 KT 4 KM, private pool, rooftop, tanah 135 m², bangunan 150 m², SHM & PBG, semi-furnished. Freehold Rp3,1 M, sisa 1 unit. Dekat Canggu. Info via WhatsApp." },
+    en: { t: "New 3-Bedroom Pool Villa for Sale in Munggu, Bali", d: "New 2-storey villa, 3 bed, 4 bath, private pool, rooftop, 135 m² land, 150 m² built, SHM & PBG, semi-furnished. Freehold IDR 3.1B, 1 unit left. Near Canggu. Ask on WhatsApp." },
+    ru: { t: "Продажа новой виллы с 3 спальнями и бассейном, Мунггу, Бали", d: "Новая вилла в 2 этажа: 3 спальни, 4 ванные, бассейн, терраса на крыше, участок 135 м², дом 150 м², SHM и PBG. Freehold 3,1 млрд IDR, остался 1 юнит. Рядом Чангу." }
+  },
   "tanah-di-banjar-kulu-tampaksiring": {
     id: { t: "Dijual Tanah 369 m² (2 Kavling) di Tampaksiring, Gianyar Bali", d: "2 kavling 184 + 185 m² SHM di Banjar Kulu, Tampaksiring, lebar ±12 m, hadap selatan, siap bangun. Rp3,5 jt/m², total Rp1,29 M. Dekat Ubud. Info & survei via WhatsApp." },
     en: { t: "369 m² Land (2 Plots) for Sale in Tampaksiring, Gianyar, Bali", d: "Two SHM plots, 184 + 185 m², in Banjar Kulu, Tampaksiring; ±12 m frontage, south-facing, ready to build. IDR 3.5M/m², total IDR 1.29B. Near Ubud. Ask on WhatsApp." },
