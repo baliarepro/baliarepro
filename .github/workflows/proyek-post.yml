@@ -13,6 +13,9 @@ on:
         description: "Buat Reel + Facebook Reels + draft TikTok"
         type: boolean
         default: true
+  # Antrean (permintaan pemilik 29 Nov 2026): tiap hari ±14.47 WITA memposting 1 proyek dari tools/proyek-queue.json (urut, yang belum tayang di IG)
+  schedule:
+    - cron: "47 6 * * *"
 
 permissions:
   contents: write
@@ -34,7 +37,23 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Pilih proyek (input manual atau antrean)
+        id: pick
+        run: |
+          node -e '
+            const fs=require("fs"), q=fs.existsSync("tools/proyek-queue.json")?JSON.parse(fs.readFileSync("tools/proyek-queue.json","utf8")):[];
+            const st=fs.existsSync("tools/proyek-post-state.json")?JSON.parse(fs.readFileSync("tools/proyek-post-state.json","utf8")):{};
+            const done=(s)=>((st.posted||{})[s]||{}).ig;
+            const manual=process.env.IN_SLUG||"";
+            const left=q.filter((s)=>!done(s)); fs.writeFileSync("tools/proyek-queue.json",JSON.stringify(left,null,1)+"\n");
+            const slug=manual||left[0]||"", reel=manual?process.env.IN_REEL:"true";
+            fs.appendFileSync(process.env.GITHUB_OUTPUT,"slug="+slug+"\nreel="+(reel||"true")+"\n");
+            console.log(slug?"Proyek: "+slug:"Antrean kosong — tidak ada yang diposting.");'
+        env:
+          IN_SLUG: ${{ inputs.slug }}
+          IN_REEL: ${{ inputs.reel }}
       - name: Pasang Playwright, Chromium, ffmpeg
+        if: steps.pick.outputs.slug != ''
         run: |
           npm install --no-save --no-package-lock playwright
           npx playwright install --with-deps chromium
@@ -45,20 +64,23 @@ jobs:
             done
           fi
       - name: Buat gambar
-        run: node tools/proyek-post.js render "${{ inputs.slug }}"
+        if: steps.pick.outputs.slug != ''
+        run: node tools/proyek-post.js render "${{ steps.pick.outputs.slug }}"
       - name: Commit gambar & picu GitHub Pages
+        if: steps.pick.outputs.slug != ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A "img/proyek-ig/${{ inputs.slug }}"
+          git add -A "img/proyek-ig/${{ steps.pick.outputs.slug }}"
           if ! git diff --cached --quiet; then
-            git commit -m "Proyek ${{ inputs.slug }}: gambar posting"
+            git commit -m "Proyek ${{ steps.pick.outputs.slug }}: gambar posting"
             for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
             gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
           fi
       - name: Posting (Instagram, Threads, Facebook, Telegram, Story)
+        if: steps.pick.outputs.slug != ''
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -67,34 +89,34 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
-        run: node tools/proyek-post.js post "${{ inputs.slug }}"
+        run: node tools/proyek-post.js post "${{ steps.pick.outputs.slug }}"
       - name: Reel Instagram
-        if: ${{ inputs.reel }}
+        if: steps.pick.outputs.reel == 'true' && steps.pick.outputs.slug != ''
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           REEL_KEEP: /tmp/reel-out
-        run: node tools/proyek-post.js reel "${{ inputs.slug }}" || true
+        run: node tools/proyek-post.js reel "${{ steps.pick.outputs.slug }}" || true
       - name: Simpan video di website (unggah TikTok manual)
-        if: ${{ inputs.reel }}
+        if: steps.pick.outputs.reel == 'true' && steps.pick.outputs.slug != ''
         run: |
           [ -f /tmp/reel-out/reel.mp4 ] || exit 0
-          cp /tmp/reel-out/reel.mp4 "img/proyek-ig/${{ inputs.slug }}/reel.mp4"
-          node -e "const j=require('/tmp/reel-out/reel.json');require('fs').writeFileSync('img/proyek-ig/${{ inputs.slug }}/tiktok-caption.txt', j.caption.replace(/^🎥 /,''))"
+          cp /tmp/reel-out/reel.mp4 "img/proyek-ig/${{ steps.pick.outputs.slug }}/reel.mp4"
+          node -e "const j=require('/tmp/reel-out/reel.json');require('fs').writeFileSync('img/proyek-ig/${{ steps.pick.outputs.slug }}/tiktok-caption.txt', j.caption.replace(/^🎥 /,''))"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "img/proyek-ig/${{ inputs.slug }}/reel.mp4" "img/proyek-ig/${{ inputs.slug }}/tiktok-caption.txt"
+          git add "img/proyek-ig/${{ steps.pick.outputs.slug }}/reel.mp4" "img/proyek-ig/${{ steps.pick.outputs.slug }}/tiktok-caption.txt"
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Proyek ${{ inputs.slug }}: video Reel untuk TikTok manual"
+          git commit -m "Proyek ${{ steps.pick.outputs.slug }}: video Reel untuk TikTok manual"
           for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
       - name: Draft TikTok
-        if: ${{ inputs.reel }}
+        if: steps.pick.outputs.reel == 'true' && steps.pick.outputs.slug != ''
         env:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
         run: node tools/tiktok-post.js post --dir=/tmp/reel-out || true
       - name: Facebook Reels
-        if: ${{ inputs.reel }}
+        if: steps.pick.outputs.reel == 'true' && steps.pick.outputs.slug != ''
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
@@ -106,7 +128,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in tools/proyek-post-state.json tools/tiktok-state.json tools/fb-reels-state.json; do [ -f "$f" ] && git add "$f"; done
+          for f in tools/proyek-post-state.json tools/tiktok-state.json tools/fb-reels-state.json tools/proyek-queue.json; do [ -f "$f" ] && git add "$f"; done
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Proyek ${{ inputs.slug }}: status posting"
+          git commit -m "Proyek ${{ steps.pick.outputs.slug }}: status posting"
           for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
