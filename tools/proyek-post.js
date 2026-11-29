@@ -23,30 +23,47 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const now = () => new Date().toISOString();
 const loadState = () => { const s = fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, "utf8")) : {}; s.posted = s.posted || {}; s.errors = s.errors || {}; return s; };
 
+// Varian "<slug>-villa" (permintaan pemilik 29 Nov 2026): posting terpisah khusus villa untuk proyek villa + apartemen
+// (harga mulai villa, baris apartemen dibuang, foto villa saja dari villaPost.photos). Status disimpan di posted["<slug>-villa"].
+function villaOnly(b) {
+  const vp = b.villaPost || {}, lang = (L) => {
+    const c = { ...b[L], ...(vp[L] || {}) }; delete c.apt;
+    if (c.rental) c.rental = { villa: c.rental.villa };
+    if (c.pay) c.pay = c.pay.map((s) => [s[0], s[1].replace(/\s*·\s*(apartemen|apartment|апартамент)[^(]*/i, " ")]);
+    return c;
+  };
+  return { ...b, slug: b.slug + "-villa", base: b.slug, kicker: "🏡 VILLA FREEHOLD", tagTxt: "Villa freehold", priceFrom: b.villaFrom,
+    rows: b.rows.filter((r) => !/^apt/.test(r.k)), photoOrder: vp.photos, id: lang("id"), en: lang("en"), ru: lang("ru") };
+}
 function project(slug) {
-  const p = PJ.PROJECTS.find((x) => x.slug === slug);
+  let p = PJ.PROJECTS.find((x) => x.slug === slug);
+  if (!p && /-villa$/.test(slug)) { const b = PJ.PROJECTS.find((x) => x.slug === slug.replace(/-villa$/, "")); if (b && b.villaFrom) p = villaOnly(b); }
   if (!p) throw new Error("Proyek tidak ditemukan: " + slug);
   return p;
 }
-const photos = (p) => PJ.imagesOf(ROOT, p.slug).map((f) => path.join(ROOT, f));
+const photos = (p) => {
+  const all = PJ.imagesOf(ROOT, p.base || p.slug).map((f) => path.join(ROOT, f));
+  if (!p.photoOrder) return all;
+  return p.photoOrder.map((n) => all.find((f) => path.basename(f).replace(/\.\w+$/, "") === String(n))).filter(Boolean);
+};
 const uri = (f) => "data:image/jpeg;base64," + fs.readFileSync(f).toString("base64");
 const exVat = (c) => c.priceCol && /belum/i.test(c.priceCol);
 const fromLabel = (p) => (p.id.apt ? "Apartemen mulai" : "Villa mulai");
 const priceLine = (p) => `${fromLabel(p)} ${PJ.rpShort(p.priceFrom, "id")}${exVat(p.id) ? " (belum PPN)" : ""}`;
-const pageUrl = (p) => `${BASE}proyek/${p.slug}.html`;
+const pageUrl = (p) => `${BASE}proyek/${p.base || p.slug}.html`;
 
 // ---------- Caption ----------
 const AREA_TAG = { "kuta-utara": "#canggu", sanur: "#sanur" };
 function caption(p, opts = {}) {
   const c = p.id, L = [];
-  L.push(`🏗️ PROYEK BARU · ${p.name} – ${c.area.split(",")[0]} · ${priceLine(p)}`);
+  L.push(`${p.kicker || "🏗️ PROYEK BARU"} · ${p.name} – ${c.area.split(",")[0]} · ${priceLine(p)}`);
   L.push(c.card);
   L.push(`📍 ${c.area}, Bali · developer ${p.developer}`, "");
   p.rows.forEach((r) => L.push(`💰 ${c.rowNames[r.k]}${/KT/.test(c.rowNames[r.k]) || !/\d/.test(r.beds) ? "" : ` (${r.beds} KT)`}: ${r.status === "sold" ? "Terjual" : (typeof r.price === "object" ? r.price.id : r.price)}`));
   L.push(c.postNote || (exVat(c) ? "Harga peluncuran belum termasuk PPN 11%. Harga dapat berubah." : "Harga termasuk PPN, unit fully furnished. Harga dapat berubah."), "");
   ((c.feats && c.feats[0] && c.feats[0][1]) || []).slice(0, 4).forEach((x) => L.push(`✨ ${x}`));
   if (c.pay) L.push("", "💳 " + c.pay.slice(0, 3).map((s) => `${s[0]}: ${s[1].split(",")[0]}`).join(" · "));
-  if (c.rental) L.push(`📈 Proyeksi sewa dari developer: villa ${c.rental.villa}; apartemen ${c.rental.apt} (proyeksi, bukan jaminan hasil & bukan nasihat investasi)`);
+  if (c.rental) L.push(`📈 Proyeksi sewa dari developer: villa ${c.rental.villa}${c.rental.apt ? `; apartemen ${c.rental.apt}` : ""} (proyeksi, bukan jaminan hasil & bukan nasihat investasi)`);
   L.push("", "🔒 Unit terbatas · price list lengkap, lokasi & jadwal show unit via WhatsApp");
   L.push("📩 DM atau WhatsApp Bagoes +62 812 868 080");
   L.push(opts.link ? `🔗 Detail proyek (3 bahasa): ${pageUrl(p)}` : "🔗 Detail proyek (3 bahasa): baliareproperty.com (link di bio)");
@@ -57,7 +74,7 @@ function caption(p, opts = {}) {
 }
 function threadsText(p) {
   const c = p.id, bytes = (s) => Buffer.byteLength(s, "utf8");
-  const head = `🏗️ PROYEK BARU · ${p.name} (${p.developer})\n📍 ${c.area}, Bali`;
+  const head = `${p.kicker || "🏗️ PROYEK BARU"} · ${p.name} (${p.developer})\n📍 ${c.area}, Bali`;
   const tail = `\nDetail proyek: ${pageUrl(p)}\nWA Bagoes: +62 812 868 080`;
   const body = [`💰 ${priceLine(p)}`, c.card, "🔒 Unit terbatas · lokasi & price list via WhatsApp"];
   let lines = body.slice(); const join = () => [head, ...lines, tail].join("\n");
@@ -104,7 +121,7 @@ const top = (tag) => `<div class="top"><div class="brand">${R.MARK}<span>Bali Ar
 function slides(p) {
   const c = p.id, ph = photos(p), out = [];
   if (!ph.length) throw new Error("Foto proyek belum ada di img/proyek/" + p.slug);
-  out.push(`<div class="full" style="background-image:url('${uri(ph[0])}')"></div><div class="shade"></div>${top("Proyek baru")}
+  out.push(`<div class="full" style="background-image:url('${uri(ph[0])}')"></div><div class="shade"></div>${top(p.tagTxt || "Proyek baru")}
 <div class="low"><div class="dev">${esc(p.developer)} · ${esc(c.area)}</div><h1>${esc(p.name)}</h1><div class="sub">${esc(c.tagline)}</div>
 <div class="price"><b>${esc(PJ.rpShort(p.priceFrom, "id"))}</b><span>${esc(fromLabel(p).toLowerCase())}${exVat(c) ? " · belum PPN" : c.priceTag != null ? c.priceTag : " · termasuk PPN"}</span></div><span class="pill">Unit terbatas</span></div>`);
   const labels = [c.stats ? c.stats[0] : null];
@@ -137,7 +154,7 @@ function storyHtml(p) {
 .cta{position:absolute;left:64px;right:64px;bottom:200px;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
 .cta .wa{background:#1A8D4A;color:#fff;font:700 40px Figtree,sans-serif;padding:20px 34px;border-radius:999px}.cta .web{font:500 30px "JetBrains Mono",monospace;color:#D9A441}
 </style></head><body><div class="bg" style="background-image:url('${u}')"></div><div class="ph" style="background-image:url('${u}')"></div>
-<div class="top"><div class="brand">${R.MARK}<span>Bali Are Property</span></div><div class="tag">Proyek baru</div></div>
+<div class="top"><div class="brand">${R.MARK}<span>Bali Are Property</span></div><div class="tag">${esc(p.tagTxt || "Proyek baru")}</div></div>
 <div class="panel"><div class="loc">${esc(p.developer)} · ${esc(c.area)}</div><h1>${esc(p.name)}</h1><div class="sub2">${esc(c.tagline)}</div>
 <div class="price"><b>${esc(PJ.rpShort(p.priceFrom, "id"))}</b><span>${esc(fromLabel(p).toLowerCase())}${exVat(c) ? " · belum PPN" : ""} · unit terbatas</span></div>
 <div class="facts">${facts.map((f) => `<span>${esc(f)}</span>`).join("")}</div></div>

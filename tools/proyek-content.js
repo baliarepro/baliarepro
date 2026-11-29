@@ -11,7 +11,14 @@ const PROJECTS = [
     areaSlug: "kuta-utara",
     completion: "Q1 2027",
     priceFrom: 3281850000, // apartemen 1 KT (price list 6 Okt 2026)
-    villaFrom: 10124532000, // villa Type 8 (price list 4 Sep 2026)
+    villaFrom: 10124532000,
+    // Posting khusus villa (slug posting "the-ease-villa", permintaan pemilik 29 Nov 2026): foto villa saja, harga villa saja.
+    villaPost: {
+      photos: [1, 3, 11, 7, 6, 5, 10, 9, 8],
+      id: { card: "25 villa freehold 2–4 KT, fully furnished, private pool & garasi pribadi, ±800 m ke pantai." },
+      en: { card: "25 freehold 2–4 bedroom villas, fully furnished, private pool & private garage, ±800 m to the beach." },
+      ru: { card: "25 вилл freehold с 2–4 спальнями, полная меблировка, частный бассейн и гараж, ±800 м до пляжа." }
+    }, // villa Type 8 (price list 4 Sep 2026)
     priceDate: { villa: "2026-09-04", apt: "2026-10-06" },
     units: { villa: 25, apt: 24, land: 6800 },
     rows: [
