@@ -295,6 +295,44 @@
         "at": "2026-11-29T03:43:59.904Z",
         "music": "04-the_mountain-beach-house-628378.mp3"
       }
+    },
+    "shankara-villa-jimbaran": {
+      "ig": {
+        "id": "17919674883492917",
+        "permalink": "https://www.instagram.com/p/DgYMSPNGvSz/",
+        "at": "2026-11-30T19:48:41.066Z"
+      },
+      "th": {
+        "id": "18085569230721923",
+        "permalink": "https://www.threads.com/@bali.are/post/DgYMZkflMBA",
+        "at": "2026-11-30T19:49:35.445Z"
+      },
+      "fb": {
+        "id": "682981281566061_122203610792916210",
+        "permalink": "https://www.facebook.com/122200437038916210/posts/122203610792916210",
+        "at": "2026-11-30T19:49:51.127Z"
+      },
+      "tg": {
+        "id": 411,
+        "permalink": "https://t.me/baliareproperty/411",
+        "at": "2026-11-30T19:49:52.968Z"
+      },
+      "story": {
+        "id": "18131492944880791",
+        "permalink": "https://www.instagram.com/stories/bali.are/",
+        "at": "2026-11-30T19:50:09.092Z"
+      },
+      "fbStory": {
+        "id": "1473336584866765",
+        "at": "2026-11-30T19:50:13.759Z"
+      },
+      "reel": {
+        "id": "18137117287783324",
+        "permalink": "https://www.instagram.com/reel/DgYMhslT4Sj/",
+        "at": "2026-11-30T19:51:06.924Z",
+        "trial": "auto",
+        "music": "05-leberch-travel-piano-627382.mp3"
+      }
     }
   },
   "errors": {}
