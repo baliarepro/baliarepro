@@ -12,7 +12,7 @@ const PROJECTS = [
     completion: "Q1 2027",
     priceFrom: 3281850000, // apartemen 1 KT (price list 6 Okt 2026)
     villaFrom: 10124532000,
-    progress: { id: "Foto update progres terbaru dari developer (diterima 30 November 2026): atap & fasad villa terpasang, pekerjaan interior, utilitas, dan lanskap berjalan.", en: "Latest progress update photos from the developer (received 30 November 2026): villa roofs and façades in place; interior, utility and landscape works under way.", ru: "Свежие фото хода строительства от девелопера (получены 30 ноября 2026 г.): кровли и фасады вилл готовы, идут внутренние работы, инженерные сети и озеленение." },
+    progress: { id: "Foto progres pembangunan Oktober 2026 dari developer: fasad & jalan setapak villa selesai, kolam renang dan interior villa dalam tahap finishing, struktur gedung apartemen berjalan.", en: "October 2026 construction progress photos from the developer: villa façades and pathways completed, pools and villa interiors in finishing stage, apartment building structure under way.", ru: "Фото хода строительства за октябрь 2026 г. от девелопера: фасады и дорожки вилл готовы, бассейны и интерьеры вилл на стадии отделки, идёт возведение каркаса апартаментов." },
     // Posting khusus villa (slug posting "the-ease-villa", permintaan pemilik 29 Nov 2026): foto villa saja, harga villa saja.
     villaPost: {
       photos: [1, 3, 11, 7, 6, 5, 10, 9, 8],
