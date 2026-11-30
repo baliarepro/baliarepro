@@ -16,10 +16,23 @@ const STATE = path.join(ROOT, ONLY === "weekly" ? "tools/tg-weekly-state.json" :
 const MAX_PER_RUN = 2;
 const read = (f, d) => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, f), "utf8")); } catch (e) { return d; } };
 
-async function tg(method, body) {
-  const r = await fetch(`https://api.telegram.org/bot${process.env.TELEGRAM_BOT_TOKEN}/${method}`, {
-    method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+// Coba ulang bila koneksi putus sesaat ("fetch failed") atau kena batas kirim (429 retry_after)
+async function tg(method, body, attempt = 1) {
+  let r;
+  try {
+    r = await fetch(`https://api.telegram.org/bot${process.env.TELEGRAM_BOT_TOKEN}/${method}`, {
+      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  } catch (e) {
+    if (attempt >= 3) throw e;
+    await new Promise((ok) => setTimeout(ok, 5000 * attempt));
+    return tg(method, body, attempt + 1);
+  }
   const j = await r.json().catch(() => ({}));
+  if (!j.ok && r.status === 429 && attempt < 3) {
+    const wait = Math.min(((j.parameters && j.parameters.retry_after) || 5) + 1, 60);
+    await new Promise((ok) => setTimeout(ok, wait * 1000));
+    return tg(method, body, attempt + 1);
+  }
   if (!j.ok) throw new Error(`${method}: ${j.description || r.status}`);
   return j.result;
 }
@@ -82,7 +95,8 @@ async function main() {
   }
   if (!todo.length) { console.log("Tidak ada yang perlu diposting ke Telegram."); save(); return; }
 
-  for (const t of todo.slice(0, MAX_PER_RUN)) {
+  for (const [n, t] of todo.slice(0, MAX_PER_RUN).entries()) {
+    if (n) await new Promise((ok) => setTimeout(ok, 3000)); // jeda antar album
     try {
       let urls, text;
       if (t.weekly) {
