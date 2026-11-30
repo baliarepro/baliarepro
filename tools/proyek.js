@@ -203,6 +203,10 @@ function renderProyekHub(o) {
 function renderProyek(o) {
   const { L, esc, project: p, root } = o, t = P[L], c = p[L];
   const imgs = imagesOf(root, p.slug).map((x) => (L === "id" ? "../" : "../../") + x);
+  // Foto progres pembangunan (permintaan pemilik 30 Nov 2026): img/proyek/<slug>/progress/N.jpg + p.progress {id,en,ru} (keterangan/tanggal)
+  const progDir = path.join(root, "img/proyek", p.slug, "progress");
+  const prog = fs.existsSync(progDir) ? fs.readdirSync(progDir).filter((f) => /^\d+\.(jpe?g|png|webp)$/i.test(f)).sort((a, b) => parseInt(a) - parseInt(b)).map((f) => (L === "id" ? "../" : "../../") + "img/proyek/" + p.slug + "/progress/" + f) : [];
+  const progH = { id: "Progres pembangunan", en: "Construction progress", ru: "Ход строительства" }[L];
   const row = (r) => `<tr><td><b>${esc(c.rowNames[r.k])}</b></td><td>${esc(r.beds)}</td><td>${esc(L === "ru" ? r.size.replace(/m²/g, "м²").replace("net", "чистая") : L === "en" ? r.size.replace(/(\d),(\d)/g, "$1.$2") : r.size)}</td><td style="font-weight:700;color:var(--gt)">${r.price ? esc(typeof r.price === "object" ? r.price[L] : priceTxt(r.price, L)) : "–"}</td><td><span class="pj-st${r.status === "sold" ? " s" : ""}">${esc(r.status === "sold" ? t.sold : t.limited)}</span></td></tr>`;
   const prod = (x, from) => `<article><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="pj-dev">${x === c.villa ? "Villa" : APT[L]}</span>${x.own ? `<span class="pj-badge l" style="border:1px solid var(--ln)">${esc(x.own)}</span>` : ""}</div>
       <h3>${esc(x.h)}</h3><p>${esc(x.p)}</p>
@@ -224,6 +228,7 @@ function renderProyek(o) {
       ${c.wellness ? `<div class="pj-band"><em>${esc(c.wellC || t.wellC)}</em>${c.wellness.map((w) => `<span>${esc(w)}</span>`).join('<span style="color:#4E7A6E">·</span>')}</div>` : ""}</section>` : ""}
     <section><h2>${esc(c.featH || t.featH)}</h2><div class="pj-two">${c.feats.map((f) => `<article><h3 style="font-size:18px">${esc(f[0])}</h3><ul style="margin:0;padding-left:18px;font-size:14px;color:var(--body)">${f[1].map((x) => `<li>${esc(x)}</li>`).join("")}</ul></article>`).join("")}</div></section>
     ${c.rental ? `<section><h2>${esc(t.rentH)}</h2><p style="margin:-6px 0 14px;color:var(--body)">${esc(c.rental.p)}</p><div class="pj-two"><div class="pj-box"><div style="font-size:13px;color:var(--mut)">${esc(t.rentV)}</div><div style="font-family:'Bricolage Grotesque',Arial,sans-serif;font-size:22px;font-weight:700;color:var(--gt)">${esc(c.rental.villa)}</div></div><div class="pj-box"><div style="font-size:13px;color:var(--mut)">${esc(t.rentA)}</div><div style="font-family:'Bricolage Grotesque',Arial,sans-serif;font-size:22px;font-weight:700;color:var(--gt)">${esc(c.rental.apt)}</div></div></div><p class="pj-note">${esc(t.rentNote)}</p></section>` : ""}
+    ${prog.length ? `<section><h2>${esc(progH)}</h2>${p.progress && p.progress[L] ? `<p class="pj-note" style="margin-top:-4px">${esc(p.progress[L])}</p>` : ""}<div class="pj-gal">${prog.map((x) => `<img src="${x}" alt="${esc(p.name)} – ${esc(progH)}" loading="lazy">`).join("")}</div></section>` : ""}
     ${p.team ? `<section><h2>${esc(t.teamH)}</h2><dl class="pj-team">${p.team.map((x) => `<div><dt>${esc(t.team[x[0]])}</dt><dd>${esc(x[1])}</dd></div>`).join("")}</dl></section>` : ""}
   </div>
   <aside class="pj-side">
