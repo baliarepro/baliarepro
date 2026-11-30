@@ -5,6 +5,574 @@
 //    pts: [3 fakta ≤70 karakter], arti: 1 kalimat "artinya bagi Anda" ≤110 karakter}. Tanpa ig, slide dibuat otomatis dari judul & isi.
 const NEWS = [
   {
+    "slug": "badung-tinjau-proyek-pantai-bingin-parkir-uluwatu-air",
+    "date": "2026-11-30",
+    "ig": {
+      "stat": "1.200 l/d",
+      "statL": "pasokan air Badung Selatan, padahal kebutuhannya 2.000 liter/detik",
+      "h": "Bupati Badung tinjau Bingin, parkir Uluwatu & air bersih",
+      "pts": [
+        "Pantai Bingin: fondasi & rencana pembebasan lahan untuk akses pantai",
+        "Parkir luar Pura Uluwatu digarap bersama Desa Adat Pecatu",
+        "Air Tukad Mati teknologi MBR 300 l/detik, target rampung ±2 minggu"
+      ],
+      "arti": "Akses pantai, parkir, dan air yang membaik menopang nilai properti di Bukit; tetap cek izin bangunan."
+    },
+    "sources": [
+      {
+        "t": "Bali Tribune – Pantau Proyek 2026, Bupati Badung Soroti Sodetan Kerobokan hingga Penataan Pantai Bingin (27 Nov 2026)",
+        "u": "https://balitribune.co.id/content/pantau-proyek-2026-bupati-badung-soroti-sodetan-kerobokan-hingga-penataan-pantai-bingin"
+      },
+      {
+        "t": "Bali Post – Monitoring Proyek Strategis Badung 2026, Bupati dan Wakil Bupati Soroti Sejumlah Proyek Infrastruktur dan Fasilitas Publik (26 Nov 2026)",
+        "u": "https://www.balipost.com/news/2026/11/26/600150/Monitoring-Proyek-Strategis-Badung-2026,...html"
+      },
+      {
+        "t": "Kilas Bali – Bupati-Wabup Badung Monitoring Sejumlah Proyek Strategis di 2026 (26 Nov 2026)",
+        "u": "https://kilasbali.com/2026/11/26/bupati-wabup-badung-monitoring-sejumlah-proyek-strategis-di-2026/"
+      }
+    ],
+    "id": {
+      "tag": "Infrastruktur",
+      "title": "Bupati Badung tinjau penataan Pantai Bingin, parkir Pura Uluwatu, dan pasokan air Badung Selatan",
+      "summary": "Pada 26 November 2026 Bupati Badung Wayan Adi Arnawa dan Wabup Bagus Alit Sucipta memantau proyek strategis 2026, termasuk akses Pantai Bingin, parkir luar Pura Uluwatu, dan proyek air Tukad Mati untuk Badung Selatan.",
+      "body": [
+        {
+          "p": "Bupati Badung I Wayan Adi Arnawa dan Wakil Bupati Bagus Alit Sucipta meninjau sejumlah proyek strategis Badung tahun 2026 pada Kamis, 26 November 2026. Beberapa di antaranya berada di Kuta Selatan dan menyangkut kawasan yang banyak diincar buyer villa."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Pantai Bingin: penataan dimulai dengan pekerjaan fondasi, disusul rencana pembebasan lahan untuk akses ke pantai, setelah penertiban bangunan tak berizin. Adi Arnawa menyebut ada bangunan tanpa izin, termasuk milik WNA, yang ditertibkan bersama Gubernur.",
+            "Parkir luar Pura Uluwatu dikerjakan bersama Desa Adat Pecatu. Parkir dibangun lebih dulu, lalu warung di sepanjang kawasan Uluwatu ditata ke pinggir agar tercipta area hijau.",
+            "Air bersih: kebutuhan Badung Selatan 2.000 liter per detik, sedangkan pasokan baru 1.200 liter per detik. Perumda Tirta Mangutama mengolah air Tukad Mati dengan teknologi membrane bioreactor (MBR) berkapasitas 300 liter per detik, ditargetkan rampung dua minggu lagi, ditambah potensi sumber baru 150 liter per detik.",
+            "Proyek lain yang ditinjau: sodetan banjir Kerobokan, Puskesmas Kuta Utara II (progres 85 persen), Museum Taman Perdamaian di eks lokasi Bom Bali dengan parkir bawah tanah untuk 35 mobil dan 90 motor, serta jalan trace Pura Kulat–Labuan Sait."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer, investor, dan pemilik lahan"
+        },
+        {
+          "p": "Bingin, Uluwatu, dan Pecatu adalah kawasan villa premium yang selama ini terkendala akses, parkir, dan air. Penataan akses pantai dan parkir membuat kawasan lebih tertata, sedangkan tambahan pasokan air menjawab masalah klasik Bukit. Namun penertiban di Bingin juga menjadi pengingat: bangunan tanpa izin bisa dibongkar. Bali Are Property (agen independen sejak 2009) menyarankan calon buyer memeriksa sertifikat, zona, PBG, dan jarak bangunan dari sempadan pantai, serta menanyakan sumber air (PDAM, sumur, atau tangki) sebelum membeli properti di Kuta Selatan."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Infrastructure",
+      "title": "Badung regent inspects Bingin Beach upgrade, Uluwatu Temple parking and South Badung water supply",
+      "summary": "On 26 November 2026 Badung Regent Wayan Adi Arnawa and Deputy Regent Bagus Alit Sucipta inspected the regency's 2026 strategic projects, including Bingin Beach access, parking outside Uluwatu Temple and the Tukad Mati water project for South Badung.",
+      "body": [
+        {
+          "p": "Badung Regent I Wayan Adi Arnawa and Deputy Regent Bagus Alit Sucipta inspected several of Badung's 2026 strategic projects on Thursday, 26 November 2026. Some of them are in South Kuta and concern areas popular with villa buyers."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "Bingin Beach: the upgrade has started with foundation work, followed by planned land acquisition for beach access, after enforcement against unlicensed buildings. Adi Arnawa said there were buildings without permits, including ones owned by foreigners, which were dealt with together with the Governor.",
+            "Parking outside Uluwatu Temple is being built together with the Pecatu customary village. The parking comes first; the stalls along the Uluwatu area will then be moved to the edge to create a green area.",
+            "Clean water: South Badung needs 2,000 litres per second but supply is only 1,200 litres per second. The water utility Perumda Tirta Mangutama is treating Tukad Mati water with membrane bioreactor (MBR) technology with a capacity of 300 litres per second, due to finish in two weeks, plus a potential new source of 150 litres per second.",
+            "Other projects inspected: the Kerobokan flood diversion, the Kuta Utara II community health centre (85 percent complete), the Peace Park Museum on the former Bali bombing site with underground parking for 35 cars and 90 motorbikes, and the Pura Kulat–Labuan Sait road."
+          ]
+        },
+        {
+          "h": "What it means for buyers, investors and landowners"
+        },
+        {
+          "p": "Bingin, Uluwatu and Pecatu are premium villa areas long held back by access, parking and water. Better beach access and parking make the area more orderly, while extra water supply addresses a classic problem on the Bukit. But the Bingin enforcement is also a reminder that unlicensed buildings can be demolished. Bali Are Property (an independent agency since 2009) advises buyers to check the certificate, zoning, PBG building approval and the building's distance from the coastal setback, and to ask about the water source (mains, well or tanker) before buying property in South Kuta."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Инфраструктура",
+      "title": "Глава Бадунга проверил благоустройство пляжа Бингин, парковку у храма Улувату и водоснабжение юга Бадунга",
+      "summary": "26 ноября 2026 года глава округа Бадунг Ваян Ади Арнава и его заместитель Багус Алит Сучипта проверили стратегические проекты 2026 года, включая доступ к пляжу Бингин, парковку у храма Улувату и водный проект Тукад Мати для юга Бадунга.",
+      "body": [
+        {
+          "p": "Глава округа Бадунг И Ваян Ади Арнава и его заместитель Багус Алит Сучипта в четверг, 26 ноября 2026 года, проверили ряд стратегических проектов Бадунга 2026 года. Часть из них находится в Южной Куте и касается районов, популярных у покупателей вилл."
+        },
+        {
+          "h": "Главные факты"
+        },
+        {
+          "ul": [
+            "Пляж Бингин: благоустройство началось с работ по фундаменту, затем планируется выкуп земли для доступа к пляжу — после сноса незаконных построек. Ади Арнава сообщил, что там были здания без разрешений, в том числе принадлежащие иностранцам, и меры были приняты вместе с губернатором.",
+            "Парковка у храма Улувату строится совместно с традиционной деревней Пекату. Сначала парковка, затем лавки вдоль района Улувату перенесут к краю, чтобы освободить зелёную зону.",
+            "Чистая вода: югу Бадунга нужно 2000 литров в секунду, а подаётся только 1200 литров в секунду. Водоканал Perumda Tirta Mangutama очищает воду Тукад Мати по технологии мембранного биореактора (MBR) мощностью 300 литров в секунду; завершение ожидается через две недели, плюс возможный новый источник на 150 литров в секунду.",
+            "Другие проверенные проекты: отвод паводковых вод в Керобокане, медцентр Кута Утара II (готовность 85 процентов), Музей парка мира на месте теракта на Бали с подземной парковкой на 35 автомобилей и 90 мотоциклов и дорога Пура Кулат — Лабуан Саит."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей, инвесторов и владельцев земли"
+        },
+        {
+          "p": "Бингин, Улувату и Пекату — премиальные районы вилл, развитие которых долго сдерживали доступ, парковка и вода. Благоустройство доступа к пляжу и парковки упорядочивает район, а дополнительная вода решает классическую проблему Букита. Но снос в Бингине напоминает: здания без разрешений могут снести. Bali Are Property (независимое агентство с 2009 года) советует до покупки недвижимости в Южной Куте проверить сертификат, зонирование, разрешение на строительство PBG и расстояние здания от прибрежной охранной зоны, а также уточнить источник воды (водопровод, скважина или цистерна)."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "bvrma-37-ribu-vila-online-17-ribu-oss",
+    "date": "2026-11-30",
+    "ig": {
+      "stat": "17 ribu",
+      "statL": "dari ±37 ribu vila di platform digital yang tercatat di sistem OSS",
+      "h": "Baru 17 ribu dari 37 ribu vila online terdaftar di OSS",
+      "pts": [
+        "Data BVRMA di rapat bulanan, Dinas Pariwisata Bali, 19 Nov 2026",
+        "±40% properti terkait kepemilikan/investasi asing (pengamatan awal)",
+        "1 Juni 2027: momentum penertiban izin oleh Kementerian Investasi"
+      ],
+      "arti": "Beli villa untuk disewakan? Pastikan izin usahanya (NIB/KBLI) sudah tercatat di OSS sebelum transaksi."
+    },
+    "sources": [
+      {
+        "t": "Warta Bali – Soroti 37 Ribu Villa di Platform Digital, Hanya 17 Ribu Terdaftar di OSS (19 Nov 2026)",
+        "u": "https://wartabalionline.com/2026/11/19/soroti-37-ribu-villa-di-platform-digital-hanya-17-ribu-terdaftar-di-oss/"
+      },
+      {
+        "t": "Asia Hotelier – Bali Illegal Villas: 37,000 Listed Online, Only 17,000 in the Licensing System, and a 1 June 2027 Date Owners Should Plan Around (23 Nov 2026)",
+        "u": "https://asiahotelier.com/news/bali-illegal-villas-oss-licensing"
+      }
+    ],
+    "id": {
+      "tag": "Regulasi",
+      "title": "BVRMA: sekitar 37 ribu vila tayang di platform digital, baru 17 ribu tercatat di OSS",
+      "summary": "Ketua Bali Villa Rental and Management Association (BVRMA) Kadek Adnyana menyebut sekitar 37 ribu vila terlisting online, tetapi baru sekitar 17 ribu yang tercatat di OSS. Tanggal 1 Juni 2027 disebut momentum penertiban perizinan Kementerian Investasi.",
+      "body": [
+        {
+          "p": "Dalam rapat bulanan BVRMA di Kantor Dinas Pariwisata Provinsi Bali pada Kamis, 19 November 2026, Ketua Bali Villa Rental and Management Association (BVRMA) I Kadek Adnyana memaparkan kesenjangan antara jumlah vila yang dipasarkan secara online dan yang memiliki izin."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Sekitar 37 ribu vila terlisting di berbagai platform digital, sedangkan baru sekitar 17 ribu properti yang tercatat dalam sistem Online Single Submission (OSS).",
+            "Menurut pengamatan sementara asosiasi (bukan hasil kajian khusus), sekitar 40 persen properti yang diamati terkait kepemilikan atau investasi asing.",
+            "Tanggal 1 Juni 2027 disebut sebagai salah satu momentum penting dalam agenda penertiban perizinan oleh Kementerian Investasi. Rincian aturannya belum dijelaskan dalam laporan.",
+            "Delisting (penghapusan sementara dari platform) sudah beberapa kali dilakukan lewat koordinasi pemerintah dan asosiasi, dan permohonan izin meningkat setelah penertiban. BVRMA mendorong platform mensyaratkan izin sebelum vila bisa tayang.",
+            "BVRMA juga sedang menyusun standar bisnis industri vila bersama Kementerian Pariwisata RI."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer, investor, dan pemilik villa"
+        },
+        {
+          "p": "Jika lebih dari separuh vila yang tayang online belum tercatat di OSS, risiko delisting dan penertiban nyata, terutama menjelang 2027. Villa tanpa izin usaha yang sesuai bisa kehilangan pendapatan sewa dan sulit dijual kembali. Bali Are Property (agen independen sejak 2009) menyarankan calon buyer villa sewaan meminta NIB, KBLI yang sesuai, PBG, dan SLF, lalu mencocokkannya di OSS sebelum transaksi. Pemilik villa yang belum berizin sebaiknya mulai mengurusnya sekarang."
+        },
+        {
+          "note": "Catatan: ringkasan ini bukan nasihat hukum. Angka berasal dari pengamatan asosiasi; aturan terkait 1 Juni 2027 masih perlu menunggu penjelasan resmi pemerintah."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Regulation",
+      "title": "BVRMA: about 37,000 villas listed on digital platforms, only 17,000 recorded in OSS",
+      "summary": "Bali Villa Rental and Management Association (BVRMA) chair Kadek Adnyana said about 37,000 villas are listed online but only about 17,000 are recorded in the OSS licensing system. 1 June 2027 was named as a key date in the Investment Ministry's licensing enforcement.",
+      "body": [
+        {
+          "p": "At BVRMA's monthly meeting at the Bali Provincial Tourism Office on Thursday, 19 November 2026, Bali Villa Rental and Management Association (BVRMA) chair I Kadek Adnyana described the gap between the number of villas marketed online and those holding permits."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "About 37,000 villas are listed on various digital platforms, while only about 17,000 properties are recorded in the Online Single Submission (OSS) system.",
+            "According to the association's provisional observation (not a dedicated study), about 40 percent of the properties observed have links to foreign ownership or investment.",
+            "1 June 2027 was named as one of the key dates in the Investment Ministry's licensing enforcement agenda. The detailed rules were not explained in the reports.",
+            "Delisting (temporary removal from platforms) has been carried out several times through coordination between the government and the association, and permit applications have risen since enforcement. BVRMA is urging platforms to require permits before a villa can be listed.",
+            "BVRMA is also drafting business standards for the villa industry with the Ministry of Tourism."
+          ]
+        },
+        {
+          "h": "What it means for buyers, investors and villa owners"
+        },
+        {
+          "p": "If more than half of the villas listed online are not recorded in OSS, the risk of delisting and enforcement is real, especially heading into 2027. A villa without the right business permit can lose rental income and be hard to resell. Bali Are Property (an independent agency since 2009) advises buyers of rental villas to ask for the NIB business ID, the correct KBLI code, the PBG and the SLF, and to check them in OSS before the transaction. Owners of unlicensed villas should start the process now."
+        },
+        {
+          "note": "Note: this summary is not legal advice. The figures come from the association's observations; the rules linked to 1 June 2027 still await official government clarification."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Регулирование",
+      "title": "BVRMA: около 37 тысяч вилл размещены на онлайн-платформах, в OSS зарегистрированы лишь 17 тысяч",
+      "summary": "Председатель Ассоциации аренды и управления виллами Бали (BVRMA) Кадек Аднъяна сообщил, что онлайн размещено около 37 тысяч вилл, но в системе лицензирования OSS зарегистрировано лишь около 17 тысяч. 1 июня 2027 года названо ключевой датой в наведении порядка с лицензиями Министерством инвестиций.",
+      "body": [
+        {
+          "p": "На ежемесячном собрании BVRMA в здании Департамента туризма провинции Бали в четверг, 19 ноября 2026 года, председатель Ассоциации аренды и управления виллами Бали (BVRMA) И Кадек Аднъяна рассказал о разрыве между числом вилл, продвигаемых онлайн, и числом вилл с разрешениями."
+        },
+        {
+          "h": "Главные факты"
+        },
+        {
+          "ul": [
+            "Около 37 тысяч вилл размещены на различных цифровых платформах, тогда как в системе Online Single Submission (OSS) зарегистрировано лишь около 17 тысяч объектов.",
+            "По предварительным наблюдениям ассоциации (не специальное исследование), около 40 процентов рассмотренных объектов связаны с иностранным владением или инвестициями.",
+            "1 июня 2027 года названо одной из ключевых дат в программе Министерства инвестиций по наведению порядка с лицензиями. Подробные правила в публикациях не раскрыты.",
+            "Делистинг (временное удаление с платформ) уже проводился несколько раз при координации правительства и ассоциации, а число заявок на разрешения выросло после проверок. BVRMA призывает платформы требовать разрешение до размещения виллы.",
+            "BVRMA также разрабатывает бизнес-стандарты для отрасли вилл вместе с Министерством туризма."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей, инвесторов и владельцев вилл"
+        },
+        {
+          "p": "Если более половины вилл, размещённых онлайн, не зарегистрированы в OSS, риск делистинга и проверок реален, особенно в преддверии 2027 года. Вилла без нужного разрешения на бизнес может потерять арендный доход и с трудом перепродаваться. Bali Are Property (независимое агентство с 2009 года) советует покупателям арендных вилл запросить NIB, правильный код KBLI, PBG и SLF и сверить их в OSS до сделки. Владельцам вилл без разрешений стоит начать оформление уже сейчас."
+        },
+        {
+          "note": "Примечание: этот обзор не является юридической консультацией. Цифры основаны на наблюдениях ассоциации; правила, связанные с 1 июня 2027 года, ещё ждут официальных разъяснений правительства."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "first-guardian-dana-australia-vila-briix-mangkrak-bali",
+    "date": "2026-11-30",
+    "ig": {
+      "stat": "A$40 jt",
+      "statL": "dana First Guardian yang menurut Conrad Warren dipakai untuk proyek Briix",
+      "h": "Dana Australia mengalir ke villa Briix yang mangkrak di Bali",
+      "pts": [
+        "Likuidator First Guardian menelusuri dana hampir A$178 juta",
+        "±A$90 juta ke proyek Bali & Lombok yang tak dibangun/setengah jadi",
+        "Proyek Briix di Umalas, Uluwatu, Jimbaran: belum ada yang selesai"
+      ],
+      "arti": "Beli off-plan? Cek rekam jejak developer, status lahan, PBG, dan progres fisik sebelum membayar."
+    },
+    "sources": [
+      {
+        "t": "Asia Hotelier – First Guardian's Bali Villas: Liquidators Trace Australian Fund Money to Unfinished Briix Sites in Umalas, Uluwatu and Jimbaran (26 Nov 2026)",
+        "u": "https://asiahotelier.com/news/first-guardian-bali-villas-briix-liquidators"
+      },
+      {
+        "t": "Lawyerly – First Guardian sank $83M into unfinished Bali developments, court told (17 Nov 2026)",
+        "u": "https://www.lawyerly.com.au/first-guardian-sunk-83m-into-unfinished-bali-develoments-court-told/"
+      }
+    ],
+    "id": {
+      "tag": "Investasi",
+      "title": "Dana investor Australia First Guardian ditelusuri ke proyek villa Briix yang mangkrak di Umalas, Uluwatu, dan Jimbaran",
+      "summary": "Likuidator dana investasi Australia First Guardian, yang merugikan sekitar 6.000 investor A$512 juta, menelusuri aliran dana ke proyek Bali dan Lombok. Menurut pemeriksaan di pengadilan, A$40 juta dipakai untuk proyek villa Briix yang tidak pernah selesai.",
+      "body": [
+        {
+          "p": "Kasus runtuhnya First Guardian, skema investasi Australia yang menurut Asia Hotelier merugikan sekitar 6.000 investor sebesar A$512 juta, kini menyentuh properti Bali. Likuidator menelusuri dana hampir A$178 juta (mengutip The Age, 20 November) dan memeriksa mantan rekanan Conrad Warren di Federal Court Australia bulan ini."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Sekitar A$90 juta disebut mengalir ke proyek pembangunan di Bali dan Lombok yang tidak pernah dimulai atau hanya setengah jadi. Lawyerly melaporkan pemeriksaan soal dana $83 juta yang ditanam di tiga proyek hotel Bali yang belum selesai.",
+            "A$40 juta mengalir ke satu perusahaan Maleo; Warren mengonfirmasi dan menyatakan dana itu dipakai untuk proyek Briix, bukan untuk melunasi utang sebagaimana tujuan awalnya.",
+            "Proyek Briix yang disebut: villa di Umalas, proyek di Uluwatu (Bukit), proyek di Jimbaran, dan resort Siwa di Lombok. Belum ada yang selesai; lokasi Umalas masih tertutup pagar seng. Briix tutup pada 2024.",
+            "Warren membantah sebagai eksekutif senior First Guardian. Tuduhan dalam kasus ini belum diuji di persidangan."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer dan investor"
+        },
+        {
+          "p": "Kasus ini menunjukkan risiko proyek off-plan dan skema investasi properti yang dipasarkan ke investor luar negeri tanpa kepastian pembangunan. Bali Are Property (agen independen sejak 2009) menyarankan calon buyer memeriksa rekam jejak developer, sertifikat dan status lahan atas nama siapa, PBG, progres fisik di lapangan, serta skema pembayaran bertahap sesuai progres, dan menghindari pembayaran besar di muka sebelum dokumen jelas."
+        },
+        {
+          "note": "Catatan: ringkasan ini bukan nasihat hukum maupun nasihat investasi. Tuduhan dalam kasus ini belum diputus pengadilan."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Investment",
+      "title": "Australian First Guardian fund money traced to unfinished Briix villa projects in Umalas, Uluwatu and Jimbaran",
+      "summary": "Liquidators of the Australian investment fund First Guardian, which cost about 6,000 investors A$512 million, are tracing money to Bali and Lombok projects. According to court examinations, A$40 million went into Briix villa projects that were never finished.",
+      "body": [
+        {
+          "p": "The collapse of First Guardian, an Australian investment scheme that according to Asia Hotelier cost about 6,000 investors A$512 million, now reaches Bali property. Liquidators are tracing nearly A$178 million (citing The Age, 20 November) and examined former associate Conrad Warren in Australia's Federal Court this month."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "About A$90 million is said to have gone into developments in Bali and Lombok that were never started or only partly built. Lawyerly reported questioning about $83 million sunk into three unfinished Bali hotel projects.",
+            "A$40 million went to one Maleo company; Warren confirmed this and said the money was used for the Briix developments, not to clear the debt it was originally meant for.",
+            "Briix projects named: villas in Umalas, a project in Uluwatu (Bukit), a project in Jimbaran and the Siwa resort in Lombok. None has been completed; the Umalas site is still behind hoardings. Briix closed in 2024.",
+            "Warren denies being a senior First Guardian executive. The allegations in the case have not been tested at trial."
+          ]
+        },
+        {
+          "h": "What it means for buyers and investors"
+        },
+        {
+          "p": "The case shows the risk of off-plan projects and property investment schemes marketed to overseas investors without certainty of construction. Bali Are Property (an independent agency since 2009) advises buyers to check the developer's track record, the land certificate and whose name it is in, the PBG building approval, physical progress on site and a payment schedule tied to construction progress, and to avoid large upfront payments before the documents are clear."
+        },
+        {
+          "note": "Note: this summary is not legal or investment advice. The allegations in this case have not been decided by a court."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Инвестиции",
+      "title": "Деньги австралийского фонда First Guardian отслежены до недостроенных вилл Briix в Умаласе, Улувату и Джимбаране",
+      "summary": "Ликвидаторы австралийского инвестфонда First Guardian, из-за краха которого около 6000 инвесторов потеряли 512 млн австралийских долларов, отслеживают деньги, ушедшие в проекты на Бали и Ломбоке. По данным судебных допросов, 40 млн австралийских долларов ушли в так и не достроенные виллы Briix.",
+      "body": [
+        {
+          "p": "Крах First Guardian — австралийской инвестиционной схемы, из-за которой, по данным Asia Hotelier, около 6000 инвесторов потеряли 512 млн австралийских долларов, — затронул недвижимость Бали. Ликвидаторы отслеживают почти 178 млн австралийских долларов (со ссылкой на The Age, 20 ноября) и в этом месяце допросили бывшего партнёра Конрада Уоррена в Федеральном суде Австралии."
+        },
+        {
+          "h": "Главные факты"
+        },
+        {
+          "ul": [
+            "Около 90 млн австралийских долларов, по данным издания, ушли в проекты на Бали и Ломбоке, которые так и не начали или построили лишь частично. Lawyerly сообщил о допросе по поводу 83 млн долларов, вложенных в три недостроенных гостиничных проекта на Бали.",
+            "40 млн австралийских долларов получила одна из компаний Maleo; Уоррен подтвердил это и заявил, что деньги пошли на проекты Briix, а не на погашение долга, как планировалось.",
+            "Названные проекты Briix: виллы в Умаласе, проект в Улувату (Букит), проект в Джимбаране и курорт Siwa на Ломбоке. Ни один не завершён; участок в Умаласе до сих пор за строительным ограждением. Briix закрылась в 2024 году.",
+            "Уоррен отрицает, что был топ-менеджером First Guardian. Обвинения по делу не проверены в суде."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей и инвесторов"
+        },
+        {
+          "p": "Дело показывает риски проектов на стадии котлована и схем инвестиций в недвижимость, которые продают иностранным инвесторам без гарантий строительства. Bali Are Property (независимое агентство с 2009 года) советует проверять репутацию застройщика, сертификат на землю и на чьё имя он оформлен, разрешение PBG, фактический ход работ на участке и график платежей, привязанный к этапам строительства, а также избегать крупных предоплат до прояснения документов."
+        },
+        {
+          "note": "Примечание: этот обзор не является юридической или инвестиционной консультацией. Обвинения по делу не рассмотрены судом."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "kek-sanur-investasi-rp5-76-triliun-wisata-medis",
+    "date": "2026-11-30",
+    "ig": {
+      "stat": "Rp5,76 T",
+      "statL": "realisasi investasi kumulatif KEK Sanur sejak 2023 s.d. triwulan III 2026",
+      "h": "Investasi KEK Sanur tembus Rp5,76 triliun",
+      "pts": [
+        "36.798 kunjungan pasien, 22.046 di antaranya pasien WNA",
+        "5.911 tenaga kerja terserap dari 15 pelaku usaha",
+        "Target 2030: investasi Rp10,2 triliun dan ±43 ribu tenaga kerja"
+      ],
+      "arti": "Wisata medis berpotensi menambah permintaan hunian sewa di sekitar Sanur dan Denpasar Selatan."
+    },
+    "sources": [
+      {
+        "t": "ANTARA News Bali – Realisasi investasi di KEK Sanur tembus Rp5,76 triliun (16 Nov 2026)",
+        "u": "https://bali.antaranews.com/berita/419071/realisasi-investasi-di-kek-sanur-tembus-rp576-triliun"
+      }
+    ],
+    "id": {
+      "tag": "Investasi",
+      "title": "Investasi KEK Sanur tembus Rp5,76 triliun, kunjungan pasien capai 36.798",
+      "summary": "Realisasi investasi Kawasan Ekonomi Khusus (KEK) Sanur sejak 2023 hingga triwulan III 2026 mencapai Rp5,76 triliun dengan 5.911 tenaga kerja dan 15 pelaku usaha. Kunjungan pasien tercatat 36.798, mayoritas WNA.",
+      "body": [
+        {
+          "p": "ANTARA melaporkan pada 16 November 2026 bahwa realisasi investasi kumulatif di KEK Sanur, kawasan ekonomi khusus kesehatan dan pariwisata, mencapai Rp5,76 triliun sejak 2023 hingga triwulan III 2026, dengan penyerapan 5.911 tenaga kerja dari 15 pelaku usaha."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Investasi 2026 hingga triwulan III sebesar Rp515,87 miliar atau 41,07 persen dari target 2026 Rp1,25 triliun, dengan 636 tenaga kerja baru.",
+            "Kunjungan pasien hingga triwulan III 2026: 36.798, terdiri dari 14.752 pasien WNI dan 22.046 pasien WNA.",
+            "Dampak ekonomi semester I 2026 mencapai Rp1,13 triliun.",
+            "Fasilitas yang beroperasi antara lain Bali International Hospital (sejak 14 April 2025), Alster Lake Clinic, dan The Solitaire Clinic; Alpha IVF, JEC Eye Hospitals and Clinics, dan Fontaine Vitale sedang dikembangkan.",
+            "Menurut Dewan Nasional KEK, target hingga 2030 adalah investasi Rp10,2 triliun dan sekitar 43 ribu tenaga kerja. Menko Perekonomian Airlangga Hartarto menyebut hampir 2 juta WNI berobat ke luar negeri tiap tahun."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer, investor, dan pemilik properti"
+        },
+        {
+          "p": "KEK Sanur membawa pasien asing, keluarga pendamping, dan tenaga medis ke Sanur. Bali Are Property (agen independen sejak 2009) melihat ini berpotensi menambah permintaan sewa bulanan dan jangka menengah untuk rumah, villa, dan apartemen di Sanur dan Denpasar Selatan. Calon investor sebaiknya menghitung imbal hasil dengan data sewa nyata di sekitar kawasan, bukan hanya proyeksi, dan memastikan izin usaha bila properti akan disewakan."
+        },
+        {
+          "note": "Catatan: ringkasan ini bukan nasihat investasi."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Investment",
+      "title": "Sanur Special Economic Zone investment passes IDR 5.76 trillion, patient visits reach 36,798",
+      "summary": "Investment in the Sanur Special Economic Zone (KEK Sanur) from 2023 to Q3 2026 reached IDR 5.76 trillion, with 5,911 jobs and 15 businesses. Patient visits totalled 36,798, most of them foreigners.",
+      "body": [
+        {
+          "p": "ANTARA reported on 16 November 2026 that cumulative investment in KEK Sanur, a special economic zone for health and tourism, reached IDR 5.76 trillion from 2023 to Q3 2026, with 5,911 jobs from 15 businesses."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "Investment in 2026 up to Q3 was IDR 515.87 billion, or 41.07 percent of the 2026 target of IDR 1.25 trillion, with 636 new jobs.",
+            "Patient visits up to Q3 2026: 36,798, made up of 14,752 Indonesian and 22,046 foreign patients.",
+            "Economic impact in the first half of 2026 reached IDR 1.13 trillion.",
+            "Operating facilities include Bali International Hospital (since 14 April 2025), Alster Lake Clinic and The Solitaire Clinic; Alpha IVF, JEC Eye Hospitals and Clinics and Fontaine Vitale are under development.",
+            "According to the National SEZ Council, the target to 2030 is IDR 10.2 trillion of investment and about 43,000 jobs. Coordinating Economic Minister Airlangga Hartarto said almost 2 million Indonesians seek treatment abroad every year."
+          ]
+        },
+        {
+          "h": "What it means for buyers, investors and property owners"
+        },
+        {
+          "p": "KEK Sanur brings foreign patients, accompanying family and medical staff to Sanur. Bali Are Property (an independent agency since 2009) sees potential for more monthly and medium-term rental demand for houses, villas and apartments in Sanur and South Denpasar. Investors should calculate yields from real rental data around the zone, not just projections, and make sure business permits are in place if the property will be rented out."
+        },
+        {
+          "note": "Note: this summary is not investment advice."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Инвестиции",
+      "title": "Инвестиции в ОЭЗ Санур превысили 5,76 трлн рупий, визиты пациентов достигли 36 798",
+      "summary": "Инвестиции в особую экономическую зону Санур (KEK Sanur) с 2023 года по III квартал 2026 года составили 5,76 трлн рупий, 5911 рабочих мест и 15 компаний. Зафиксировано 36 798 визитов пациентов, большинство — иностранцы.",
+      "body": [
+        {
+          "p": "ANTARA сообщило 16 ноября 2026 года, что накопленные инвестиции в KEK Sanur — особую экономическую зону здравоохранения и туризма — с 2023 года по III квартал 2026 года достигли 5,76 трлн рупий; 15 компаний создали 5911 рабочих мест."
+        },
+        {
+          "h": "Главные факты"
+        },
+        {
+          "ul": [
+            "Инвестиции за 2026 год по III квартал составили 515,87 млрд рупий, или 41,07 процента от плана на 2026 год в 1,25 трлн рупий; создано 636 новых рабочих мест.",
+            "Визиты пациентов по III квартал 2026 года: 36 798, из них 14 752 индонезийца и 22 046 иностранцев.",
+            "Экономический эффект за первое полугодие 2026 года — 1,13 трлн рупий.",
+            "Работают, в частности, Bali International Hospital (с 14 апреля 2025 года), Alster Lake Clinic и The Solitaire Clinic; в разработке Alpha IVF, JEC Eye Hospitals and Clinics и Fontaine Vitale.",
+            "По данным Национального совета ОЭЗ, цель до 2030 года — 10,2 трлн рупий инвестиций и около 43 тысяч рабочих мест. Координирующий министр экономики Эрланга Хартарто отметил, что почти 2 млн индонезийцев ежегодно лечатся за рубежом."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей, инвесторов и владельцев недвижимости"
+        },
+        {
+          "p": "KEK Sanur привлекает в Санур иностранных пациентов, сопровождающих их родственников и медперсонал. Bali Are Property (независимое агентство с 2009 года) видит здесь потенциал роста спроса на помесячную и среднесрочную аренду домов, вилл и апартаментов в Сануре и Южном Денпасаре. Инвесторам стоит считать доходность по реальным данным аренды вокруг зоны, а не только по прогнозам, и оформить разрешения на бизнес, если объект будет сдаваться."
+        },
+        {
+          "note": "Примечание: этот обзор не является инвестиционной консультацией."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tunggakan-phr-badung-rp800-miliar",
+    "date": "2026-11-30",
+    "ig": {
+      "stat": "Rp800 M+",
+      "statL": "tunggakan pajak hotel dan restoran (PHR) di Kabupaten Badung",
+      "h": "Tunggakan pajak hotel & restoran Badung lebih dari Rp800 M",
+      "pts": [
+        "Disorot Komisi I DPRD Badung dalam raker 11 November 2026",
+        "Pajak itu titipan wisatawan, hak pemda & masyarakat Badung",
+        "Badung juga kekurangan sekitar 6.000 tenaga pelayanan publik"
+      ],
+      "arti": "Beli hotel atau villa usaha? Minta bukti setor PHR dan cek tunggakan pajak daerah sebelum transaksi."
+    },
+    "sources": [
+      {
+        "t": "Bali Tribune – Komisi I DPRD Badung Soroti Kekurangan 6.000 Tenaga Kerja dan Tunggakan Pajak Rp800 Miliar (11 Nov 2026)",
+        "u": "https://balitribune.co.id/content/komisi-i-dprd-badung-soroti-kekurangan-6000-tenaga-kerja-dan-tunggakan-pajak-rp800-miliar"
+      }
+    ],
+    "id": {
+      "tag": "Pajak",
+      "title": "DPRD Badung soroti tunggakan pajak hotel dan restoran lebih dari Rp800 miliar",
+      "summary": "Komisi I DPRD Badung menyoroti tunggakan pajak hotel dan restoran (PHR) di Badung yang mencapai lebih dari Rp800 miliar, serta kekurangan sekitar 6.000 tenaga pelayanan publik, dalam rapat kerja 11 November 2026.",
+      "body": [
+        {
+          "p": "Dalam rapat kerja dengan perangkat daerah di Gedung DPRD Badung pada Rabu, 11 November 2026, Komisi I DPRD Badung yang dipimpin Wakil Ketua I Gusti Lanang Umbara menyoroti tunggakan pajak hotel dan restoran (PHR) di Kabupaten Badung yang disebut lebih dari Rp800 miliar."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Tunggakan PHR di Badung lebih dari Rp800 miliar. Lanang Umbara menegaskan pajak itu hak pemerintah daerah dan masyarakat Badung, yaitu uang yang dititipkan wisatawan lewat transaksi hotel dan restoran dan tidak semestinya ditahan pengusaha.",
+            "Rapat juga mencatat kekurangan sekitar 6.000 tenaga kerja di layanan publik, mulai dari guru, tenaga administrasi sekolah, tenaga kesehatan, hingga personel Satpol PP dan pemadam kebakaran.",
+            "Rapat dihadiri antara lain Kepala Satpol PP Badung I Gusti Agung Ketut Suryanegara dan Kepala Dinas PMPTSP Made Surya Darma. Hasil evaluasi akan menjadi bahan penyusunan program kerja Pemkab Badung tahun anggaran 2027.",
+            "Laporan tidak merinci jumlah wajib pajak yang menunggak maupun jadwal penagihan."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer, investor, dan pemilik usaha akomodasi"
+        },
+        {
+          "p": "PHR adalah kewajiban pengelola hotel, villa, dan restoran. Tunggakan sebesar ini membuat penagihan dan pemeriksaan pajak daerah di Badung kemungkinan makin ketat. Bali Are Property (agen independen sejak 2009) menyarankan calon buyer hotel atau villa yang sudah beroperasi meminta bukti setor pajak daerah beberapa tahun terakhir dan memastikan tidak ada tunggakan atas nama usaha, karena kewajiban yang belum beres dapat menjadi beban setelah serah terima."
+        },
+        {
+          "note": "Catatan: ringkasan ini bukan nasihat hukum maupun nasihat pajak."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Tax",
+      "title": "Badung council highlights hotel and restaurant tax arrears of more than IDR 800 billion",
+      "summary": "Commission I of the Badung Regional Council highlighted hotel and restaurant tax (PHR) arrears in Badung of more than IDR 800 billion, as well as a shortage of about 6,000 public-service workers, at a working meeting on 11 November 2026.",
+      "body": [
+        {
+          "p": "At a working meeting with regency agencies at the Badung Regional Council building on Wednesday, 11 November 2026, Commission I, chaired by Deputy Chair I Gusti Lanang Umbara, highlighted hotel and restaurant tax (PHR) arrears in Badung Regency said to exceed IDR 800 billion."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "PHR arrears in Badung exceed IDR 800 billion. Lanang Umbara stressed that the tax belongs to the regional government and the people of Badung: it is money entrusted by tourists through hotel and restaurant transactions and should not be held back by business owners.",
+            "The meeting also noted a shortage of about 6,000 public-service workers, from teachers and school administrative staff to health workers, Satpol PP officers and firefighters.",
+            "Attendees included Badung Satpol PP head I Gusti Agung Ketut Suryanegara and investment and licensing office head Made Surya Darma. The findings will feed into the Badung government's work programme for the 2027 budget year.",
+            "The report did not specify how many taxpayers are in arrears or a collection schedule."
+          ]
+        },
+        {
+          "h": "What it means for buyers, investors and accommodation owners"
+        },
+        {
+          "p": "PHR is an obligation of hotel, villa and restaurant operators. Arrears of this size make stricter regional tax collection and audits in Badung likely. Bali Are Property (an independent agency since 2009) advises buyers of operating hotels or villas to ask for proof of regional tax payments for recent years and to make sure there are no arrears in the business's name, because unresolved obligations can become a burden after handover."
+        },
+        {
+          "note": "Note: this summary is not legal or tax advice."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Налоги",
+      "title": "Совет Бадунга указал на недоимку по налогу с отелей и ресторанов более 800 млрд рупий",
+      "summary": "Комиссия I регионального совета Бадунга на рабочем совещании 11 ноября 2026 года указала на недоимку по налогу с отелей и ресторанов (PHR) в Бадунге более 800 млрд рупий, а также на нехватку около 6000 работников госуслуг.",
+      "body": [
+        {
+          "p": "На рабочем совещании с ведомствами округа в здании регионального совета Бадунга в среду, 11 ноября 2026 года, Комиссия I под председательством заместителя председателя И Густи Лананга Умбары указала на недоимку по налогу с отелей и ресторанов (PHR) в округе Бадунг, которая, по его словам, превышает 800 млрд рупий."
+        },
+        {
+          "h": "Главные факты"
+        },
+        {
+          "ul": [
+            "Недоимка по PHR в Бадунге превышает 800 млрд рупий. Лананг Умбара подчеркнул, что этот налог принадлежит местным властям и жителям Бадунга: это деньги, доверенные туристами через оплату отелей и ресторанов, и предприниматели не должны их удерживать.",
+            "На совещании также отметили нехватку около 6000 работников госуслуг — от учителей и школьных администраторов до медиков, сотрудников Satpol PP и пожарных.",
+            "В совещании участвовали, в частности, глава Satpol PP Бадунга И Густи Агунг Кетут Сурьянегара и глава департамента инвестиций и лицензирования Маде Сурья Дарма. Итоги лягут в основу рабочей программы администрации Бадунга на 2027 бюджетный год.",
+            "Число должников и график взыскания в публикации не указаны."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей, инвесторов и владельцев объектов размещения"
+        },
+        {
+          "p": "PHR — обязанность операторов отелей, вилл и ресторанов. Недоимка такого размера делает вероятным ужесточение взыскания и проверок местных налогов в Бадунге. Bali Are Property (независимое агентство с 2009 года) советует покупателям действующих отелей или вилл запросить подтверждения уплаты местных налогов за последние годы и убедиться, что за бизнесом нет долгов, поскольку неурегулированные обязательства могут лечь на нового владельца после передачи."
+        },
+        {
+          "note": "Примечание: этот обзор не является юридической или налоговой консультацией."
+        }
+      ]
+    }
+  },
+  {
     "slug": "ump-bali-2027-naik-42-persen-hotel-villa",
     "date": "2026-11-23",
     "ig": {
