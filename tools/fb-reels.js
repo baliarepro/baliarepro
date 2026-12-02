@@ -23,7 +23,8 @@ async function main() {
   if (!fs.existsSync(file) || !fs.existsSync(metaF)) { console.log("Tidak ada video Reel untuk Facebook."); return; }
   const { slug, caption, noFb } = JSON.parse(fs.readFileSync(metaF, "utf8"));
   if (noFb) { console.log("Video ini khusus TikTok — Facebook Reels dilewati."); return; }
-  if (state.posted[slug]) { console.log(`${slug} sudah ada di Facebook Reels.`); return; }
+  const { recentDrop, dropTs } = require("./ig-reels.js"), dr = recentDrop(slug); // harga turun setelah Reel FB terakhir → boleh tayang ulang
+  if (state.posted[slug] && !(dr && dropTs(dr) > Date.parse(state.posted[slug].at || 0))) { console.log(`${slug} sudah ada di Facebook Reels.`); return; }
   const FB = require("./fb-post.js");
   try {
     const pg = await FB.page();

@@ -213,7 +213,7 @@ async function main() {
     live = live.filter((l) => state.posted[l.slug] && !fb[l.slug]).sort((x, y) => (state.posted[x.slug].at || "").localeCompare(state.posted[y.slug].at || ""));
   }
   const l = live[0];
-  if (l && !FB_BACKLOG) { const d = recentDrop(l.slug); if (d && (!state.posted[l.slug] || want || dropTs(d) > Date.parse(state.posted[l.slug].at || 0))) { l.drop = d; console.log("Harga turun: " + d.from + " → " + d.to); } }
+  if (l) { const d = recentDrop(l.slug); if (d && (!state.posted[l.slug] || want || dropTs(d) > Date.parse(state.posted[l.slug].at || 0))) { l.drop = d; console.log("Harga turun: " + d.from + " → " + d.to); } }
   if (!l) { console.log(FB_BACKLOG ? "Tidak ada Reel lama yang belum ada di Facebook." : "Tidak ada listing baru untuk Reel."); return; }
   const { igId, token, username } = NO_IG ? {} : await IG.connect(igState, null);
   console.log((TT_ONLY ? "Hanya TikTok" : FB_BACKLOG ? "Hanya Facebook Reels" : "Akun Instagram: @" + username) + " · Reel untuk " + l.slug);
