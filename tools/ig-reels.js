@@ -46,6 +46,15 @@ h1{font:800 70px/1.04 "Bricolage Grotesque",Arial,sans-serif;letter-spacing:-.01
 .chips div{border:2.5px solid rgba(246,242,234,.4);border-radius:20px;padding:20px 28px;font-size:44px;font-weight:600;background:rgba(18,63,54,.55)}
 .chips small{display:block;font-size:24px;color:#A9BDB7;text-transform:uppercase;letter-spacing:.06em;font-weight:500;margin-bottom:4px}`;
 
+// Harga turun ≤30 hari (tools/listing-meta.json, ditulis build) → Reel/Story memakai label "HARGA TURUN" (permintaan pemilik 2 Des 2026)
+function recentDrop(slug) {
+  try {
+    const d = (JSON.parse(fs.readFileSync(path.join(ROOT, "tools/listing-meta.json"), "utf8"))[slug] || {}).drop;
+    return d && Date.now() - Date.parse(d.ts || d.at + "T00:00:00+08:00") <= 30 * 864e5 ? d : null;
+  } catch (e) { return null; }
+}
+const dropTs = (d) => Date.parse(d.ts || d.at + "T00:00:00+08:00");
+
 function frames(l, d, photos) {
   const pick = ["Luas tanah", "Luas bangunan", "Kamar tidur", "Sertifikat", "Legalitas", "ITR", "ITR / Zonasi", "Zonasi", "Zona", "Posisi", "View", "Hadap", "Lingkungan", "Kontur", "Kolam renang"];
   const specs = pick.map((k) => d.specs.find((s) => s[0] === k)).filter(Boolean);
@@ -55,7 +64,7 @@ function frames(l, d, photos) {
   const chips = (arr) => `<div class="chips">${arr.map((s) => `<div><small>${esc(s[0])}</small>${esc(s[1])}</div>`).join("")}</div>`;
   const others = d.prices.filter((p) => p !== d.main).slice(0, 2);
   const out = [];
-  out.push(`${ph(photos[0])}${top("DIJUAL")}<div class="panel"><div class="loc">📍 ${esc(l.eyebrow)} · Bali</div><h1>${esc(l.title)}</h1>${d.main ? `<div class="price"><b>${esc(d.main.value)}</b><span>${esc(d.main.label)}</span></div>` : ""}</div>`);
+  out.push(`${ph(photos[0])}${top(l.drop ? "🔻 Harga turun" : "DIJUAL")}<div class="panel"><div class="loc">📍 ${esc(l.eyebrow)} · Bali</div><h1>${esc(l.title)}</h1>${d.main ? `<div class="price"><b>${esc(d.main.value)}</b><span>${l.drop && l.drop.from ? `Sebelumnya <s>${esc(l.drop.from)}</s> · ` : ""}${esc(d.main.label)}</span></div>` : ""}</div>`);
   const rest = photos.slice(1);
   const groups = [specs.slice(0, 2), specs.slice(2, 4)];
   rest.forEach((p, i) => {
@@ -179,6 +188,10 @@ async function main() {
   let live = all.filter((l) => !l.hidden && !l.sold && photosOf(l.slug).length >= 2 && (want ? l.slug === want : NO_IG || !state.posted[l.slug]));
   const igAt = (s) => (igState.posted && igState.posted[s] && igState.posted[s].at) || "9999";
   live.sort((x, y) => igAt(x.slug).localeCompare(igAt(y.slug)));
+  if (!want && !NO_IG) { // harga turun setelah Reel terakhirnya → didahulukan & diposting ulang
+    const drops = all.filter((l) => { const d = recentDrop(l.slug); return d && !l.hidden && !l.sold && photosOf(l.slug).length >= 2 && state.posted[l.slug] && dropTs(d) > Date.parse(state.posted[l.slug].at || 0); });
+    live = [...drops, ...live.filter((l) => !drops.includes(l))];
+  }
   if (TT_ONLY && !want) {
     // Draft TikTok siang (jadwal ke-2, permintaan pemilik 23 Nov 2026): jangan ambil calon Reel malam ini;
     // dahulukan listing yang belum pernah dikirim ke TikTok (yang Reel IG-nya sudah tayang dulu), lalu putar ulang yang terkirim ≥14 hari lalu.
@@ -200,6 +213,7 @@ async function main() {
     live = live.filter((l) => state.posted[l.slug] && !fb[l.slug]).sort((x, y) => (state.posted[x.slug].at || "").localeCompare(state.posted[y.slug].at || ""));
   }
   const l = live[0];
+  if (l && !FB_BACKLOG) { const d = recentDrop(l.slug); if (d && (!state.posted[l.slug] || want || dropTs(d) > Date.parse(state.posted[l.slug].at || 0))) { l.drop = d; console.log("Harga turun: " + d.from + " → " + d.to); } }
   if (!l) { console.log(FB_BACKLOG ? "Tidak ada Reel lama yang belum ada di Facebook." : "Tidak ada listing baru untuk Reel."); return; }
   const { igId, token, username } = NO_IG ? {} : await IG.connect(igState, null);
   console.log((TT_ONLY ? "Hanya TikTok" : FB_BACKLOG ? "Hanya Facebook Reels" : "Akun Instagram: @" + username) + " · Reel untuk " + l.slug);
@@ -208,7 +222,7 @@ async function main() {
     const v = await render(l, dir, Object.keys(state.posted).length);
     console.log("video", v.seconds + " dtk,", (fs.statSync(v.file).size / 1e6).toFixed(1) + " MB");
     const SEO = require("./seo-titles.js");
-    const cap = IG.caption(l, SEO[l.slug]).replace(/^🏝️ /, "🎥 ");
+    const cap = l.drop ? "🎥 " + IG.caption(l, SEO[l.slug], true) : IG.caption(l, SEO[l.slug]).replace(/^🏝️ /, "🎥 ");
     if (process.env.REEL_KEEP) { // salinan untuk draft TikTok (tools/tiktok-post.js, langkah berikutnya di reels.yml)
       fs.mkdirSync(process.env.REEL_KEEP, { recursive: true });
       fs.copyFileSync(v.file, path.join(process.env.REEL_KEEP, "reel.mp4"));
@@ -227,4 +241,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
-module.exports = { render, frames, parse, photosOf, upload, FONTS, BASE_CSS, MARK, W, H, esc };
+module.exports = { recentDrop, dropTs, render, frames, parse, photosOf, upload, FONTS, BASE_CSS, MARK, W, H, esc };

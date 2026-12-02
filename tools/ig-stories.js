@@ -21,13 +21,15 @@ function pick(state, all, want) {
   const live = all.filter((l) => !l.hidden && !l.sold && R.photosOf(l.slug).length >= 1 && (!want || l.slug === want));
   if (want) return live[0] || null;
   const now = Date.now(), last = (s) => { const a = state.posted[s]; return a && a.length ? Date.parse(a[a.length - 1].at) : 0; };
+  const drop = live.find((l) => { const d = R.recentDrop(l.slug); return d && R.dropTs(d) > last(l.slug); }); // harga turun → Story baru
+  if (drop) return drop;
   const fresh = live.filter((l) => !last(l.slug) && ig.posted[l.slug] && now - Date.parse(ig.posted[l.slug].at) < 3 * 864e5);
   if (fresh.length) return fresh.sort((a, b) => ig.posted[b.slug].at.localeCompare(ig.posted[a.slug].at))[0];
   return live.sort((a, b) => last(a.slug) - last(b.slug) || ((ig.posted[a.slug] || {}).at || "").localeCompare((ig.posted[b.slug] || {}).at || ""))[0] || null;
 }
 
 function html(l) {
-  const d = R.parse(l), ph = R.photosOf(l.slug)[0];
+  const d = R.parse(l), ph = R.photosOf(l.slug)[0], drop = R.recentDrop(l.slug);
   const u = "data:image/jpeg;base64," + fs.readFileSync(ph).toString("base64");
   const fmt = { "Luas tanah": (v) => "tanah " + v, "Luas bangunan": (v) => "bangunan " + v, "Kamar tidur": (v) => v + " KT", "Sertifikat": (v) => v, "Zona": (v) => "zona " + v.toLowerCase(), "ITR": (v) => "ITR " + v };
   const specs = Object.keys(fmt).map((k) => { const x = d.specs.find((s) => s[0] === k); return x && fmt[k](x[1].replace(/ \(.*\)/, "")); })
@@ -45,9 +47,9 @@ h1{font-size:${l.title.length > 48 ? 58 : 66}px;margin-bottom:22px}
 .cta .web{font:500 30px "JetBrains Mono",monospace;color:#D9A441;letter-spacing:.04em}
 </style></head><body>
 <div class="bg" style="background-image:url('${u}')"></div><div class="ph" style="background-image:url('${u}')"></div>
-<div class="top"><div class="brand">${R.MARK}<span>Bali Are Property</span></div><div class="tag">Dijual</div></div>
+<div class="top"><div class="brand">${R.MARK}<span>Bali Are Property</span></div><div class="tag">${drop ? "🔻 Harga turun" : "Dijual"}</div></div>
 <div class="panel"><div class="loc">📍 ${R.esc(l.eyebrow)} · Bali</div><h1>${R.esc(l.title)}</h1>
-${d.main ? `<div class="price"><b>${R.esc(d.main.value)}</b><span>${R.esc(d.main.label)}</span></div>` : ""}
+${d.main ? `<div class="price"><b>${R.esc(d.main.value)}</b><span>${drop && drop.from ? `Sebelumnya <s>${R.esc(drop.from)}</s> · ` : ""}${R.esc(d.main.label)}</span></div>` : ""}
 ${specs.length ? `<div class="facts">${specs.map((s) => `<span>${R.esc(s)}</span>`).join("")}</div>` : ""}</div>
 <div class="cta"><div class="wa">DM / WA +62 812 868 080</div><div class="web">baliareproperty.com · link di bio</div></div>
 </body></html>`;
