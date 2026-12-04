@@ -150,6 +150,34 @@ module.exports = {
     id: { t: "Dijual Villa Mewah 5 Kamar View Sawah di Pererenan, Bali", d: "Villa mewah tanah 550 m², bangunan 585 m², 5 KT, private pool, gym, 3 menit ke pantai. Freehold Rp22 M, leasehold 25 th Rp18 M, sewa Rp2 M/th. Info via WhatsApp." },
     en: { t: "Luxury 5-Bedroom Rice-View Villa for Sale in Pererenan, Bali", d: "Luxury villa, 550 m² land, 585 m² building, 5 beds, private pool, gym, 3 min to the beach. Freehold IDR 22B, 25-yr leasehold 18B, rent 2B/yr. Ask on WhatsApp." },
     ru: { t: "Продажа роскошной виллы с 5 спальнями и видом на рис в Перененане", d: "Вилла: участок 550 м², дом 585 м², 5 спален, бассейн, спортзал, 3 мин до пляжа. Freehold 22 млрд, лизхолд 25 лет 18 млрд, аренда 2 млрд IDR/год. Пишите в WhatsApp." } },
+  "villa-6-kamar-tanah-509-m2-leasehold-di-kerobokan": {
+    id: { t: "Dijual Leasehold Villa 6 Kamar Tanah 509 m² di Kerobokan, Bali", d: "Villa 2 lantai 6 KT 7 KM, bangunan 419 m², private pool, view sawah, selesai 2024. Leasehold s.d. 2059 US$825.000, PBG & SLF. Info via WhatsApp." },
+    en: { t: "6-Bedroom Leasehold Villa for Sale, 509 m², Kerobokan, Bali", d: "Two-storey villa, 6 bed 7 bath, 419 m² build, private pool, rice field views, built 2024. Leasehold to 2059 US$825,000, PBG & SLF. Ask on WhatsApp." },
+    ru: { t: "Продажа виллы с 6 спальнями, 509 м², лизхолд, Керобокан, Бали", d: "Двухэтажная вилла, 6 спален, 7 ванных, 419 м², бассейн, вид на рис, 2024 г. Лизхолд до 2059 г. 825 000 $, PBG и SLF. Пишите в WhatsApp." } },
+  "villa-6-kamar-tanah-545-m2-leasehold-di-kerobokan": {
+    id: { t: "Dijual Leasehold Villa 6 Kamar Tanah 545 m² di Kerobokan, Bali", d: "Villa 2 lantai 6 KT 7 KM, bangunan 419 m², private pool, taman tropis, selesai 2024. Leasehold s.d. 2059 US$825.000, PBG & SLF. Info via WhatsApp." },
+    en: { t: "6-Bedroom Leasehold Villa for Sale, 545 m², Kerobokan, Bali", d: "Two-storey villa, 6 bed 7 bath, 419 m² build, private pool, tropical garden, built 2024. Leasehold to 2059 US$825,000, PBG & SLF. Ask on WhatsApp." },
+    ru: { t: "Продажа виллы с 6 спальнями, 545 м², лизхолд, Керобокан, Бали", d: "Двухэтажная вилла, 6 спален, 7 ванных, 419 м², бассейн, тропический сад, 2024 г. Лизхолд до 2059 г. 825 000 $, PBG и SLF. Пишите в WhatsApp." } },
+  "villa-3-kamar-private-pool-leasehold-di-kerobokan": {
+    id: { t: "Dijual Leasehold Villa 3 Kamar Private Pool di Kerobokan, Bali", d: "Villa 1 lantai, tanah 301 m², bangunan 170 m², 3 KT, kolam courtyard, selesai 2024. Leasehold s.d. 2059 US$300.000, PBG & SLF. Info via WhatsApp." },
+    en: { t: "3-Bedroom Pool Villa for Sale, Leasehold, Kerobokan, Bali", d: "Single-storey villa, 301 m² land, 170 m² build, 3 beds, courtyard pool, built 2024. Leasehold to 2059 US$300,000, PBG & SLF. Ask on WhatsApp." },
+    ru: { t: "Продажа виллы с 3 спальнями и бассейном, лизхолд, Керобокан", d: "Одноэтажная вилла, участок 301 м², дом 170 м², 3 спальни, бассейн во дворе, 2024 г. Лизхолд до 2059 г. 300 000 $, PBG и SLF. Пишите в WhatsApp." } },
+  "villa-2-kamar-tanah-229-m2-leasehold-di-kerobokan": {
+    id: { t: "Dijual Leasehold Villa 2 Kamar View Sawah di Kerobokan, Bali", d: "Villa 1 lantai, tanah 229 m², bangunan 140 m², 2 KT, private pool, view sawah, selesai 2024. Leasehold s.d. 2059 US$245.000, PBG & SLF. Info WhatsApp." },
+    en: { t: "2-Bedroom Rice-View Villa for Sale, Leasehold, Kerobokan, Bali", d: "Single-storey villa, 229 m² land, 140 m² build, 2 beds, private pool, rice field view, built 2024. Leasehold to 2059 US$245,000, PBG & SLF. Ask on WhatsApp." },
+    ru: { t: "Продажа виллы с 2 спальнями и видом на рис, Керобокан, Бали", d: "Одноэтажная вилла, участок 229 м², дом 140 м², 2 спальни, бассейн, вид на рис, 2024 г. Лизхолд до 2059 г. 245 000 $, PBG и SLF. Пишите в WhatsApp." } },
+  "villa-2-kamar-tanah-216-m2-leasehold-di-kerobokan": {
+    id: { t: "Dijual Leasehold Villa 2 Kamar Private Pool di Kerobokan, Bali", d: "Villa 1 lantai, tanah 216 m², bangunan 140 m², 2 KT, private pool, taman tropis, selesai 2024. Leasehold s.d. 2059 US$245.000, PBG & SLF. Info WhatsApp." },
+    en: { t: "2-Bedroom Pool Villa for Sale, Leasehold, Kerobokan, Bali", d: "Single-storey villa, 216 m² land, 140 m² build, 2 beds, private pool, tropical garden, built 2024. Leasehold to 2059 US$245,000, PBG & SLF. Ask on WhatsApp." },
+    ru: { t: "Продажа виллы с 2 спальнями и бассейном, лизхолд, Керобокан", d: "Одноэтажная вилла, участок 216 м², дом 140 м², 2 спальни, бассейн, тропический сад, 2024 г. Лизхолд до 2059 г. 245 000 $, PBG и SLF. Пишите в WhatsApp." } },
+  "villa-6-kamar-tanah-1747-m2-leasehold-di-kerobokan": {
+    id: { t: "Dijual Leasehold Villa Mewah 6 Kamar 1.747 m² di Kerobokan, Bali", d: "Villa mewah bangunan 600 m², 6 KT, private pool, taman luas, home theater, biliar, zona pariwisata. Leasehold s.d. 2066 US$1,8 jt. Info via WhatsApp." },
+    en: { t: "Luxury 6-Bedroom Leasehold Villa, 1,747 m², Kerobokan, Bali", d: "Luxury villa, 600 m² build, 6 beds, private pool, large garden, home theater, billiards, tourism zone. Leasehold to 2066 US$1.8M. Ask on WhatsApp." },
+    ru: { t: "Продажа роскошной виллы с 6 спальнями, 1 747 м², Керобокан", d: "Вилла 600 м², 6 спален, бассейн, большой сад, кинотеатр, бильярд, туристическая зона. Лизхолд до 2066 г. 1,8 млн $. Пишите в WhatsApp." } },
+  "villa-9-kamar-tanah-3470-m2-leasehold-di-bedulu": {
+    id: { t: "Dijual Leasehold Villa 9 Kamar View Lembah 3.470 m² di Bedulu, Bali", d: "Estate villa dekat Ubud, bangunan 567 m², 9 KT, pool, shala yoga, view lembah hutan. Leasehold s.d. 2068 US$2 jt, IMB. Info via WhatsApp." },
+    en: { t: "9-Bedroom Valley-View Leasehold Villa, 3,470 m², Bedulu, Bali", d: "Villa estate near Ubud, 567 m² build, 9 beds, pool, yoga shala, jungle valley views. Leasehold to 2068 US$2M, IMB permit. Ask on WhatsApp." },
+    ru: { t: "Продажа виллы с 9 спальнями и видом на долину, Бедулу, Бали", d: "Поместье у Убуда: дом 567 м², 9 спален, бассейн, шала для йоги, вид на долину. Лизхолд до 2068 г. 2 млн $, IMB. Пишите в WhatsApp." } },
   "villa-3-kamar-tidur-dengan-pool-dan-rooftop-di-pererenan": {
     id: { t: "Dijual Villa 3 Kamar dengan Pool & Rooftop di Pererenan, Bali", d: "Villa modern 2,5 lantai, tanah 191 m², bangunan 280 m², 3 KT, private pool, rooftop. Unit terakhir: leasehold 20 th Rp4 M atau freehold Rp6,8 M. Info via WhatsApp." },
     en: { t: "3-Bedroom Villa with Pool & Rooftop for Sale in Pererenan, Bali", d: "Modern 2.5-storey villa, 191 m² land, 280 m² building, 3 beds, private pool, rooftop. Last unit: 20-yr leasehold IDR 4B or freehold IDR 6.8B. Ask on WhatsApp." },
