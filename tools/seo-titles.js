@@ -3,6 +3,10 @@
 // d = deskripsi (±140–165 karakter: fakta utama + harga + ajakan WhatsApp). Fakta HANYA dari kartu di listings.html.
 // H1 di halaman tetap memakai judul kartu. Listing baru: tambahkan entri di sini dengan slug yang sama.
 module.exports = {
+  "rumah-semi-villa-4-kamar-tidur-di-sidakarya": {
+    id: { t: "Dijual Rumah Semi Villa 4 KT dengan Kolam di Sidakarya, Denpasar Bali", d: "Rumah 2 lantai 4 KT, tanah 354 m², bangunan 220 m², kolam renang, carport 4 mobil, posisi pojok, SHM, ±5 menit ke Pantai Sanur. Rp5,9 M. Tanya via WhatsApp." },
+    en: { t: "4-Bed Semi-Villa House with Pool for Sale in Sidakarya, Denpasar Bali", d: "2-storey 4-bed house, 354 m² land, 220 m² building, pool, 4-car carport, corner plot, SHM freehold, ±5 min to Sanur beach. IDR 5.9B. Ask on WhatsApp." },
+    ru: { t: "Продажа дома-полувиллы с 4 спальнями и бассейном, Сидакарья, Бали", d: "Двухэтажный дом, 4 спальни, участок 354 м², дом 220 м², бассейн, навес на 4 машины, угловой, SHM, ±5 мин до пляжа Санура. 5,9 млрд IDR. WhatsApp." } },
   "tanah-ocean-view-456-m2-new-kuta-golf": {
     id: { t: "Dijual Tanah Ocean View 456 m² depan New Kuta Golf, Pecatu Bali", d: "Tanah 456 m² SHM zona pariwisata, ocean & sunset view, depan New Kuta Golf. ±500 m ke Pantai Balangan. Rp1,7 M/are, total Rp7,752 M nego. Tanya via WhatsApp." },
     en: { t: "456 m² Ocean-View Land for Sale by New Kuta Golf, Pecatu, Bali", d: "456 m² SHM plot, tourism zoning, ocean & sunset views, facing New Kuta Golf; ±500 m to Balangan Beach. IDR 1.7B/are, total IDR 7.752B, negotiable. WhatsApp us." },
