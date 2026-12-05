@@ -323,9 +323,18 @@ code{background:var(--green-soft);padding:1px 5px;border-radius:5px;font-size:14
     (function poll() {
       if (++n > 40) return;
       gh("/actions/runs?head_sha=" + sha).then(function (r) {
-        var run = r.workflow_runs && r.workflow_runs[0];
+        // hanya workflow "Build website" (workflow lain di commit yang sama boleh "skipped")
+        var run = (r.workflow_runs || []).filter(function (x) { return /build\.yml$/.test(x.path || "") || x.name === "Build website"; })[0];
         if (!run || run.status !== "completed") return setTimeout(poll, 15000);
-        if (run.conclusion === "success") toast("✓ Website sudah diperbarui.", false, 8000);
+        if (run.conclusion === "cancelled") { // digantikan build commit berikutnya → pantau build terbaru
+          return gh("/actions/workflows/build.yml/runs?per_page=1").then(function (q) {
+            var l = q.workflow_runs && q.workflow_runs[0];
+            if (!l || l.status !== "completed") return setTimeout(poll, 15000);
+            if (l.conclusion === "success" || l.conclusion === "skipped") toast("✓ Website sudah diperbarui.", false, 8000);
+            else toast("Update website gagal (" + l.conclusion + "). Kabari Claude untuk dicek.", true, 0);
+          });
+        }
+        if (run.conclusion === "success" || run.conclusion === "skipped") toast("✓ Website sudah diperbarui.", false, 8000);
         else toast("Update website gagal (" + run.conclusion + "). Kabari Claude untuk dicek.", true, 0);
       }).catch(function () {});
     })();
