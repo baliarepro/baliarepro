@@ -5,6 +5,577 @@
 //    pts: [3 fakta ≤70 karakter], arti: 1 kalimat "artinya bagi Anda" ≤110 karakter}. Tanpa ig, slide dibuat otomatis dari judul & isi.
 const NEWS = [
   {
+    "slug": "wisman-bali-oktober-2026-okupansi-hotel-tertinggi",
+    "date": "2026-12-07",
+    "ig": {
+      "stat": "64,68%",
+      "statL": "okupansi hotel bintang Bali Oktober 2026, tertinggi di Indonesia",
+      "h": "Okupansi hotel Bali tertinggi nasional di Oktober 2026",
+      "pts": [
+        "608.376 kunjungan wisman di Oktober, naik 2,27% dari Oktober 2025",
+        "Jan–Okt 2026: 5.845.504 wisman, hanya turun 0,80% dari 2025",
+        "Australia 1,47 juta & China 500 ribu, sama-sama naik di atas 7%"
+      ],
+      "arti": "Permintaan kamar tetap kuat; hitung target sewa villa dengan data okupansi resmi, bukan janji brosur."
+    },
+    "sources": [
+      {
+        "t": "ANTARA Bali – BPS Bali prakirakan kedatangan wisman 2026 tak beda jauh dari 2025 (1 Des 2026)",
+        "u": "https://bali.antaranews.com/berita/420487/bps-bali-prakirakan-kedatangan-wisman-2026-tak-beda-jauh-dari-2025"
+      },
+      {
+        "t": "Info Denpasar (ANTARA) – BPS catat Bali dan Bengkulu pimpin tingkat hunian hotel berbintang (1 Des 2026)",
+        "u": "https://www.infodenpasar.id/news/bps-catat-bali-dan-bengkulu-pimpin-tingkat-hunian-hotel-berbintang/"
+      },
+      {
+        "t": "BPS – Oktober 2026: kunjungan wisman 1,33 juta, TPK hotel bintang 53,84 persen (1 Des 2026)",
+        "u": "https://www.bps.go.id/id/pressrelease/2026/12/01/169651/oktober-2026--kunjungan-wisman-di-indonesia-mencapai-1-33-juta-kunjungan--jumlah-perjalanan-wisnus-98-95-juta--jumlah-perjalanan-wisnas-713-58-ribu--dan-tingkat-penghunian-kamar--tpk--di-hotel-bintang-53-84-persen-.html"
+      }
+    ],
+    "id": {
+      "tag": "Pasar hotel",
+      "title": "Okupansi hotel bintang Bali 64,68% di Oktober 2026, tertinggi nasional; wisman Januari–Oktober nyaris setara 2025",
+      "summary": "BPS mencatat 608.376 kunjungan wisman langsung ke Bali pada Oktober 2026 (naik 2,27% dibanding Oktober 2025) dan tingkat penghunian kamar hotel bintang 64,68%, tertinggi di Indonesia.",
+      "body": [
+        {
+          "p": "Badan Pusat Statistik (BPS) merilis data pariwisata Oktober 2026 pada 1 Desember 2026. Untuk Bali, angkanya menunjukkan permintaan yang tetap kuat menjelang musim liburan akhir tahun."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Kunjungan wisman langsung ke Bali pada Oktober 2026: 608.376, turun 6,43% dari September, tetapi naik 2,27% dibanding Oktober 2025.",
+            "Kumulatif Januari–Oktober 2026: 5.845.504 kunjungan, turun tipis 0,80% dari 5.892.722 pada periode yang sama 2025.",
+            "Pasar terbesar Januari–Oktober: Australia 1.469.497 (naik 7,77%), China 500.322 (naik 7,33%), India 435.665 (turun 7,16%), Inggris 256.656, dan Prancis 237.011.",
+            "Tingkat penghunian kamar (TPK) hotel bintang Bali pada Oktober 2026 mencapai 64,68%, tertinggi di antara semua provinsi, di atas Bengkulu (62,68%) dan DKI Jakarta (60,32%). Rata-rata nasional 53,84%.",
+            "Kepala BPS Bali Agus Gede Hendrayana Hermawan berharap November dan Desember tumbuh dibanding tahun lalu agar total 2026 minimal menyamai 2025, sekitar 6,9 juta kunjungan."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer, investor, dan pemilik lahan"
+        },
+        {
+          "p": "Meski jumlah wisman tahun ini relatif datar, okupansi hotel bintang Bali tetap yang tertinggi di Indonesia, dan pasar Australia serta China tumbuh. Bagi investor villa sewa, ini sinyal bahwa permintaan menginap masih sehat, tetapi persaingan antar-akomodasi juga ketat. Bali Are Property (agen independen sejak 2009) menyarankan calon buyer menghitung proyeksi sewa dengan angka okupansi yang wajar dan data resmi seperti BPS, bukan asumsi okupansi tinggi sepanjang tahun, serta memastikan villa memiliki izin usaha akomodasi yang lengkap."
+        },
+        {
+          "note": "Informasi ini bukan nasihat investasi. Kinerja sewa setiap properti berbeda tergantung lokasi, harga, dan pengelolaan."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Hotel market",
+      "title": "Bali star-hotel occupancy hits 64.68% in October 2026, highest in Indonesia; January–October arrivals almost level with 2025",
+      "summary": "Statistics Indonesia (BPS) recorded 608,376 direct foreign visits to Bali in October 2026 (up 2.27% on October 2025) and a star-hotel room occupancy rate of 64.68%, the highest in Indonesia.",
+      "body": [
+        {
+          "p": "Statistics Indonesia (BPS) released its October 2026 tourism data on 1 December 2026. For Bali, the figures show demand holding up well ahead of the year-end holiday season."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "Direct foreign visits to Bali in October 2026: 608,376, down 6.43% from September but up 2.27% on October 2025.",
+            "January–October 2026 cumulative: 5,845,504 visits, a slight 0.80% decline from 5,892,722 in the same period of 2025.",
+            "Largest markets January–October: Australia 1,469,497 (up 7.77%), China 500,322 (up 7.33%), India 435,665 (down 7.16%), the UK 256,656 and France 237,011.",
+            "Bali's star-hotel room occupancy rate (TPK) in October 2026 reached 64.68%, the highest of all provinces, ahead of Bengkulu (62.68%) and DKI Jakarta (60.32%). The national average was 53.84%.",
+            "BPS Bali head Agus Gede Hendrayana Hermawan hopes November and December will grow year on year so that 2026 at least matches 2025, at around 6.9 million visits."
+          ]
+        },
+        {
+          "h": "What it means for buyers, investors and landowners"
+        },
+        {
+          "p": "Although foreign arrivals are roughly flat this year, Bali's star-hotel occupancy remains the highest in Indonesia, and the Australian and Chinese markets are growing. For rental-villa investors this signals that demand for stays is still healthy, but competition between accommodations is also tight. Bali Are Property (an independent agency since 2009) advises buyers to model rental returns with realistic occupancy and official data such as BPS, not an assumption of high occupancy all year, and to make sure the villa holds a complete accommodation business licence."
+        },
+        {
+          "note": "This is not investment advice. Rental performance differs for each property depending on location, price and management."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Гостиничный рынок",
+      "title": "Загрузка звёздных отелей Бали в октябре 2026 года — 64,68%, самая высокая в Индонезии; турпоток за январь–октябрь почти на уровне 2025 года",
+      "summary": "Статистическое управление Индонезии (BPS) зафиксировало 608 376 прямых визитов иностранных туристов на Бали в октябре 2026 года (на 2,27% больше, чем в октябре 2025-го) и загрузку звёздных отелей 64,68% — самую высокую в Индонезии.",
+      "body": [
+        {
+          "p": "Статистическое управление Индонезии (BPS) опубликовало туристические данные за октябрь 2026 года 1 декабря 2026 года. По Бали цифры показывают, что спрос остаётся устойчивым перед сезоном новогодних праздников."
+        },
+        {
+          "h": "Главные факты"
+        },
+        {
+          "ul": [
+            "Прямые визиты иностранных туристов на Бали в октябре 2026 года: 608 376 — на 6,43% меньше, чем в сентябре, но на 2,27% больше, чем в октябре 2025 года.",
+            "За январь–октябрь 2026 года: 5 845 504 визита — небольшое снижение на 0,80% по сравнению с 5 892 722 за тот же период 2025 года.",
+            "Крупнейшие рынки за январь–октябрь: Австралия 1 469 497 (рост 7,77%), Китай 500 322 (рост 7,33%), Индия 435 665 (снижение 7,16%), Великобритания 256 656 и Франция 237 011.",
+            "Загрузка номеров (TPK) звёздных отелей Бали в октябре 2026 года достигла 64,68% — максимум среди всех провинций, выше Бенгкулу (62,68%) и Джакарты (60,32%). Средний показатель по стране — 53,84%.",
+            "Глава BPS Бали Агус Геде Хендраяна Хермаван надеется на рост в ноябре и декабре в годовом выражении, чтобы итог 2026 года как минимум сравнялся с 2025-м — около 6,9 млн визитов."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей, инвесторов и владельцев земли"
+        },
+        {
+          "p": "Хотя турпоток в этом году примерно на уровне прошлого, загрузка звёздных отелей Бали остаётся самой высокой в Индонезии, а австралийский и китайский рынки растут. Для инвесторов в арендные виллы это сигнал, что спрос на проживание по-прежнему здоровый, но и конкуренция между объектами размещения высокая. Bali Are Property (независимое агентство с 2009 года) советует рассчитывать доходность аренды с реалистичной загрузкой и по официальным данным, например BPS, а не исходя из высокой загрузки круглый год, а также убедиться, что у виллы есть полная лицензия на бизнес по размещению."
+        },
+        {
+          "note": "Это не инвестиционная рекомендация. Доходность аренды у каждого объекта своя и зависит от локации, цены и управления."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "penertiban-galian-c-karangasem-harga-pasir-naik",
+    "date": "2026-12-07",
+    "ig": {
+      "stat": "Rp1 juta",
+      "statL": "harga pasir per truk di galian Karangasem, sebelumnya ±Rp800 ribu",
+      "h": "Galian C Karangasem ditertibkan, harga pasir & batu naik",
+      "pts": [
+        "Batu naik dari Rp1,1 juta jadi Rp1,3 juta per truk di lokasi galian",
+        "±250 truk antre di satu galian, muat bisa menunggu sampai 3 hari",
+        "Pemprov terbitkan 17 izin galian C baru: Selat, Bebandem, dan Kubu"
+      ],
+      "arti": "Bangun atau beli villa inden? Cek klausul harga material dan jadwal serah terima di kontrak."
+    },
+    "sources": [
+      {
+        "t": "IDN Times Bali – Angkutan Galian C di Karangasem Tersendat, Harga Pasir Naik (4 Des 2026)",
+        "u": "https://bali.idntimes.com/news/bali/harga-pasir-naik-gara-gara-antrean-galian-c-karangasem-00-ttspd-6pqgz2"
+      },
+      {
+        "t": "IDN Times Bali – Galian C di Karangasem Ditutup, Ratusan Sopir Truk Desak Solusi (4 Des 2026)",
+        "u": "https://bali.idntimes.com/news/bali/galian-c-di-karangasem-ditutup-ratusan-sopir-truk-desak-solusi-00-ttspd-5d55h2"
+      },
+      {
+        "t": "Bali Tribune – Galian C Ilegal Ditutup, Ratusan Sopir Truk Geruduk DPRD Karangasem (6 Des 2026)",
+        "u": "https://balitribune.co.id/content/galian-c-ilegal-ditutup-ratusan-sopir-truk-geruduk-dprd-karangasem"
+      },
+      {
+        "t": "Warta Bali – Isu Penertiban Galian C di Karangasem Picu Lonjakan Harga dan Antrean Panjang (3 Des 2026)",
+        "u": "https://wartabalionline.com/2026/12/03/isu-penertiban-galian-c-di-karangasem-picu-lonjakan-harga-dan-antrean-panjang/"
+      }
+    ],
+    "id": {
+      "tag": "Biaya konstruksi",
+      "title": "Penertiban galian C di Karangasem: truk antre berhari-hari, harga pasir dan batu naik",
+      "summary": "Penertiban tambang pasir dan batu (galian C) tak berizin di Karangasem membuat ratusan truk antre di tambang berizin dan harga pasir di lokasi galian naik dari sekitar Rp800 ribu menjadi Rp1 juta per truk.",
+      "body": [
+        {
+          "p": "Penertiban galian C (tambang pasir dan batu) di Kabupaten Karangasem pada akhir November hingga awal Desember 2026 mulai terasa pada rantai pasok material bangunan. Media lokal menyebut perlambatan ini berpotensi mengganggu pasokan untuk proyek konstruksi."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Sebagian besar lokasi galian ditutup karena masalah perizinan dan aktivitasnya terhenti hampir sebulan. Penutupan dilakukan aparat penegak hukum di sejumlah tambang di Kecamatan Selat, Bebandem, dan Kubu.",
+            "Harga pasir di lokasi galian naik dari sekitar Rp800 ribu menjadi Rp1 juta per truk, dan batu dari Rp1,1 juta menjadi Rp1,3 juta per truk. Seorang sopir menyebut pasir dijual ke konsumen lebih dari Rp2 juta per truk.",
+            "Di satu galian sekitar 250 truk mengantre. Sopir yang biasanya dua kali angkut sehari kini bisa menunggu hingga tiga hari untuk sekali muat.",
+            "Tambang berizin disebut hanya mampu melayani sekitar 50 truk per hari, sementara lebih dari 130 truk mengantre. Pemprov Bali baru menerbitkan 17 izin galian C baru di Karangasem: 4 di Selat, 4 di Bebandem, dan 9 di Kubu.",
+            "Pada 4 Desember 2026 sekitar 200 sopir dan pengusaha mendatangi DPRD Karangasem meminta percepatan izin bagi usaha yang memenuhi syarat. Ketua DPRD I Wayan Suastika berjanji berkoordinasi dengan instansi terkait dan pemprov."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer, investor, dan pemilik lahan"
+        },
+        {
+          "p": "Pasir dan batu adalah bahan dasar hampir semua bangunan, sehingga kenaikan harga dan antrean bisa menambah biaya dan memperlambat proyek villa maupun rumah. Bali Are Property (agen independen sejak 2009) menyarankan pemilik lahan yang akan membangun meminta penawaran kontraktor yang mencantumkan masa berlaku harga, dan buyer villa inden (off-plan) memeriksa klausul kenaikan harga material, jadwal serah terima, serta sanksi keterlambatan di kontrak sebelum membayar uang muka."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Construction costs",
+      "title": "Quarry crackdown in Karangasem: trucks queue for days as sand and stone prices rise",
+      "summary": "Enforcement against unlicensed sand and stone quarries (galian C) in Karangasem has left hundreds of trucks queuing at licensed pits, and the pit price of sand has risen from about Rp800,000 to Rp1 million per truckload.",
+      "body": [
+        {
+          "p": "Enforcement against galian C quarries (sand and stone mining) in Karangasem Regency from late November to early December 2026 is starting to be felt in the building-materials supply chain. Local media say the slowdown could disrupt supply for construction projects."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "Most quarry sites have been closed over permit problems, with activity halted for almost a month. The closures were carried out by law enforcement officers at a number of mines in Selat, Bebandem and Kubu districts.",
+            "The pit price of sand has risen from about Rp800,000 to Rp1 million per truckload, and stone from Rp1.1 million to Rp1.3 million per truckload. One driver said sand sells to customers for more than Rp2 million per truckload.",
+            "About 250 trucks were queuing at one quarry. Drivers who used to make two runs a day can now wait up to three days for a single load.",
+            "Licensed mines can reportedly serve only about 50 trucks a day, while more than 130 trucks are queuing. The Bali provincial government recently issued 17 new galian C permits in Karangasem: 4 in Selat, 4 in Bebandem and 9 in Kubu.",
+            "On 4 December 2026 about 200 drivers and operators went to the Karangasem regional council (DPRD) to ask for faster permits for businesses that meet the requirements. Council chairman I Wayan Suastika promised to coordinate with the relevant agencies and the provincial government."
+          ]
+        },
+        {
+          "h": "What it means for buyers, investors and landowners"
+        },
+        {
+          "p": "Sand and stone go into almost every building, so higher prices and queues can add cost and slow down villa and house projects. Bali Are Property (an independent agency since 2009) advises landowners planning to build to ask for contractor quotes that state how long the price is valid, and off-plan villa buyers to check the material price-escalation clause, the handover schedule and late-delivery penalties in the contract before paying a deposit."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Стоимость строительства",
+      "title": "Проверка карьеров в Карангасеме: грузовики стоят в очередях по несколько дней, песок и камень дорожают",
+      "summary": "Меры против нелицензированных карьеров песка и камня (galian C) в Карангасеме привели к очередям из сотен грузовиков у лицензированных карьеров, а цена песка на карьере выросла примерно с 800 тыс. до 1 млн рупий за грузовик.",
+      "body": [
+        {
+          "p": "Меры против карьеров galian C (добыча песка и камня) в округе Карангасем с конца ноября по начало декабря 2026 года начинают сказываться на цепочке поставок стройматериалов. Местные СМИ пишут, что замедление может нарушить снабжение строительных проектов."
+        },
+        {
+          "h": "Главные факты"
+        },
+        {
+          "ul": [
+            "Большинство карьеров закрыто из-за проблем с разрешениями, работа стоит почти месяц. Закрытие провели правоохранительные органы на ряде карьеров в районах Селат, Бебандем и Кубу.",
+            "Цена песка на карьере выросла примерно с 800 тыс. до 1 млн рупий за грузовик, камня — с 1,1 млн до 1,3 млн рупий. По словам одного водителя, покупателям песок продают дороже 2 млн рупий за грузовик.",
+            "У одного карьера в очереди стояли около 250 грузовиков. Водители, которые раньше делали два рейса в день, теперь могут ждать одну загрузку до трёх дней.",
+            "По имеющимся данным, лицензированные карьеры обслуживают лишь около 50 грузовиков в день, тогда как в очереди более 130. Правительство провинции Бали недавно выдало 17 новых разрешений galian C в Карангасеме: 4 в Селате, 4 в Бебандеме и 9 в Кубу.",
+            "4 декабря 2026 года около 200 водителей и предпринимателей пришли в региональный парламент (DPRD) Карангасема с просьбой ускорить выдачу разрешений тем, кто соответствует требованиям. Председатель DPRD И Ваян Суастика пообещал согласовать вопрос с профильными ведомствами и правительством провинции."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей, инвесторов и владельцев земли"
+        },
+        {
+          "p": "Песок и камень нужны почти в любом здании, поэтому рост цен и очереди могут удорожить и замедлить строительство вилл и домов. Bali Are Property (независимое агентство с 2009 года) советует владельцам земли, которые планируют строиться, запрашивать у подрядчиков сметы с указанным сроком действия цены, а покупателям вилл на этапе строительства (off-plan) — до внесения задатка проверить в договоре условие о росте цен на материалы, график передачи объекта и штрафы за задержку."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "dprd-bali-panggil-17-usaha-akomodasi-izin-bisama",
+    "date": "2026-12-07",
+    "ig": {
+      "stat": "17 usaha",
+      "statL": "akomodasi dipanggil Komisi I DPRD Bali; hanya 10 hadir, banyak izin belum lengkap",
+      "h": "DPRD Bali panggil 17 villa & hotel soal izin dan tata ruang",
+      "pts": [
+        "Rapat Komisi I DPRD Bali, 2 Des 2026, lanjutan temuan Pansus TRAP",
+        "Sanksi bisa cabut izin, hentikan kegiatan, sampai pembongkaran",
+        "Punya izin tapi langgar bisama kawasan suci tetap bisa dicabut"
+      ],
+      "arti": "Sebelum beli villa, cek PBG, PKKPR, jarak dari pura & sempadan, serta izin usaha akomodasinya."
+    },
+    "sources": [
+      {
+        "t": "Bali Post – Belasan Manajemen Usaha Pariwisata Dipanggil Komisi I DPRD Bali, Hanya 10 Hadir (2 Des 2026)",
+        "u": "https://www.balipost.com/news/2026/12/02/601690/Belasan-Manajemen-Usaha-Pariwisata-Dipanggil...html"
+      },
+      {
+        "t": "Warta Bali – Sejumlah Manajemen Vila Akui Belum Kantongi Izin, Ada yang Langgar Bisama Kawasan Suci (2 Des 2026)",
+        "u": "https://wartabalionline.com/2026/12/02/sejumlah-manajemen-vila-akui-belum-kantongi-izin-ada-yang-langgar-bisama-kawasan-suci/"
+      }
+    ],
+    "id": {
+      "tag": "Regulasi",
+      "title": "DPRD Bali panggil 17 usaha akomodasi soal izin dan tata ruang, sebagian akui belum berizin",
+      "summary": "Komisi I DPRD Bali pada 2 Desember 2026 memanggil 17 manajemen villa, hotel, dan usaha wisata yang diduga melanggar tata ruang dan perizinan. Hanya 10 yang hadir, dan sebagian besar mengaku izinnya belum lengkap.",
+      "body": [
+        {
+          "p": "Komisi I DPRD Bali menggelar rapat dengar pendapat pada Rabu, 2 Desember 2026, untuk menindaklanjuti temuan Pansus Tata Ruang, Aset, dan Perizinan (Pansus TRAP). Sebanyak 17 manajemen akomodasi dan usaha wisata dipanggil, tetapi hanya 10 yang datang."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Sebagian besar yang hadir mengaku izinnya belum lengkap atau masih diproses. Villa Mandala (enam kamar) tidak bisa menunjukkan bukti pengajuan izin, sedangkan Villa Imposible mengaku belum memiliki izin; dewan mempertanyakan kemungkinan nama warga lokal dipakai sebagai nominee untuk usaha yang dikendalikan orang asing.",
+            "Villa Wangen berstatus PMA dengan NIB dan PKKPR, berdiri di lahan milik pura yang disewa investor Prancis, dan lokasinya dekat tebing serta sempadan pantai sehingga perlu dikaji lagi.",
+            "Oceanic Geger memiliki NIB, klasifikasi hotel bintang, dan PKKPR, tetapi diduga terbentur bisama kawasan suci karena jaraknya dari Pura Dang Kahyangan disebut kurang dari tiga kilometer. Wakil Ketua Komisi I Dewa Nyoman Rai meminta penindakan, termasuk kemungkinan pembongkaran, dan pejabat penerbit izin akan dipanggil.",
+            "Anggota dewan menegaskan sanksi bisa berupa evaluasi atau pencabutan izin, penghentian kegiatan, hingga pembongkaran, dan sebagian pelanggaran berimplikasi pidana. Usaha yang sudah berizin tetapi melanggar bisama juga tetap bisa dicabut izinnya.",
+            "Komisi I menyatakan tidak anti investor, tetapi pembangunan dan alat berat tidak boleh masuk sebelum izin selesai."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer, investor, dan pemilik lahan"
+        },
+        {
+          "p": "Kasus ini menunjukkan bahwa memegang NIB atau PKKPR saja belum tentu aman bila lokasi melanggar tata ruang, sempadan, atau aturan kawasan suci. Bali Are Property (agen independen sejak 2009) menyarankan calon buyer villa memeriksa sertifikat atas nama penjual, PKKPR, PBG/SLF, jarak dari pura, tebing, dan pantai, serta izin usaha akomodasi bila villa akan disewakan, dan menghindari skema nominee."
+        },
+        {
+          "note": "Informasi ini bukan nasihat hukum. Konsultasikan dengan notaris/PPAT atau konsultan hukum untuk kasus Anda."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Regulation",
+      "title": "Bali provincial council summons 17 accommodation businesses over permits and zoning; some admit they are unlicensed",
+      "summary": "On 2 December 2026 Commission I of the Bali provincial council (DPRD Bali) summoned 17 villa, hotel and tourism businesses suspected of zoning and permit violations. Only 10 attended, and most admitted their permits were incomplete.",
+      "body": [
+        {
+          "p": "Commission I of DPRD Bali held a public hearing on Wednesday, 2 December 2026, to follow up on findings by the Special Committee on Spatial Planning, Assets and Permits (Pansus TRAP). Seventeen accommodation and tourism management teams were summoned, but only 10 came."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "Most of those present admitted their permits were incomplete or still being processed. Villa Mandala (six rooms) could not show proof of a permit application, while Villa Imposible admitted it has no permit; council members questioned whether a local resident's name may be used as a nominee for a business controlled by a foreigner.",
+            "Villa Wangen is a foreign-investment company (PMA) with an NIB business ID and a PKKPR spatial approval, stands on temple-owned land leased to a French investor, and sits near a cliff and the coastal setback, so its location needs further review.",
+            "Oceanic Geger holds an NIB, a star-hotel classification and a PKKPR, but is allegedly blocked by the sacred-area rule (bisama) because its distance from a Dang Kahyangan temple is said to be under three kilometres. Commission I deputy chair Dewa Nyoman Rai called for enforcement, possibly including demolition, and said the officials who issued the permits will be summoned.",
+            "Council members stressed that sanctions can include evaluation or revocation of permits, a halt to activities and demolition, and that some violations carry criminal implications. A business that holds permits but violates the bisama can still lose them.",
+            "Commission I said it is not against investors, but construction and heavy equipment must not start before permits are complete."
+          ]
+        },
+        {
+          "h": "What it means for buyers, investors and landowners"
+        },
+        {
+          "p": "The case shows that holding an NIB or PKKPR alone is not necessarily safe if the location breaches zoning, setbacks or sacred-area rules. Bali Are Property (an independent agency since 2009) advises villa buyers to check that the certificate is in the seller's name, the PKKPR, the PBG/SLF building approvals, the distance from temples, cliffs and the beach, and the accommodation business licence if the villa will be rented out, and to avoid nominee arrangements."
+        },
+        {
+          "note": "This is not legal advice. Consult a notary/PPAT or a legal adviser about your own case."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Регулирование",
+      "title": "Парламент Бали вызвал 17 объектов размещения из-за разрешений и зонирования; часть признала, что работает без лицензий",
+      "summary": "2 декабря 2026 года Комиссия I парламента провинции Бали (DPRD Bali) вызвала 17 вилл, отелей и туристических объектов, подозреваемых в нарушении зонирования и порядка выдачи разрешений. Пришли только 10, и большинство признали, что разрешения у них неполные.",
+      "body": [
+        {
+          "p": "Комиссия I DPRD Бали в среду, 2 декабря 2026 года, провела публичные слушания по итогам проверок Специального комитета по пространственному планированию, активам и разрешениям (Pansus TRAP). Были вызваны 17 управляющих команд объектов размещения и туристического бизнеса, но пришли только 10."
+        },
+        {
+          "h": "Главные факты"
+        },
+        {
+          "ul": [
+            "Большинство присутствующих признали, что их разрешения неполные или ещё оформляются. Villa Mandala (шесть номеров) не смогла показать подтверждение подачи заявки, а Villa Imposible признала, что разрешения у неё нет; депутаты задались вопросом, не используется ли имя местного жителя как номинальное (nominee) для бизнеса, который контролирует иностранец.",
+            "Villa Wangen — компания с иностранным капиталом (PMA) с регистрационным номером NIB и пространственным согласованием PKKPR; она стоит на земле, принадлежащей храму и арендованной французским инвестором, рядом с обрывом и прибрежной охранной зоной, поэтому её расположение требует дополнительной проверки.",
+            "У Oceanic Geger есть NIB, классификация звёздного отеля и PKKPR, но объект, предположительно, нарушает правило о священных зонах (bisama): расстояние до храма Данг Кахьянган, по имеющимся данным, меньше трёх километров. Заместитель председателя Комиссии I Дева Ньоман Рай потребовал принять меры вплоть до сноса и заявил, что чиновников, выдавших разрешения, тоже вызовут.",
+            "Депутаты подчеркнули, что санкции могут включать пересмотр или отзыв разрешений, остановку деятельности и снос, а часть нарушений влечёт уголовную ответственность. Даже при наличии разрешений нарушение bisama может привести к их отзыву.",
+            "Комиссия I заявила, что не против инвесторов, но строительство и заезд тяжёлой техники до получения разрешений недопустимы."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей, инвесторов и владельцев земли"
+        },
+        {
+          "p": "Этот случай показывает, что одного NIB или PKKPR недостаточно, если участок нарушает зонирование, охранные зоны или правила священных территорий. Bali Are Property (независимое агентство с 2009 года) советует покупателям вилл проверять, что сертификат оформлен на продавца, наличие PKKPR, разрешений PBG/SLF, расстояние до храмов, обрывов и пляжа, а также лицензию на бизнес по размещению, если виллу планируется сдавать, и избегать номинальных схем."
+        },
+        {
+          "note": "Это не юридическая консультация. По своему случаю обратитесь к нотариусу/PPAT или юристу."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "harga-tanah-tabanan-rp1-juta-rumah-subsidi",
+    "date": "2026-12-07",
+    "ig": {
+      "stat": "Rp1 jt/m²",
+      "statL": "harga tanah di sebagian wilayah Tabanan, ideal untuk rumah subsidi ±Rp500 ribu",
+      "h": "Tanah Tabanan tembus Rp1 juta/m², rumah subsidi terancam",
+      "pts": [
+        "Rumah subsidi Rp185 juta (tipe 27, tanah 60 m²), unit subsidi habis",
+        "Developer beralih ke rumah komersial Rp300–500 juta",
+        "Realisasi rumah subsidi Bali 2026: 1.040 unit, 106% dari target"
+      ],
+      "arti": "Lahan di koridor Tabanan terus naik; cek zona & akses jalan sebelum membeli tanah untuk dikembangkan."
+    },
+    "sources": [
+      {
+        "t": "Bali Post – Harga Tanah Tembus Rp1 Juta per Meter Persegi, Rumah Subsidi Tabanan Terancam Mandek (6 Des 2026)",
+        "u": "https://www.balipost.com/news/2026/12/06/602811/Harga-Tanah-Tembus-Rp1-Juta...html"
+      }
+    ],
+    "id": {
+      "tag": "Harga tanah",
+      "title": "Harga tanah di Tabanan tembus Rp1 juta per m², developer: rumah subsidi terancam mandek di 2027",
+      "summary": "Harga tanah di sebagian wilayah Tabanan sudah mencapai Rp1 juta per meter persegi, dua kali batas ideal untuk rumah subsidi. Developer mulai beralih ke rumah komersial Rp300–500 juta.",
+      "body": [
+        {
+          "p": "Kenaikan harga tanah di Tabanan mulai menekan pembangunan rumah subsidi. Hal ini disampaikan I Gede Suardita, direktur PT Bumi Cempaka Asri (BCA Land) dan mantan Ketua REI Bali, pada Jumat, 4 Desember 2026."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Harga tanah di sebagian wilayah Tabanan sudah mencapai Rp1 juta per m², sedangkan menurut Suardita batas ideal untuk rumah subsidi sekitar Rp500 ribu per m².",
+            "Rumah subsidi dijual Rp185 juta per unit (tipe 27, tanah 60 m²). Proyek BCA Land di Kerambitan seluas sekitar 7 hektare direncanakan 700 unit (500 subsidi dan 200 komersial), dan seluruh unit subsidinya sudah terjual.",
+            "Tanpa penyesuaian kebijakan, developer akan sulit melanjutkan pembangunan rumah subsidi pada 2027 dan mulai beralih ke rumah komersial seharga Rp300–500 juta. Pembangunan masih memungkinkan di Buleleng, Karangasem, dan Jembrana yang harga tanahnya lebih murah.",
+            "Menurut Komisioner BP Tapera Heru Pudyo Nugroho, realisasi rumah subsidi di Bali pada 2026 mencapai 1.040 unit atau 106% dari target 981 unit. Data BPS Maret 2026 mencatat sekitar 131.000 keluarga di Bali belum memiliki rumah.",
+            "Skema FLPP 2026 memberikan uang muka 1% dan bunga tetap 5% per tahun; skema 2027 masih dibahas dengan kementerian terkait."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer, investor, dan pemilik lahan"
+        },
+        {
+          "p": "Harga tanah Rp1 juta per m² di Tabanan menunjukkan tekanan harga lahan sudah merambat jauh dari Badung. Bagi pemilik lahan di Tabanan, ini sinyal nilai tanah yang terus naik; bagi investor dan developer, margin proyek rumah murah makin tipis sehingga segmen rumah komersial dan villa lebih banyak dilirik. Bali Are Property (agen independen sejak 2009) menyarankan pembeli tanah untuk dikembangkan memeriksa zona (bukan LP2B/sawah dilindungi), akses jalan, dan ketersediaan air sebelum membeli."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Land prices",
+      "title": "Land in Tabanan reaches Rp1 million per m²; developer warns subsidised housing may stall in 2027",
+      "summary": "Land in parts of Tabanan has reached Rp1 million per square metre, double the ideal ceiling for subsidised housing. Developers are starting to switch to commercial homes priced at Rp300–500 million.",
+      "body": [
+        {
+          "p": "Rising land prices in Tabanan are starting to squeeze subsidised housing. This was said by I Gede Suardita, director of PT Bumi Cempaka Asri (BCA Land) and a former chair of REI Bali (the developers' association), on Friday, 4 December 2026."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "Land in parts of Tabanan has reached Rp1 million per m², while according to Suardita the ideal ceiling for subsidised housing is about Rp500,000 per m².",
+            "Subsidised homes sell for Rp185 million per unit (type 27 house on 60 m² of land). BCA Land's project in Kerambitan covers about 7 hectares and is planned for 700 units (500 subsidised and 200 commercial), and all subsidised units have sold out.",
+            "Without policy adjustments, developers will struggle to keep building subsidised homes in 2027 and are starting to switch to commercial homes priced at Rp300–500 million. Building is still feasible in Buleleng, Karangasem and Jembrana, where land is cheaper.",
+            "According to BP Tapera commissioner Heru Pudyo Nugroho, Bali recorded 1,040 subsidised home disbursements in 2026, or 106% of the 981-unit target. BPS data from March 2026 show about 131,000 families in Bali without a home.",
+            "The 2026 FLPP scheme offers a 1% down payment and a fixed 5% annual interest rate; the 2027 scheme is still being discussed with the relevant ministries."
+          ]
+        },
+        {
+          "h": "What it means for buyers, investors and landowners"
+        },
+        {
+          "p": "Land at Rp1 million per m² in Tabanan shows that land-price pressure has spread well beyond Badung. For landowners in Tabanan it signals steadily rising land values; for investors and developers, margins on low-cost housing are getting thinner, so commercial homes and villas attract more interest. Bali Are Property (an independent agency since 2009) advises anyone buying land to develop to check the zoning (not LP2B protected farmland), road access and water availability before buying."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Цены на землю",
+      "title": "Земля в Табанане подорожала до 1 млн рупий за м²; девелопер предупреждает, что субсидируемое жильё может остановиться в 2027 году",
+      "summary": "В части районов Табанана земля стоит уже 1 млн рупий за квадратный метр — вдвое выше идеального предела для субсидируемого жилья. Девелоперы начинают переходить на коммерческие дома стоимостью 300–500 млн рупий.",
+      "body": [
+        {
+          "p": "Рост цен на землю в Табанане начинает сдерживать строительство субсидируемого жилья. Об этом в пятницу, 4 декабря 2026 года, заявил И Геде Суардита, директор PT Bumi Cempaka Asri (BCA Land) и бывший председатель REI Bali (ассоциации девелоперов)."
+        },
+        {
+          "h": "Главные факты"
+        },
+        {
+          "ul": [
+            "В части районов Табанана земля стоит уже 1 млн рупий за м², тогда как, по словам Суардиты, идеальный предел для субсидируемого жилья — около 500 тыс. рупий за м².",
+            "Субсидируемые дома продаются по 185 млн рупий за единицу (дом типа 27 на участке 60 м²). Проект BCA Land в Керамбитане площадью около 7 гектаров рассчитан на 700 домов (500 субсидируемых и 200 коммерческих), и все субсидируемые дома уже проданы.",
+            "Без корректировки политики девелоперам будет трудно продолжать строить субсидируемое жильё в 2027 году, и они начинают переходить на коммерческие дома за 300–500 млн рупий. Строить ещё можно в Булеленге, Карангасеме и Джембране, где земля дешевле.",
+            "По данным члена комиссии BP Tapera Херу Пудьо Нугрохо, в 2026 году на Бали выдано 1040 субсидируемых ипотек, или 106% от плана в 981 единицу. По данным BPS за март 2026 года, около 131 000 семей на Бали не имеют собственного жилья.",
+            "Программа FLPP 2026 года предусматривает первый взнос 1% и фиксированную ставку 5% годовых; схема на 2027 год ещё обсуждается с профильными министерствами."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей, инвесторов и владельцев земли"
+        },
+        {
+          "p": "Цена 1 млн рупий за м² в Табанане показывает, что давление на стоимость земли распространилось далеко за пределы Бадунга. Для владельцев земли в Табанане это сигнал продолжающегося роста стоимости участков; для инвесторов и девелоперов маржа на доступном жилье сокращается, поэтому больше интереса вызывают коммерческие дома и виллы. Bali Are Property (независимое агентство с 2009 года) советует покупателям земли под застройку до сделки проверить зонирование (не охраняемые сельхозземли LP2B), подъездную дорогу и наличие воды."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "masterplan-banjir-tukad-mati-seminyak-legian",
+    "date": "2026-12-07",
+    "ig": {
+      "stat": "6 langkah",
+      "statL": "pengendalian banjir DAS Tukad Mati dalam masterplan BWS Bali Penida",
+      "h": "Masterplan banjir Tukad Mati: Seminyak & Legian jadi sorotan",
+      "pts": [
+        "Sosialisasi di Kantor Camat Kuta, Selasa 1 Desember 2026",
+        "Kolam retensi di Gunung Soputan & area Sentral Parkir Kuta",
+        "Juga parapet, normalisasi sungai, waduk muara & peringatan dini"
+      ],
+      "arti": "Beli properti di Kuta–Seminyak? Tanyakan riwayat genangan dan cek elevasi lahan saat survei musim hujan."
+    },
+    "sources": [
+      {
+        "t": "Warta Bali – BWS Bali Penida Susun Masterplan Pengendali Banjir Tukad Mati (4 Des 2026)",
+        "u": "https://wartabalionline.com/2026/12/04/bws-bali-penida-susun-masterplan-pengendali-banjir-tukad-mati/"
+      },
+      {
+        "t": "Jarrak Pos Bali – Curah Hujan Ekstrem dan Sampah Jadi Pemicu Utama, BWS Bali Penida Paparkan Rencana Pengendalian Banjir (24 Des 2025)",
+        "u": "https://jarrakposbali.com/curah-hujan-ekstrem-dan-sampah-jadi-pemicu-utama-bws-bali-penida-paparkan-rencana-pengendalian-banjir/"
+      }
+    ],
+    "id": {
+      "tag": "Infrastruktur",
+      "title": "BWS Bali Penida susun masterplan banjir Tukad Mati, kolam retensi disiapkan untuk Seminyak–Legian",
+      "summary": "Balai Wilayah Sungai Bali Penida menyusun masterplan pengendalian banjir DAS Tukad Mati yang melintasi Denpasar dan Badung. Rencananya mencakup kolam retensi, normalisasi sungai, waduk muara, dan sistem peringatan dini.",
+      "body": [
+        {
+          "p": "Balai Wilayah Sungai (BWS) Bali Penida menyosialisasikan rencana masterplan pengendalian banjir daerah aliran sungai (DAS) Tukad Mati pada Selasa, 1 Desember 2026, di Kantor Camat Kuta. DAS ini melintasi Kota Denpasar dan Kabupaten Badung."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Banjir dan genangan sering terjadi di Kecamatan Kuta, terutama di kawasan Seminyak dan Legian.",
+            "Langkah yang direncanakan: pembangunan parapet, normalisasi sungai, kolam retensi, penataan jaringan, waduk di muara Tukad Mati, dan sistem peringatan dini.",
+            "Kolam retensi diusulkan di kawasan Gunung Soputan dan area Sentral Parkir untuk menampung air hujan sementara sebelum dialirkan ke Tukad Mati.",
+            "Camat Kuta I Made Agus Suantara berharap rencana ini tidak berhenti di masterplan, tetapi benar-benar ditindaklanjuti. Pemberitaan belum menyebut anggaran maupun jadwal pembangunan.",
+            "Sebelumnya, pada banjir 10 September 2025, Tukad Mati termasuk DAS yang paling terdampak bersama Tukad Badung dan Tukad Ayung; BWS saat itu menyebut masterplan dan desain teknis (DED) pengendalian banjir Denpasar–Badung mulai disusun pada tahun anggaran 2026."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer, investor, dan pemilik lahan"
+        },
+        {
+          "p": "Kuta, Legian, dan Seminyak adalah kawasan sewa dan komersial yang mahal, tetapi sebagian titiknya rawan genangan saat hujan lebat. Masterplan ini langkah awal yang positif, namun manfaatnya baru terasa setelah proyek fisik dibangun. Bali Are Property (agen independen sejak 2009) menyarankan calon buyer di kawasan ini menanyakan riwayat banjir kepada penjual dan warga sekitar, memeriksa elevasi lahan dan drainase, serta bila memungkinkan melakukan survei saat musim hujan."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Infrastructure",
+      "title": "River authority drafts Tukad Mati flood masterplan, with retention ponds planned for Seminyak–Legian",
+      "summary": "The Bali Penida River Basin Authority is drafting a flood-control masterplan for the Tukad Mati watershed, which crosses Denpasar and Badung. The plan includes retention ponds, river normalisation, an estuary reservoir and an early warning system.",
+      "body": [
+        {
+          "p": "The Bali Penida River Basin Authority (BWS) presented its planned flood-control masterplan for the Tukad Mati watershed on Tuesday, 1 December 2026, at the Kuta district office. The watershed crosses Denpasar City and Badung Regency."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "Flooding and standing water occur often in Kuta district, especially in Seminyak and Legian.",
+            "Planned measures: parapet walls, river normalisation, retention ponds, network improvements, a reservoir at the Tukad Mati estuary and an early warning system.",
+            "Retention ponds are proposed in the Gunung Soputan area and the Sentral Parkir area to hold rainwater temporarily before it flows into Tukad Mati.",
+            "Kuta district head I Made Agus Suantara said he hopes the plan will not stop at the masterplan but will actually be carried out. The reports do not yet give a budget or construction timeline.",
+            "Earlier, in the flood of 10 September 2025, Tukad Mati was among the worst-hit watersheds together with Tukad Badung and Tukad Ayung; BWS said at the time that a flood-control masterplan and detailed engineering design (DED) for Denpasar–Badung would start in the 2026 fiscal year."
+          ]
+        },
+        {
+          "h": "What it means for buyers, investors and landowners"
+        },
+        {
+          "p": "Kuta, Legian and Seminyak are expensive rental and commercial areas, but some spots are prone to standing water in heavy rain. The masterplan is a positive first step, but its benefits will only be felt once physical works are built. Bali Are Property (an independent agency since 2009) advises buyers in these areas to ask the seller and neighbours about the flood history, check the land elevation and drainage, and if possible view the property during the rainy season."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Инфраструктура",
+      "title": "Речное управление готовит генплан защиты от наводнений Тукад Мати; для Семиньяка и Легиана планируют пруды-накопители",
+      "summary": "Управление речного бассейна Бали-Пенида разрабатывает генеральный план защиты от наводнений для бассейна реки Тукад Мати, который проходит через Денпасар и Бадунг. План включает пруды-накопители, расчистку русла, водохранилище в устье и систему раннего оповещения.",
+      "body": [
+        {
+          "p": "Управление речного бассейна (BWS) Бали-Пенида во вторник, 1 декабря 2026 года, представило в администрации района Кута планируемый генеральный план защиты от наводнений для бассейна реки Тукад Мати. Бассейн проходит через город Денпасар и округ Бадунг."
+        },
+        {
+          "h": "Главные факты"
+        },
+        {
+          "ul": [
+            "Наводнения и подтопления часто случаются в районе Кута, особенно в Семиньяке и Легиане.",
+            "Планируемые меры: парапеты, расчистка и выпрямление русла, пруды-накопители, обустройство сети каналов, водохранилище в устье Тукад Мати и система раннего оповещения.",
+            "Пруды-накопители предлагают разместить в районе Гунунг Сопутан и на территории Сентрал Паркир, чтобы временно задерживать дождевую воду перед её сбросом в Тукад Мати.",
+            "Глава района Кута И Маде Агус Суантара выразил надежду, что дело не ограничится генпланом и он будет реализован. Бюджет и сроки строительства в сообщениях пока не названы.",
+            "Ранее, во время наводнения 10 сентября 2025 года, Тукад Мати вошла в число наиболее пострадавших бассейнов вместе с Тукад Бадунг и Тукад Аюнг; тогда BWS сообщило, что генплан и детальный инженерный проект (DED) защиты от наводнений для Денпасара и Бадунга начнут разрабатывать в 2026 бюджетном году."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей, инвесторов и владельцев земли"
+        },
+        {
+          "p": "Кута, Легиан и Семиньяк — дорогие районы для аренды и коммерции, но отдельные участки там подтапливает в сильные дожди. Генплан — хороший первый шаг, однако эффект появится только после строительства самих объектов. Bali Are Property (независимое агентство с 2009 года) советует покупателям в этих районах расспросить продавца и соседей об истории подтоплений, проверить высоту участка и дренаж и по возможности осмотреть объект в сезон дождей."
+        }
+      ]
+    }
+  },
+  {
     "slug": "badung-tinjau-proyek-pantai-bingin-parkir-uluwatu-air",
     "date": "2026-11-30",
     "ig": {
