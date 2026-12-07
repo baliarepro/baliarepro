@@ -14,13 +14,18 @@
       "id": 402,
       "permalink": "https://t.me/baliareproperty/402",
       "at": "2026-11-30T09:35:53.916Z"
+    },
+    "2026-11-23": {
+      "id": 463,
+      "permalink": "https://t.me/baliareproperty/463",
+      "at": "2026-12-07T21:48:56.604Z"
+    },
+    "2026-11-30": {
+      "id": 468,
+      "permalink": "https://t.me/baliareproperty/468",
+      "at": "2026-12-07T21:49:04.344Z"
     }
   },
   "drops": {},
-  "errors": {
-    "2026-11-23": {
-      "msg": "fetch failed",
-      "at": "2026-11-30T09:35:54.173Z"
-    }
-  }
+  "errors": {}
 }
