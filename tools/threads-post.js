@@ -5,6 +5,9 @@
 // Butuh secret THREADS_TOKEN (token long-lived Threads). Tanpa secret: keluar diam-diam.
 // Status: tools/threads-state.json { posted: {slug}, weekly: {tanggal}, token (terenkripsi), tokenRefreshedAt, errors }.
 const fs = require("fs");
+// Penanda versi gambar per jalan: mencegah Instagram/Threads/Facebook/Telegram mengambil gambar lama dari cache CDN
+// (mis. setelah harga turun, gambar slide baru tetapi URL sama) — perbaikan 8 Des 2026.
+const IMG_V = Date.now().toString(36);
 const path = require("path");
 const crypto = require("crypto");
 const { parseCard } = require("./ig-images.js");
@@ -196,7 +199,7 @@ async function main() {
       } else {
         const meta = read(`img/ig/${t.slug}/meta.json`, null);
         if (!meta) throw new Error("gambar Instagram belum ada");
-        urls = Array.from({ length: meta.images || 1 }, (_, i) => `${BASE}img/ig/${t.slug}/${i + 1}.jpg`);
+        urls = Array.from({ length: meta.images || 1 }, (_, i) => `${BASE}img/ig/${t.slug}/${i + 1}.jpg?v=${IMG_V}`);
         text = listingText(t.l, t.drop);
       }
       const r = await post(me.id, token, urls, text, topicFor(t));

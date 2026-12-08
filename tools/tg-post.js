@@ -7,6 +7,9 @@
 // Secret TELEGRAM_BOT_TOKEN (bot dari @BotFather, dijadikan admin channel dengan izin "Post messages"); opsional TELEGRAM_CHAT
 // (default @baliareproperty). Tanpa token: dilewati. Urutan listing: yang tayang di IG ≤3 hari terakhir dulu (terbaru), lalu antrean lama.
 const fs = require("fs");
+// Penanda versi gambar per jalan: mencegah Instagram/Threads/Facebook/Telegram mengambil gambar lama dari cache CDN
+// (mis. setelah harga turun, gambar slide baru tetapi URL sama) — perbaikan 8 Des 2026.
+const IMG_V = Date.now().toString(36);
 const path = require("path");
 
 const ROOT = path.resolve(__dirname, "..");
@@ -107,7 +110,7 @@ async function main() {
       } else {
         const m = read(`img/ig/${t.key}/meta.json`, null);
         if (!m) throw new Error("gambar Instagram belum ada");
-        urls = Array.from({ length: m.images || 1 }, (_, i) => `${BASE}img/ig/${t.key}/${i + 1}.jpg`);
+        urls = Array.from({ length: m.images || 1 }, (_, i) => `${BASE}img/ig/${t.key}/${i + 1}.jpg?v=${IMG_V}`);
         text = tgText(t.cap(), `${BASE}listing/${t.key}.html`, t.drop);
       }
       const r = await album(urls, text);

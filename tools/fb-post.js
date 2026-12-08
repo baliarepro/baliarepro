@@ -7,6 +7,9 @@
 // Token (urutan): secret FB_PAGE_TOKEN (Page access token, + opsional FB_PAGE_ID), atau turunan dari IG_TOKEN lewat me/accounts
 // (butuh izin pages_show_list, pages_manage_posts, pages_read_engagement di token yang sama). Tanpa token yang bisa: dilewati.
 const fs = require("fs");
+// Penanda versi gambar per jalan: mencegah Instagram/Threads/Facebook/Telegram mengambil gambar lama dari cache CDN
+// (mis. setelah harga turun, gambar slide baru tetapi URL sama) — perbaikan 8 Des 2026.
+const IMG_V = Date.now().toString(36);
 const path = require("path");
 
 const ROOT = path.resolve(__dirname, "..");
@@ -119,7 +122,7 @@ async function main() {
       } else {
         const meta = read(`img/ig/${t.key}/meta.json`, null);
         if (!meta) throw new Error("gambar Instagram belum ada");
-        urls = Array.from({ length: meta.images || 1 }, (_, i) => `${BASE}img/ig/${t.key}/${i + 1}.jpg`);
+        urls = Array.from({ length: meta.images || 1 }, (_, i) => `${BASE}img/ig/${t.key}/${i + 1}.jpg?v=${IMG_V}`);
         msg = fbText(t.cap(), `${BASE}listing/${t.key}.html`);
       }
       const r = await publish(pg, urls, msg);

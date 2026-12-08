@@ -9,6 +9,10 @@ on:
       slug:
         description: "slug listing (bagian link setelah /listing/ tanpa .html)"
         required: true
+      drop:
+        description: "hanya posting ulang HARGA TURUN terakhir (hapus posting harga turun lama, posting lagi dengan gambar terbaru)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -40,7 +44,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
           SLUG: ${{ inputs.slug }}
-        run: node tools/repost.js "$SLUG"
+        run: node tools/repost.js "$SLUG" ${{ inputs.drop && '--drop' || '' }}
       - name: Simpan status
         run: |
           git config user.name "github-actions[bot]"

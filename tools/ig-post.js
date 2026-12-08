@@ -7,6 +7,9 @@
 // Butuh secret GitHub IG_TOKEN (token Instagram long-lived). Tanpa secret: keluar diam-diam.
 // Status disimpan di tools/ig-state.json (antrean, yang sudah diposting, token hasil refresh terenkripsi).
 const fs = require("fs");
+// Penanda versi gambar per jalan: mencegah Instagram/Threads/Facebook/Telegram mengambil gambar lama dari cache CDN
+// (mis. setelah harga turun, gambar slide baru tetapi URL sama) — perbaikan 8 Des 2026.
+const IMG_V = Date.now().toString(36);
 const path = require("path");
 const crypto = require("crypto");
 const { parseCard } = require("./ig-images.js");
@@ -137,7 +140,7 @@ async function imagesOnline(slug, tries) {
 async function publish(l, igId, token, seo, tries, again) {
   const n = await imagesOnline(l.slug, tries);
   if (!n) { console.log(`- ${l.slug}: gambar Instagram belum online, dicoba lagi nanti`); return null; }
-  const urls = Array.from({ length: n }, (_, i) => `${BASE}img/ig/${l.slug}/${i + 1}.jpg`);
+  const urls = Array.from({ length: n }, (_, i) => `${BASE}img/ig/${l.slug}/${i + 1}.jpg?v=${IMG_V}`);
   const cap = caption(l, seo, again);
   let creation;
   if (urls.length === 1) {
