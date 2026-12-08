@@ -3,6 +3,10 @@
 // d = deskripsi (±140–165 karakter: fakta utama + harga + ajakan WhatsApp). Fakta HANYA dari kartu di listings.html.
 // H1 di halaman tetap memakai judul kartu. Listing baru: tambahkan entri di sini dengan slug yang sama.
 module.exports = {
+  "tanah-720-m2-disewakan-30-tahun-di-kedungu": {
+    id: { t: "Disewakan Tanah 720 m² Leasehold 30 Tahun di Kedungu, Tabanan Bali", d: "Tanah 7,2 are zona kuning dengan akses jalan di Kedungu, Tabanan, sebelah sawah. Sewa 30 tahun Rp16 jt/are/tahun (nego), total Rp3,456 M. Tanya via WhatsApp." },
+    en: { t: "720 m² Land for 30-Year Leasehold in Kedungu, Tabanan Bali", d: "7.2-are plot, yellow zoning, road access, next to rice fields in Kedungu, Tabanan. 30-year lease at IDR 16M/are/year (negotiable), IDR 3.456B total. Ask on WhatsApp." },
+    ru: { t: "Аренда участка 720 м² на 30 лет в Кедунгу, Табанан, Бали", d: "Участок 7,2 ара, жёлтая зона, подъезд, рядом рисовые поля, Кедунгу, Табанан. Аренда 30 лет: 16 млн IDR/ар/год (торг), всего 3,456 млрд IDR. WhatsApp." } },
   "rumah-semi-villa-4-kamar-tidur-di-sidakarya": {
     id: { t: "Dijual Rumah Semi Villa 4 KT dengan Kolam di Sidakarya, Denpasar Bali", d: "Rumah 2 lantai 4 KT, tanah 354 m², bangunan 220 m², kolam renang, carport 4 mobil, posisi pojok, SHM, ±5 menit ke Pantai Sanur. Rp5,9 M. Tanya via WhatsApp." },
     en: { t: "4-Bed Semi-Villa House with Pool for Sale in Sidakarya, Denpasar Bali", d: "2-storey 4-bed house, 354 m² land, 220 m² building, pool, 4-car carport, corner plot, SHM freehold, ±5 min to Sanur beach. IDR 5.9B. Ask on WhatsApp." },
