@@ -3,6 +3,10 @@
 // d = deskripsi (±140–165 karakter: fakta utama + harga + ajakan WhatsApp). Fakta HANYA dari kartu di listings.html.
 // H1 di halaman tetap memakai judul kartu. Listing baru: tambahkan entri di sini dengan slug yang sama.
 module.exports = {
+  "tanah-1600-m2-bonus-rumah-layak-huni-di-kuta": {
+    id: { t: "Dijual Tanah 1.600 m² Bonus Rumah Layak Huni di Kuta, Bali", d: "Tanah SHM 16 are di Kuta, ±10 menit ke bandara, muka jalan 66 m+. Bonus rumah 3 KT, bangunan 3 KT & area kafe. Rp1,8 M/are (nego), total Rp28,8 M. WhatsApp." },
+    en: { t: "1,600 m² Land for Sale in Kuta, Bali – Liveable House Included", d: "16-are SHM plot in Kuta, ±10 min to the airport, 66 m+ frontage. 3-bed house, 3-bed annex and café included. IDR 1.8B/are (negotiable), IDR 28.8B total. WhatsApp." },
+    ru: { t: "Продажа участка 1 600 м² в Куте, Бали, с жилым домом", d: "Участок 16 ар (SHM) в Куте, ±10 мин до аэропорта, фасад 66 м+. В подарок дом 3 спальни, флигель 3 спальни и кафе. 1,8 млрд IDR/ар (торг), всего 28,8 млрд. WhatsApp." } },
   "tanah-beachfront-8700-m2-disewakan-40-tahun-di-pantai-pasut": {
     id: { t: "Disewakan Tanah Beachfront 8.700 m² Leasehold 40 Tahun di Pantai Pasut Bali", d: "Tanah 87 are langsung pantai Pasut, Tabanan, ocean view, dikelilingi sawah. Sewa 40 tahun Rp12 jt/are/tahun, total Rp41,76 M. Cocok resort/beach club. WhatsApp." },
     en: { t: "8,700 m² Beachfront Land for 40-Year Lease at Pasut Beach, Bali", d: "87-are plot right on Pasut Beach, Tabanan, ocean views, rice fields around. 40-year lease at IDR 12M/are/year, IDR 41.76B total. Ideal for resort or beach club." },
