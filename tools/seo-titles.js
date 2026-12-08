@@ -3,6 +3,10 @@
 // d = deskripsi (±140–165 karakter: fakta utama + harga + ajakan WhatsApp). Fakta HANYA dari kartu di listings.html.
 // H1 di halaman tetap memakai judul kartu. Listing baru: tambahkan entri di sini dengan slug yang sama.
 module.exports = {
+  "tanah-beachfront-8700-m2-disewakan-40-tahun-di-pantai-pasut": {
+    id: { t: "Disewakan Tanah Beachfront 8.700 m² Leasehold 40 Tahun di Pantai Pasut Bali", d: "Tanah 87 are langsung pantai Pasut, Tabanan, ocean view, dikelilingi sawah. Sewa 40 tahun Rp12 jt/are/tahun, total Rp41,76 M. Cocok resort/beach club. WhatsApp." },
+    en: { t: "8,700 m² Beachfront Land for 40-Year Lease at Pasut Beach, Bali", d: "87-are plot right on Pasut Beach, Tabanan, ocean views, rice fields around. 40-year lease at IDR 12M/are/year, IDR 41.76B total. Ideal for resort or beach club." },
+    ru: { t: "Аренда участка 8 700 м² на берегу на 40 лет, пляж Пасут, Бали", d: "Участок 87 ар прямо на пляже Пасут, Табанан, вид на океан, рисовые поля. Аренда 40 лет: 12 млн IDR/ар/год, всего 41,76 млрд IDR. Для курорта, бич-клуба." } },
   "tanah-720-m2-disewakan-30-tahun-di-kedungu": {
     id: { t: "Disewakan Tanah 720 m² Leasehold 30 Tahun di Kedungu, Tabanan Bali", d: "Tanah 7,2 are zona kuning dengan akses jalan di Kedungu, Tabanan, sebelah sawah. Sewa 30 tahun Rp16 jt/are/tahun (nego), total Rp3,456 M. Tanya via WhatsApp." },
     en: { t: "720 m² Land for 30-Year Leasehold in Kedungu, Tabanan Bali", d: "7.2-are plot, yellow zoning, road access, next to rice fields in Kedungu, Tabanan. 30-year lease at IDR 16M/are/year (negotiable), IDR 3.456B total. Ask on WhatsApp." },
