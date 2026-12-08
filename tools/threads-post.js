@@ -214,5 +214,5 @@ async function main() {
   }
 }
 
-module.exports = { listingText, weeklyText, api, ready, dec, read };
+module.exports = { listingText, weeklyText, api, ready, dec, read, post };
 if (require.main === module) main().catch((e) => { console.error(e.message); process.exit(1); });
