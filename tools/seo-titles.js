@@ -3,6 +3,10 @@
 // d = deskripsi (±140–165 karakter: fakta utama + harga + ajakan WhatsApp). Fakta HANYA dari kartu di listings.html.
 // H1 di halaman tetap memakai judul kartu. Listing baru: tambahkan entri di sini dengan slug yang sama.
 module.exports = {
+  "rumah-semi-villa-2-kamar-tidur-perumahan-2-gate-kuta-selatan": {
+    id: { t: "Dijual Rumah Semi Villa 2 KT Fully Furnished di Perumahan 2 Gate, Kuta Selatan Bali", d: "Rumah 2 KT, tanah 108 m², bangunan 75 m², furnished, club house & pool bersama, security 24 jam. SHM elektronik, ±8 menit ke tol. Rp1,75 M nego. WhatsApp." },
+    en: { t: "2-Bed Furnished Semi-Villa House in Gated Estate for Sale, South Kuta Bali", d: "2-bed house, 108 m² land, 75 m² building, fully furnished, shared pool club house, 24h security. Electronic SHM, ±8 min to toll road. IDR 1.75B negotiable." },
+    ru: { t: "Продажа меблированного дома-полувиллы, 2 спальни, комплекс, Южная Кута, Бали", d: "Дом 2 спальни, участок 108 м², дом 75 м², вся мебель, клубный дом с бассейном, охрана 24/7. Электронный SHM, ±8 мин до трассы. 1,75 млрд IDR, торг. WhatsApp." } },
   "tanah-1600-m2-bonus-rumah-layak-huni-di-kuta": {
     id: { t: "Dijual Tanah 1.600 m² Bonus Rumah Layak Huni di Kuta, Bali", d: "Tanah SHM 16 are di Kuta, ±10 menit ke bandara, muka jalan 66 m+. Bonus rumah 3 KT, bangunan 3 KT & area kafe. Rp1,8 M/are (nego), total Rp28,8 M. WhatsApp." },
     en: { t: "1,600 m² Land for Sale in Kuta, Bali – Liveable House Included", d: "16-are SHM plot in Kuta, ±10 min to the airport, 66 m+ frontage. 3-bed house, 3-bed annex and café included. IDR 1.8B/are (negotiable), IDR 28.8B total. WhatsApp." },
