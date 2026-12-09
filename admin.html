@@ -393,7 +393,7 @@ code{background:var(--green-soft);padding:1px 5px;border-radius:5px;font-size:14
         '<label for="f-uses">Cocok untuk (satu per baris)</label><textarea id="f-uses">' + esc(lines("ul.uses")) + '</textarea>' +
         (map ? '<label for="f-map">Link Google Maps</label><input id="f-map" type="url" value="' + esc(map.getAttribute("href")) + '">' : "") +
         (drive ? '<label for="f-drive">Link folder foto (Google Drive)</label><input id="f-drive" type="url" value="' + esc(drive.getAttribute("href")) + '">' : "") +
-        '<fieldset><legend>Ganti foto dari Google Drive</legend><input id="f-dlink" type="url" aria-label="Link folder Google Drive" value="' + esc(drive ? drive.getAttribute("href") : "") + '"><button type="button" class="btn small" id="f-dgo" style="margin-top:8px">Ambil &amp; ganti foto</button><p class="muted">Maks. 3 foto dari folder (foto biasa dulu, lalu screenshot; video dilewati). Folder harus dibagikan "Siapa saja yang memiliki link". Foto lama diganti, ±3–5 menit.</p></fieldset>' +
+        '<fieldset><legend>Ganti foto dari Google Drive</legend><input id="f-dlink" type="url" aria-label="Link folder Google Drive" value="' + esc(drive ? drive.getAttribute("href") : "") + '"><button type="button" class="btn small" id="f-dgo" style="margin-top:8px">Ambil &amp; ganti foto</button><p class="muted">Maks. 10 foto dari folder (foto biasa dulu, lalu screenshot; video dilewati). Folder harus dibagikan "Siapa saja yang memiliki link". Foto lama diganti, ±3–5 menit.</p></fieldset>' +
         (s ? '<fieldset><legend>Google (SEO, Bahasa Indonesia)</legend><label for="f-st">Judul di Google</label><input id="f-st" maxlength="90" value="' + esc(s.t) + '"><label for="f-sd">Deskripsi di Google</label><textarea id="f-sd" maxlength="200">' + esc(s.d) + '</textarea><p class="muted">Bila harga atau luas berubah, ubah juga di sini.</p></fieldset>' : "") +
         '<p class="muted" style="margin-top:14px">Alamat link iklan tidak berubah, jadi jumlah dilihat & posisi di Google tetap.</p>';
       $("#dlg").showModal();
@@ -530,7 +530,7 @@ code{background:var(--green-soft);padding:1px 5px;border-radius:5px;font-size:14
       '<label for="n-uses">Cocok untuk (satu per baris)</label><textarea id="n-uses"></textarea>' +
       '<div id="n-mapbox"><label for="n-map">Link Google Maps (khusus tanah, opsional)</label><input id="n-map" type="url"></div>' +
       '<label for="n-drive">Link folder foto Google Drive (opsional)</label><input id="n-drive" type="url">' +
-      '<fieldset><legend>Foto (maks. 3, foto pertama = foto utama)</legend><input id="n-photo" type="file" accept="image/jpeg,image/png,image/webp" multiple><div id="n-thumbs" class="row" style="margin-top:8px"></div><label class="chk" style="display:flex;gap:8px;align-items:flex-start;margin-top:10px"><input type="checkbox" id="n-dfoto" style="width:auto;margin-top:4px"><span>Ambil foto otomatis dari link Google Drive di atas (maks. 3; foto biasa dulu, lalu screenshot; video dilewati). Folder harus dibagikan <b>"Siapa saja yang memiliki link"</b>. Foto masuk ±3–5 menit setelah disimpan; posting Instagram menunggu fotonya.</span></label><p class="muted">Atau pilih foto dari HP. Foto otomatis dikecilkan &amp; diberi watermark.</p></fieldset>' +
+      '<fieldset><legend>Foto (maks. 10, foto pertama = foto utama)</legend><input id="n-photo" type="file" accept="image/jpeg,image/png,image/webp" multiple><div id="n-thumbs" class="row" style="margin-top:8px"></div><label class="chk" style="display:flex;gap:8px;align-items:flex-start;margin-top:10px"><input type="checkbox" id="n-dfoto" style="width:auto;margin-top:4px"><span>Ambil foto otomatis dari link Google Drive di atas (maks. 10; foto biasa dulu, lalu screenshot; video dilewati). Folder harus dibagikan <b>"Siapa saja yang memiliki link"</b>. Foto masuk ±3–5 menit setelah disimpan; posting Instagram menunggu fotonya.</span></label><p class="muted">Atau pilih foto dari HP. Foto otomatis dikecilkan &amp; diberi watermark.</p></fieldset>' +
       '<fieldset><legend>Google (SEO)</legend><label for="n-st">Judul di Google</label><input id="n-st" maxlength="90"><label for="n-sd">Deskripsi di Google</label><textarea id="n-sd" maxlength="200"></textarea><p class="muted">Terisi otomatis dari data di atas, boleh diubah. Ideal: judul 50–70 huruf, deskripsi 140–165 huruf.</p></fieldset>' +
       '<p class="muted" id="n-slug"></p>';
     photos = []; seoAuto();
@@ -806,7 +806,7 @@ code{background:var(--green-soft);padding:1px 5px;border-radius:5px;font-size:14
   }
   function addPhotos(list) {
     var files = [].slice.call(list || []).slice(0, 3 - photos.length);
-    Promise.all(files.map(shrink)).then(function (r) { photos = photos.concat(r).slice(0, 3); thumbs(); }).catch(fail).then(function () { $("#n-photo").value = ""; });
+    Promise.all(files.map(shrink)).then(function (r) { photos = photos.concat(r).slice(0, 10); thumbs(); }).catch(fail).then(function () { $("#n-photo").value = ""; });
   }
   function thumbs() {
     if (photos.length && $("#n-dfoto")) $("#n-dfoto").checked = false;

@@ -17,7 +17,7 @@ module.exports = async function watermark({ browser, ROOT }) {
   if (fs.existsSync(OUT)) for (const d of fs.readdirSync(OUT)) if (!slugs.includes(d)) fs.rmSync(path.join(OUT, d), { recursive: true, force: true });
   let page = null, made = 0;
   for (const slug of slugs) {
-    const files = fs.readdirSync(path.join(SRC, slug)).filter((f) => /\.(jpe?g|png|webp)$/i.test(f)).sort().slice(0, 3);
+    const files = fs.readdirSync(path.join(SRC, slug)).filter((f) => /\.(jpe?g|png|webp)$/i.test(f)).sort((a, b) => (parseInt(a) || 999) - (parseInt(b) || 999) || a.localeCompare(b)).slice(0, 10);
     const hash = crypto.createHash("sha1").update("v" + V);
     for (const f of files) hash.update(f).update(fs.readFileSync(path.join(SRC, slug, f)));
     const h = hash.digest("hex"), dir = path.join(OUT, slug), meta = path.join(dir, "meta.json");

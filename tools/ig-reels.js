@@ -20,7 +20,7 @@ const MARK = '<svg viewBox="0 0 120 120" aria-hidden="true"><path d="M12 100V86h
 
 const photosOf = (slug) => {
   const d = path.join(ROOT, "img/wm", slug);
-  return fs.existsSync(d) ? fs.readdirSync(d).filter((f) => /\.jpe?g$/i.test(f)).sort().slice(0, 3).map((f) => path.join(d, f)) : [];
+  return fs.existsSync(d) ? fs.readdirSync(d).filter((f) => /\.jpe?g$/i.test(f)).sort((a, b) => (parseInt(a) || 999) - (parseInt(b) || 999) || a.localeCompare(b)).slice(0, 3).map((f) => path.join(d, f)) : [];
 };
 function parse(l) {
   const prices = [...l.html.matchAll(/<div(?: class="([^"]*)")?><small>([\s\S]*?)<\/small><b>([\s\S]*?)<\/b><\/div>/g)].map((m) => ({ hl: /\bhl\b/.test(m[1] || ""), label: strip(m[2]), value: strip(m[3]) }));

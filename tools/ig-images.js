@@ -74,7 +74,7 @@ module.exports = async function igImages({ browser, ROOT, cards, photosOf, netRo
     const photos = photosOf(c.slug).map((p) => p.split("?")[0]); // tanpa ?v=<hash> (path file di disk)
     const d = parseCard(c.html);
     const hash = crypto.createHash("sha1").update(JSON.stringify({ v: 3, t: c.title, e: c.eyebrow, d, ty: c.type,
-      p: photos.map((p) => p + ":" + fs.statSync(path.join(ROOT, p)).size) })).digest("hex");
+      p: photos.slice(0, 3).map((p) => p + ":" + fs.statSync(path.join(ROOT, p)).size) })).digest("hex");
     const metaFile = path.join(dir, "meta.json");
     if (fs.existsSync(metaFile) && JSON.parse(fs.readFileSync(metaFile, "utf8")).hash === hash) continue;
     fs.rmSync(dir, { recursive: true, force: true });

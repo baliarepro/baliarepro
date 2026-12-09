@@ -215,6 +215,11 @@ main .cta-duo{margin-top:0}
 .gallery a:first-child img{aspect-ratio:auto}
 .gallery.n1{grid-template-columns:1fr}.gallery.n1 a:first-child{grid-row:auto}.gallery.n1 a:first-child img{aspect-ratio:16/9}
 .gallery.n2{grid-template-columns:1fr 1fr}.gallery.n2 a:first-child{grid-row:auto}.gallery.n2 a:first-child img{aspect-ratio:4/3}
+.gallery a[data-more]{position:relative}.gallery a[data-more]::after{content:attr(data-more) " foto";position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.62);color:#fff;font:700 13px/1 var(--body,sans-serif);padding:6px 9px;border-radius:999px}
+html[lang=en] .gallery a[data-more]::after{content:attr(data-more) " photos"}html[lang=ru] .gallery a[data-more]::after{content:attr(data-more) " фото"}
+.gstrip{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;margin:8px 0 0;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+.gstrip a{flex:0 0 31%;scroll-snap-align:start;border-radius:10px;overflow:hidden;background:var(--line)}.gstrip img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+@media (max-width:560px){.gstrip a{flex-basis:42%}}
 @media (max-width:560px){.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:auto}.gallery a:first-child{grid-column:1/-1;grid-row:auto}.gallery a:first-child img{aspect-ratio:16/10}.gallery.n2 a:first-child{grid-column:auto}}
 .print-only{display:none}
 @media print{
@@ -247,6 +252,7 @@ main .cta-duo{margin-top:0}
   .gallery.n3{grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr}
   .gallery.n2{grid-template-columns:1fr 1fr;height:64mm}
   .gallery a{border-radius:2.5mm}
+  .gstrip{display:none !important}.gallery a[data-more]::after{display:none}
   .gallery img{aspect-ratio:auto !important;height:100% !important}
   .price{border-radius:2.5mm;grid-template-columns:repeat(auto-fit,minmax(38mm,1fr))}
   .price div{padding:2.2mm 3.2mm}
@@ -281,13 +287,13 @@ main .cta-duo{margin-top:0}
     ru: { tag: "Независимое агентство недвижимости · Бали · с 2009 г.", contact: "Информация и просмотр", online: "Объявление онлайн", name: "Багус",
       note: "Цены, наличие и характеристики могут измениться без предупреждения. Пожалуйста, уточняйте в Bali Are Property перед принятием решения. Напечатано с baliareproperty.com." } };
   const pdfIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>';
-  // Foto listing: img/listing/<slug>/ (maks. 3 file jpg/jpeg/png/webp, urut nama file)
+  // Foto listing: img/listing/<slug>/ (maks. 10 file jpg/jpeg/png/webp, urut angka nama file 1,2,…,10 — dinaikkan dari 3 pada 9 Des 2026)
   // Foto bertanda air (img/wm/) dibuat dari foto asli (img/listing/); semua halaman memakai versi bertanda air.
   console.log("foto diberi watermark:", await require("./watermark.js")({ browser, ROOT }));
   const photosOf = (slug) => {
     const dir = path.join(ROOT, "img/listing", slug);
     if (!fs.existsSync(dir)) return [];
-    return fs.readdirSync(dir).filter((f) => /\.(jpe?g|png|webp)$/i.test(f)).sort().slice(0, 3).map((f) => {
+    return fs.readdirSync(dir).filter((f) => /\.(jpe?g|png|webp)$/i.test(f)).sort((a, b) => (parseInt(a) || 999) - (parseInt(b) || 999) || a.localeCompare(b)).slice(0, 10).map((f) => {
       const wm = "img/wm/" + slug + "/" + f.replace(/\.(png|webp|jpeg)$/i, ".jpg");
       const rp = fs.existsSync(path.join(ROOT, wm)) ? wm : "img/listing/" + slug + "/" + f;
       // ?v=<hash isi file>: foto yang diganti langsung tampil baru (tidak tertahan cache browser/aplikasi) — 24 Nov 2026
@@ -348,8 +354,10 @@ main .cta-duo{margin-top:0}
       const flags = (out[L].html.match(/<div class="langs"[\s\S]*?<\/div>/) || [""])[0];
       const fix = (s) => s.replace(/href="inquiry\.html/g, 'href="' + rel(file, langDir(L) + "inquiry.html"));
       const photos = photosOf(c.slug);
-      const gallery = photos.length ? `<div class="gallery n${photos.length}">` + photos.map((p, i) =>
-        `<a href="${rel(file, p)}" target="_blank" rel="noopener"><img src="${rel(file, p)}" alt="${esc(PHOTOS[L] + " " + (i + 1) + " – " + c.title)}" loading="${i ? "lazy" : "eager"}" decoding="async"></a>`).join("") + `</div>\n        ` : "";
+      // Galeri: 3 foto pertama (foto utama + 2) seperti dulu; foto ke-4 s.d. 10 di deretan geser di bawahnya (lightbox gallery.js). PDF hanya 3 foto pertama.
+      const ph = (p, i) => `<a href="${rel(file, p)}" target="_blank" rel="noopener"${i === 2 && photos.length > 3 ? ` data-more="+${photos.length - 3}"` : ""}><img src="${rel(file, p)}" alt="${esc(PHOTOS[L] + " " + (i + 1) + " – " + c.title)}" loading="${i ? "lazy" : "eager"}" decoding="async"></a>`;
+      const gallery = photos.length ? `<div class="gallery n${Math.min(photos.length, 3)}">` + photos.slice(0, 3).map(ph).join("") + `</div>\n        ` +
+        (photos.length > 3 ? `<div class="gstrip">` + photos.slice(3).map((p, i) => ph(p, i + 3)).join("") + `</div>\n        ` : "") : "";
       const cardHtml = c.html
         .replace('<div class="price"', gallery + '<div class="price"')
         .replace(/(<div class="actions">[\s\S]*?)(<\/div>\s*<\/article>\s*)$/, `$1  <button class="btn ghost pdf" type="button" onclick="window.print()">${pdfIcon}${esc(PDF[L])}</button>\n        ${!c.sold && prices[c.slug] ? `<a class="btn ghost calc" href="${rel(file, langDir(L) + "kalkulator.html")}?harga=${prices[c.slug]}">${calcIcon}${esc(CALC_BTN[L])}</a>\n        ` : ""}$2`);
@@ -388,6 +396,7 @@ ${copyScript}
 </script>
 <script src="/views.js" defer></script>
 <script src="/wa-cta.js?v=1" defer></script>
+<script src="/gallery.js?v=1" defer></script>
 <script src="/simpan.js" defer></script>
 <script src="/kabari.js" defer></script>
 <script src="${rel(file, "i18n.js")}"></script>
