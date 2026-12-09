@@ -1,4 +1,5 @@
-# Posting khusus ke Threads dari folder gambar + caption.txt (tools/threads-custom.js). Manual saja.
+# Posting khusus ke Threads dari folder gambar + caption.txt (tools/threads-custom.js).
+# Manual (workflow_dispatch) atau otomatis saat folder di img/posting/ di-push (yang sudah tayang dilewati).
 name: Threads posting khusus
 
 on:
@@ -11,6 +12,13 @@ on:
         description: "Topik Threads"
         required: false
         default: "Bali"
+  push:
+    branches: [main]
+    paths:
+      - "img/posting/**/caption.txt"
+      - "img/posting/**/poll.json"
+      - "img/posting/**/topic.txt"
+      - ".github/workflows/threads-custom.yml"
 
 permissions:
   contents: write
@@ -34,7 +42,17 @@ jobs:
       - name: Posting ke Threads
         env:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
-        run: node tools/threads-custom.js "${{ inputs.folder }}" "${{ inputs.topic }}"
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            node tools/threads-custom.js "${{ inputs.folder }}" "${{ inputs.topic }}"
+          else
+            # push: posting setiap folder img/posting/* yang belum tayang (topik dari topic.txt, default Bali)
+            for d in img/posting/*/; do
+              d="${d%/}"; [ -f "$d/caption.txt" ] || continue
+              t="Bali"; [ -f "$d/topic.txt" ] && t="$(cat "$d/topic.txt")"
+              node tools/threads-custom.js "$d" "$t" || true
+            done
+          fi
       - name: Simpan status
         if: always()
         run: |
