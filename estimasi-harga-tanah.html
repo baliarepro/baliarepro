@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="id" data-static-lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: catalog — header + kawasan filter chips, grouped by jenis properti then kawasan, each listing a brochure card; shared contact block at end */
+:root{
+  --bg:#F6F2EA; --surface:#FFFFFF; --ink:#1C2421; --muted:#59625D; --line:#E2DACB;
+  --sea:#123F36; --sea-soft:#E2EBE5; --sand:#946410; --sand-soft:#F6EAD0; --wa:#1A8D4A; --sold:#B3261E;
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"Figtree","Segoe UI",Roboto,Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0B1814; --surface:#12241D; --ink:#EDF0EA; --muted:#A3B1A8; --line:#24392F;
+  --sea:#8CC9AE; --sea-soft:#173528; --sand:#D9A441; --sand-soft:#2E2A1F; --sold:#FF8A80; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --bg:#0B1814; --surface:#12241D; --ink:#EDF0EA; --muted:#A3B1A8; --line:#24392F;
+  --sea:#8CC9AE; --sea-soft:#173528; --sand:#D9A441; --sand-soft:#2E2A1F; --sold:#FF8A80; color-scheme:dark }
+
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6}
+.wrap{max-width:820px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.1}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--sea)}
+
+header{padding-block:44px 20px}
+h1{font-size:clamp(34px,7vw,56px);font-weight:800;letter-spacing:-.02em;margin-top:12px}
+.lead{color:var(--muted);font-size:17px;max-width:58ch;margin:12px 0 0}
+
+.filters{display:grid;gap:14px;margin-top:22px}
+.frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.flabel{flex-basis:100%;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.chip.empty{opacity:.4}
+.chip{display:inline-flex;gap:8px;align-items:center;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:600 14px var(--body);cursor:pointer}
+.chip small{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip[aria-pressed="true"] small{color:var(--bg);opacity:.75}
+.chip:focus-visible,.btn:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+
+.type{padding-block:28px 8px;border-top:2px solid var(--ink);margin-top:20px}
+.type-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.type-head h2{font-size:30px;font-weight:800}
+.type-head span{font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+.area{padding-block:24px 8px}
+.area-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px}
+.area-head h3{font-size:22px;font-weight:700}
+.area-head p{margin:0;color:var(--muted);font-size:14px}
+article.card[data-status="hidden"]{display:none!important}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:16px;display:grid;gap:18px}
+.card-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-start}
+.card h4{font-family:var(--display);font-size:clamp(22px,4.5vw,28px);font-weight:700;margin:4px 0 0;line-height:1.15;text-wrap:balance}
+.card .desc{color:var(--muted);margin:6px 0 0;max-width:60ch}
+.badge{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--sea-soft);color:var(--sea);white-space:nowrap}
+.badge.sand{background:var(--sand-soft);color:var(--ink)}
+
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.price div{background:var(--surface);padding:14px 16px;min-width:0}
+.price small{display:block;font-size:12px;color:var(--muted)}
+.price b{font-family:var(--display);font-size:clamp(19px,4vw,24px);font-weight:700;font-variant-numeric:tabular-nums;display:block}
+.price .hl b{color:var(--sea)}
+.quick{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 0}.quick a{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;border:1.5px solid var(--sea);background:var(--sea-soft);color:var(--sea);font-weight:700;font-size:15px;text-decoration:none;transition:transform .15s,filter .15s}.quick a:hover{filter:brightness(1.08);transform:translateY(-1px)}.quick svg{width:18px;height:18px;flex:none}
+.price .fx{display:block;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;margin-top:2px}
+
+dl.specs{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 26px}
+dl.specs div{padding:10px 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+dt{color:var(--muted);font-size:14px}
+dd{margin:0;font-weight:600;text-align:right;font-variant-numeric:tabular-nums;min-width:0}
+
+.plot{background:var(--bg);border-radius:12px;padding:12px;overflow-x:auto}
+.plot svg{display:block;width:100%;min-width:300px;height:auto}
+.plot p{font-size:12px;color:var(--muted);margin:6px 0 0}
+
+.card.sold{position:relative;overflow:hidden}
+.sold-stamp{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:10px 16px;border:3px solid var(--sold);border-radius:10px;color:var(--sold);transform:rotate(-6deg);font-family:var(--display);line-height:1;text-align:center;white-space:nowrap}
+.sold-stamp b{font-size:26px;font-weight:800;letter-spacing:.08em}
+.sold-stamp small{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.card.sold .price b{text-decoration:line-through;text-decoration-thickness:2px;opacity:.6}
+.card.sold .price .sold-note b{text-decoration:none;opacity:1;color:var(--sold)}
+.sold-stamp.plain{border-color:var(--muted);color:var(--muted);padding:10px 20px}
+.card.sold-plain .price .sold-note b{color:var(--muted)}
+.card.recommended{border:2px solid var(--sea)}
+.rec-tag{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;justify-self:start;background:var(--sea);color:var(--bg);border-radius:8px;padding:8px 14px;font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;line-height:1.3}
+.rec-tag svg{width:20px;height:20px;flex:none}
+.rec-tag .rt{display:flex;flex-direction:column;gap:2px}
+.rec-tag b{font-size:13px;white-space:nowrap}
+.rec-tag small{font-size:10px;opacity:.85;white-space:nowrap}
+ul.points{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 22px;font-size:15px}
+ul.points li{position:relative;padding-left:20px;min-width:0}
+ul.points li::before{content:"";position:absolute;left:2px;top:.6em;width:8px;height:8px;border-radius:2px;background:var(--sea)}
+@media (max-width:560px){ul.points{grid-template-columns:1fr}}
+ul.uses{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+ul.uses li{background:var(--sea-soft);border-radius:8px;padding:6px 12px;font-size:14px;font-weight:500}
+
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px;border:0;cursor:pointer;font-family:var(--body)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.primary{background:var(--sea);color:var(--bg)}
+.btn.wa{background:var(--wa);color:#fff}
+.btn.ghost{border:1.5px solid var(--ink);color:var(--ink);background:transparent}
+.btn:hover{filter:brightness(1.08)}
+
+.cta-duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:22px}
+.cta{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 14px;padding:16px 18px;border-radius:16px;text-decoration:none;background:var(--sea);color:var(--bg)}
+.cta.owner{background:var(--sand-soft);color:var(--ink);border:1.5px solid var(--sand)}
+.cta small{grid-column:1;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.cta b{grid-column:1;font-family:var(--display);font-size:21px;line-height:1.15}
+.cta span{grid-column:1;font-size:14px;opacity:.85;line-height:1.4}
+.cta svg{grid-column:2;grid-row:1/3;width:22px;height:22px}
+.cta:hover{filter:brightness(1.06)}
+.cta:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:no-preference){.cta{transition:filter .15s,transform .15s}.cta:hover{transform:translateY(-1px)}}
+
+.top-row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.langs{display:flex;gap:10px;margin-left:auto}
+.lang-btn{display:block;width:42px;height:42px;padding:0;border:0;border-radius:50%;overflow:hidden;cursor:pointer;background:transparent;box-shadow:0 0 0 1px var(--line);opacity:.82}
+.lang-btn svg{display:block;width:100%;height:100%}
+.lang-btn:hover{opacity:1}
+.lang-btn[aria-pressed="true"],.lang-btn[aria-current="true"]{opacity:1;box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--sea)}
+.lang-btn:focus-visible{outline:2px solid var(--sea);outline-offset:7px}
+@media (prefers-reduced-motion:no-preference){.lang-btn{transition:box-shadow .15s,opacity .15s}}
+
+.card h4 a{color:inherit;text-decoration:none}
+.card h4 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+a.home-link{text-decoration:none}
+a.home-link:hover{text-decoration:underline}
+.contact{background:var(--ink);color:var(--bg);border-radius:18px;padding:26px 22px;margin-block:36px 24px;display:grid;gap:14px}
+.contact h2{color:var(--bg);font-size:26px}
+.contact p{margin:0;opacity:.8}
+.phone{font-family:var(--mono);font-size:clamp(22px,5vw,28px);user-select:all;letter-spacing:.04em}
+.contact .btn.primary{background:var(--sand);color:#1C2421}
+.contact .btn.ghost{border-color:var(--bg);color:var(--bg)}
+footer{font-size:13px;color:var(--muted);padding-block:0 40px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
+footer>span{min-width:0}
+.visits{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 14px}
+.visits svg{width:16px;height:16px;flex:none;color:var(--sea)}
+.visits b{font-variant-numeric:tabular-nums}
+
+@media (max-width:560px){
+  dl.specs{grid-template-columns:1fr}
+  .card{padding:18px}
+}
+@media (prefers-reduced-motion:no-preference){.btn,.chip{transition:filter .15s,background .15s}}
+</style>
+
+<title>Berapa Harga Tanah Saya? Estimasi Harga Tanah di Bali 2026 | Bali Are Property</title>
+<!--seo-->
+<meta name="description" content="Estimasi harga tanah di Bali 2026: pilih area (Ungasan, Jimbaran, Pecatu, Pandawa, Canggu, Ubud …) dan luas, lihat kisaran harga dari listing sekitar. Gratis, lalu konsultasi via WhatsApp.">
+<link rel="canonical" href="https://baliareproperty.com/estimasi-harga-tanah.html">
+<link rel="alternate" hreflang="id" href="https://baliareproperty.com/estimasi-harga-tanah.html">
+<link rel="alternate" hreflang="en" href="https://baliareproperty.com/en/estimasi-harga-tanah.html">
+<link rel="alternate" hreflang="ru" href="https://baliareproperty.com/ru/estimasi-harga-tanah.html">
+<link rel="alternate" hreflang="x-default" href="https://baliareproperty.com/estimasi-harga-tanah.html">
+<link rel="icon" href="https://baliareproperty.com/favicon.ico" sizes="48x48">
+<link rel="icon" href="https://baliareproperty.com/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://baliareproperty.com/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="https://baliareproperty.com/apple-touch-icon.png">
+<link rel="manifest" href="https://baliareproperty.com/site.webmanifest">
+<meta name="theme-color" content="#0B1E19">
+<link rel="stylesheet" href="/glass.css?v=4">
+<script src="/bg.js?v=1" defer></script>
+<script src="/app.js" defer></script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bali Are Property">
+<meta property="og:title" content="Berapa harga tanah saya?">
+<meta property="og:description" content="Estimasi harga tanah di Bali 2026: pilih area (Ungasan, Jimbaran, Pecatu, Pandawa, Canggu, Ubud …) dan luas, lihat kisaran harga dari listing sekitar. Gratis, lalu konsultasi via WhatsApp.">
+<meta property="og:url" content="https://baliareproperty.com/estimasi-harga-tanah.html">
+<meta property="og:image" content="https://baliareproperty.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"RealEstateAgent","@id":"https://baliareproperty.com/#agent","name":"Bali Are Property","url":"https://baliareproperty.com/","telephone":"+62812868080","image":"https://baliareproperty.com/og.png","logo":"https://baliareproperty.com/logo.png","areaServed":{"@type":"Place","name":"Bali, Indonesia"},"address":{"@type":"PostalAddress","streetAddress":"Jl. Sedap Malam No.18, Sanur Kaja","addressLocality":"Denpasar Selatan, Denpasar","addressRegion":"Bali","postalCode":"80237","addressCountry":"ID"},"hasMap":"https://www.google.com/maps?cid=18329018382978472684","sameAs":["https://www.google.com/maps?cid=18329018382978472684","https://www.instagram.com/bali.are/","https://www.threads.com/@bali.are","https://www.facebook.com/682981281566061","https://t.me/baliareproperty","https://www.tiktok.com/@baliarepro","https://whatsapp.com/channel/0029VbD8IGrEgGfNYeVYfD3J"]},{"@type":"WebApplication","name":"Berapa harga tanah saya?","description":"Estimasi harga tanah di Bali 2026: pilih area (Ungasan, Jimbaran, Pecatu, Pandawa, Canggu, Ubud …) dan luas, lihat kisaran harga dari listing sekitar. Gratis, lalu konsultasi via WhatsApp.","url":"https://baliareproperty.com/estimasi-harga-tanah.html","inLanguage":"id","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"IDR"}}]}</script>
+<!--/seo-->
+<style>
+/* Homepage: hero lebar, lalu bagian-bagian bertumpuk; memakai token warna & font yang sama dengan halaman listing */
+.wrap.home{max-width:1040px}
+.home-top{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;padding-block:22px 0}
+.home-top nav{display:flex;gap:4px 18px;flex-wrap:wrap;margin-left:auto}
+.home-top nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.home-top nav a:hover{color:var(--sea)}
+.home-top .langs{margin-left:0}
+.hero{padding-block:56px 40px;display:grid;gap:18px;max-width:780px}
+.hero h1{font-size:clamp(38px,7.2vw,72px);font-weight:800;letter-spacing:-.025em;line-height:1.02}
+.hero .lead{font-size:clamp(17px,2.2vw,20px);max-width:52ch;margin:0}
+.hero .actions{margin-top:8px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1.5px solid var(--ink);margin-bottom:12px}
+.facts div{padding:16px 18px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.facts div+div{border-left:1px solid var(--line)}
+.facts b{font-family:var(--display);font-size:clamp(20px,3vw,28px);line-height:1.1;color:var(--sea)}
+.facts span{font-size:14px;color:var(--muted)}
+.hsec{padding-block:44px 8px;display:grid;gap:22px}
+.hsec h2{font-size:clamp(26px,4vw,36px);font-weight:700;letter-spacing:-.01em}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:22px 48px;align-items:start}
+.about .text{display:grid;gap:14px;max-width:64ch}
+.about .text p{margin:0}
+.about .text p:first-child{font-size:18px}
+.more-link{color:var(--sea);font-weight:600;text-decoration:none}
+.more-link:hover{text-decoration:underline}
+.spec{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.spec li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 18px 18px 44px;position:relative;font-weight:600;line-height:1.35}
+.spec li::before{content:"";position:absolute;left:18px;top:24px;width:12px;height:12px;border-radius:3px;background:var(--sand);transform:rotate(45deg)}
+.cov{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cov article{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.cov h3{font-size:24px}
+.cov ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.cov li{background:var(--sea-soft);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:500}
+.cov .more{font-size:14px;color:var(--muted);margin:0}
+.cov a{margin-top:auto;color:var(--sea);font-weight:600;text-decoration:none}
+.cov a:hover{text-decoration:underline}
+.note{color:var(--muted);margin:0;max-width:70ch}
+.feat-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.feat-head a{color:var(--sea);font-weight:600;text-decoration:none}
+.pjh{display:grid;grid-template-columns:1.3fr 1fr;border-radius:18px;overflow:hidden;background:#123F36;color:#F6F2EA;text-decoration:none;min-height:260px}
+.pjh img{width:100%;height:100%;object-fit:cover;display:block}
+.pjh>span{display:flex;flex-direction:column;justify-content:center;gap:10px;padding:28px}
+.pjh .eyebrow{color:#D9A441;font-size:11px}
+.pjh b{font-family:var(--display);font-size:34px;font-weight:600;line-height:1.05}
+.pjh em{font-style:normal;color:#D9A441;font-weight:600;margin-top:6px}
+@media (max-width:700px){.pjh{grid-template-columns:1fr}.pjh img{height:220px}}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.feat a.fc{display:flex;flex-direction:column;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;text-decoration:none;color:var(--ink)}
+.feat a.fc:hover{border-color:var(--sea)}
+.feat .fc .eyebrow{font-size:11px}
+.feat .fc h3{font-size:19px;line-height:1.2;font-weight:700}
+.feat .fc b{margin-top:auto;font-family:var(--display);font-size:20px;color:var(--sea);font-variant-numeric:tabular-nums}
+.band{background:var(--sea-soft);color:var(--ink);border-radius:20px;padding:32px 26px;margin-top:44px;display:grid;gap:18px}
+.band p{margin:0;font-family:var(--display);font-size:clamp(24px,3.8vw,34px);font-weight:700;line-height:1.15;max-width:28ch;text-wrap:balance}
+.band .cta-duo{margin-top:0}
+@media (max-width:760px){
+  .about{grid-template-columns:1fr}
+  .spec,.feat{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cov{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .spec,.feat{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr}
+  .facts div+div{border-left:0;border-top:1px solid var(--line)}
+  .hero{padding-block:36px 28px}
+}
+</style>
+<style>
+.ar-hero{padding-block:48px 8px;display:grid;gap:14px}
+.ar-hero h1{font-size:clamp(32px,6vw,56px);font-weight:800;letter-spacing:-.025em;line-height:1.05;text-wrap:balance}
+.ar-hero .lead{max-width:68ch;font-size:18px;margin:0;color:var(--ink)}
+.ar-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.ar-stats span{background:var(--sea-soft);color:var(--sea);border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px}
+.ar-stats span small{font-weight:500;color:var(--muted);margin-left:6px}
+.ar-type{padding-top:26px}
+.ar-type>h2{font-size:clamp(22px,3.4vw,28px);border-bottom:1.5px solid var(--ink);padding-bottom:10px}
+.ar-type>h2 small{font-family:var(--mono);font-size:13px;color:var(--muted);font-weight:500;margin-left:10px}
+.ar-links{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.ar-links a{display:inline-block;border:1.5px solid var(--line);border-radius:999px;padding:8px 16px;text-decoration:none;color:var(--ink);font-weight:600;background:var(--surface)}
+.ar-links a:hover{border-color:var(--sea);color:var(--sea)}
+.ar-links a small{color:var(--muted);font-weight:500;margin-left:6px}
+.ar-other{padding-top:40px;display:grid;gap:14px}
+.ar-other h2{font-size:22px}
+.ar-hub{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-top:10px}
+.ar-hub a{display:grid;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;text-decoration:none;color:var(--ink)}
+.ar-hub a:hover{border-color:var(--sea)}
+.ar-hub h2{font-size:22px}
+.ar-hub p{margin:0;color:var(--muted);font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ar-hub b{color:var(--sea);font-size:14px}
+.ar-about{padding-top:34px;display:grid;gap:12px}.ar-about h2{font-size:clamp(22px,3.4vw,28px)}.ar-about p{margin:0;max-width:72ch}
+.ar-faq{display:grid;gap:10px;margin-top:6px}.ar-faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.ar-faq summary{cursor:pointer;font-weight:700}.ar-faq details p{margin:8px 0 0;color:var(--muted)}
+.ask{background:var(--sea-soft);border-radius:20px;padding:28px 24px;margin-top:40px;display:grid;gap:10px}
+.ask h2{font-size:clamp(22px,3.4vw,30px)}
+.ask p{margin:0;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap home">
+  <div class="home-top">
+    <a class="eyebrow home-link" href="./"><svg class="bap-mark" viewBox="0 0 120 120" aria-hidden="true" style="width:32px;height:32px;vertical-align:-10px;margin-right:10px"><path d="M12 100V86h6V72h6V58h6V44h6V30h6V18h12v82zM108 100V86h-6V72h-6V58h-6V44h-6V30h-6V18H66v82z" fill="currentColor"/><circle cx="60" cy="44" r="7" fill="#D6BC84"/><path d="M8 110q13-7 26 0t26 0 26 0 26 0" fill="none" stroke="#D6BC84" stroke-width="6" stroke-linecap="round"/></svg>Bali Are Property</a>
+    <nav aria-label="Menu">
+      <a href="./about.html">Tentang kami</a>
+      <a href="./listings.html">Listing</a>
+      <a href="./proyek.html">Proyek</a>
+      <a href="./news.html">Berita</a>
+      <a href="./guide.html">Guide</a>
+      <a href="./faq.html">FAQ</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <div class="langs" role="group" aria-label="Pilih bahasa / Language">
+        <a class="lang-btn" data-lang="id" hreflang="id" href="estimasi-harga-tanah.html" aria-label="Bahasa Indonesia" aria-current="true"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="18" fill="#CE1126"></rect><rect y="18" width="36" height="18" fill="#FFFFFF"></rect></svg></a>
+        <a class="lang-btn" data-lang="en" hreflang="en" href="en/estimasi-harga-tanah.html" aria-label="English" aria-current="false"><svg viewBox="15 0 30 30" aria-hidden="true"><clipPath id="ukc"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"></path></clipPath><rect width="60" height="30" fill="#012169"></rect><path d="M0,0 L60,30 M60,0 L0,30" stroke="#FFFFFF" stroke-width="6"></path><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"></path><path d="M30,0 v30 M0,15 h60" stroke="#FFFFFF" stroke-width="10"></path><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"></path></svg></a>
+        <a class="lang-btn" data-lang="ru" hreflang="ru" href="ru/estimasi-harga-tanah.html" aria-label="Русский" aria-current="false"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="12" fill="#FFFFFF"></rect><rect y="12" width="36" height="12" fill="#0039A6"></rect><rect y="24" width="36" height="12" fill="#D52B1E"></rect></svg></a>
+      </div>
+  </div>
+
+  <style>
+.pt-sum{max-width:70ch;font-size:16px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--sand);border-radius:12px;padding:12px 14px;margin:4px 0 0}
+.pt{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+.pt th,.pt td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.pt thead th{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.pt a{color:var(--sea);font-weight:700}.pt td.n{white-space:nowrap}.pt td b{color:var(--sea)}
+.pt details{margin-top:6px;font-size:14px}.pt summary{cursor:pointer;color:var(--muted)}
+.pt details ul{margin:6px 0 0;padding-left:18px}.pt details li{margin:3px 0}
+.pt-w{overflow-x:auto}.pt-note{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--muted);font-size:14px;margin-top:18px}
+@media (max-width:620px){.pt thead{display:none}.pt,.pt tbody,.pt tr,.pt td{display:block;width:100%}.pt tr{border-bottom:1px solid var(--line);padding:10px 0}.pt td{border:0;padding:3px 0}
+.pt td[data-l]::before{content:attr(data-l) ": ";color:var(--muted);font-size:13px}.pt td:first-child{font-weight:700;font-size:17px}}
+</style><style>
+.es{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:18px;margin-top:8px}
+.es-f,.es-r{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px}
+.es label{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
+.es select,.es input{width:100%;font:inherit;font-size:17px;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card,transparent);color:inherit}
+.es .row{display:flex;gap:8px;margin-bottom:14px}.es .row input{flex:1}
+.es .u{display:flex;border:1px solid var(--line);border-radius:12px;overflow:hidden;flex:none}.es .u button{font:inherit;font-weight:700;padding:0 14px;border:0;background:transparent;color:inherit;cursor:pointer}
+.es .u button[aria-pressed=true]{background:var(--sea);color:#fff}
+.es-r .big{font-family:var(--display);font-size:clamp(30px,6vw,44px);font-weight:800;line-height:1.05;margin:4px 0 6px}
+.es-r .k{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.es-r .fx{display:block;color:var(--muted);font-size:14px}
+.es-r dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:12px 0;font-size:15px}.es-r dt{color:var(--muted)}.es-r dd{margin:0;font-weight:700}
+.es-r ul{margin:6px 0 0;padding-left:18px;font-size:14px}.es-r li{margin:3px 0}.es-r a{color:var(--sea)}
+.es-r .warn{font-size:13px;color:var(--muted);margin-top:10px}.es-empty{color:var(--muted)}
+@media (max-width:760px){.es{grid-template-columns:1fr}}
+</style>
+  <header class="ar-hero">
+    <div class="eyebrow">Untuk pemilik tanah</div>
+    <h1>Berapa harga tanah saya?</h1>
+    <p class="lead">Pilih area dan isi luas tanah — kami hitung perkiraan harga penawaran dari listing tanah yang sedang kami pasarkan di area itu.</p>
+    <div class="ar-stats"><span>35 listing tanah<small>Data diperbarui 9 Desember 2026</small></span></div>
+  </header>
+  <section class="es" data-noi18n>
+    <form class="es-f" id="es-f" onsubmit="return false">
+      <label for="es-a">Area tanah</label>
+      <div class="row"><select id="es-a"><option value="">Pilih area…</option><option value="0">Pecatu &amp; Uluwatu (9)</option><option value="1">Ungasan (9)</option><option value="2">Pandawa &amp; Kutuh (3)</option><option value="3">Ubud &amp; sekitarnya (3)</option><option value="4">Canggu &amp; Kuta Utara (2)</option><option value="5">Kuta (2)</option><option value="6">Jimbaran &amp; Balangan (2)</option><option value="7">Denpasar (2)</option><option value="8">Mengwi (1)</option><option value="9">Kuta Selatan (1)</option><option value="10">Kediri (1)</option></select></div>
+      <label for="es-l">Luas tanah</label>
+      <div class="row"><input id="es-l" type="number" inputmode="decimal" min="1" step="any" placeholder="500"><span class="u" role="group"><button type="button" data-u="m" aria-pressed="true">m²</button><button type="button" data-u="a" aria-pressed="false">are</button></span></div>
+      <p class="warn">Harga akhir dipengaruhi: zona (ITR), lebar &amp; akses jalan, view (laut/sawah), posisi hook, bentuk tanah, dan status sertifikat.</p>
+    </form>
+    <div class="es-r" id="es-r" aria-live="polite"><p class="es-empty">Pilih area dan isi luas tanah — kami hitung perkiraan harga penawaran dari listing tanah yang sedang kami pasarkan di area itu.</p></div>
+  </section>
+  <p class="pt-note">Ini perkiraan harga PENAWARAN dari listing kami, bukan harga transaksi, NJOP, atau penilaian (appraisal) resmi.</p>
+  <section class="ask">
+    <h2>Minta penilaian gratis &amp; titip jual</h2>
+    <p>Kirim lokasi dan foto tanah via WhatsApp — Bagoes (agen properti Bali sejak 2009) bandingkan dengan pasar dan bantu pasarkan ke buyer lokal &amp; internasional.</p>
+    <div class="actions">
+      <a class="btn wa" id="es-wa" href="https://wa.me/62812868080?text=Halo%20Pak%20Bagoes%2C%20saya%20punya%20tanah%20di%20Bali%20dan%20ingin%20tahu%20kisaran%20harganya.%20Lokasinya%20di%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.4-4.2A8 8 0 1 1 8.6 19z"/></svg>Minta penilaian via WhatsApp</a>
+      <a class="btn ghost" href="./inquiry.html#owner">Isi form titip jual</a>
+    </div>
+    <p style="margin-top:14px;color:var(--muted)"><b>Area Anda tidak ada di daftar?</b> Tanyakan saja via WhatsApp — kami punya data dan jaringan di hampir seluruh Bali. <a href="https://wa.me/62812868080?text=Halo%20Pak%20Bagoes%2C%20saya%20punya%20tanah%20di%20Bali%20dan%20ingin%20tahu%20kisaran%20harganya.%20Lokasinya%20di%20" target="_blank" rel="noopener">WhatsApp →</a></p>
+  </section>
+  <p style="margin-top:28px"><a class="more-link" href="./harga-tanah.html">Harga tanah per meter di Bali (2026), per area →</a></p>
+<script>
+(function(){
+var D=[{"name":"Pecatu & Uluwatu","n":9,"min":9000000,"med":12500000,"max":25000000,"items":[["Tanah ocean view 775 m² di cluster villa elite Blimbingsari, Pecatu","./listing/tanah-ocean-view-775-m2-di-cluster-villa-blimbingsari-pecatu.html"],["Tanah 9.025 m² di kawasan villa mewah Labuan Sait","./listing/tanah-9025-m2-di-kawasan-villa-mewah-labuan-sait.html"],["Tanah 6.000 m² zona pariwisata dekat Bulgari Resort, Pecatu","./listing/tanah-6000-m2-zona-pariwisata-dekat-bulgari-pecatu.html"],["Tanah ocean view 805 m² di cluster villa elite Blimbingsari, Pecatu","./listing/tanah-ocean-view-805-m2-di-cluster-villa-blimbingsari-pecatu.html"],["Tanah 395 m² gandeng di Labuan Sait","./listing/tanah-395-m2-gandeng-di-labuan-sait.html"],["Tanah 215 m² di kompleks villa Labuan Sait","./listing/tanah-215-m2-di-kompleks-villa-labuan-sait.html"]]},{"name":"Ungasan","n":9,"min":5500000,"med":6500000,"max":10000000,"items":[["Tanah hook 300 m² di Jalan Tulip","./listing/tanah-hook-300-m2-di-jalan-tulip.html"],["Tanah 1,5 ha di Jalan Pura Mesuka","./listing/tanah-15-ha-di-jalan-pura-mesuka.html"],["Tanah 7.000 m² di kawasan villa Toyaning, Ungasan","./listing/tanah-7000-m2-di-kawasan-villa-toyaning-ungasan.html"],["Tanah 830 m² siap bangun di Central Ungasan","./listing/tanah-830-m2-siap-bangun-di-central-ungasan.html"],["Tanah hook 2.450 m² dekat Hillstone, Ungasan","./listing/tanah-hook-2450-m2-dekat-hillstone-ungasan.html"],["Tanah 1.990 m² dekat Pantai Melasti di Jalan Karma Kandara","./listing/tanah-1990-m2-dekat-pantai-melasti-di-jalan-karma-kandara.html"]]},{"name":"Pandawa & Kutuh","n":3,"min":6500000,"med":7500000,"max":9500000,"items":[["Tanah 5.300 m² zona pariwisata dekat Pantai Pandawa","./listing/tanah-5300-m2-zona-pariwisata-dekat-pantai-pandawa.html"],["Tanah ocean view 2.000 m² di By Pass Pandawa","./listing/tanah-ocean-view-2000-m2-di-bypass-pandawa.html"],["Tanah 550 m² dekat Pantai Tanah Barak, Pandawa","./listing/tanah-550-m2-dekat-pantai-tanah-barak-pandawa.html"]]},{"name":"Ubud & sekitarnya","n":3,"min":3500000,"med":6000000,"max":6000000,"items":[["Tanah 369 m² (2 kavling) di Banjar Kulu, Tampaksiring","./listing/tanah-di-banjar-kulu-tampaksiring.html"],["Tanah 2.802 m² view sawah di Singakerta","./listing/tanah-2802-m2-view-sawah-di-singakerta.html"],["Tanah tebing 1.236 m² view sungai dan hutan di Lod Tunduh","./listing/tanah-tebing-1236-m2-view-sungai-dan-hutan-di-lod-tunduh.html"]]},{"name":"Canggu & Kuta Utara","n":2,"min":19000000,"med":19250000,"max":19500000,"items":[["Tanah 350 m² di jalan utama Canggu","./listing/tanah-350-m2-di-jalan-utama-canggu.html"],["Tanah 350 m² di Gang Taman Sri, Pererenan","./listing/tanah-350-m2-di-gang-taman-sri-pererenan.html"]]},{"name":"Kuta","n":2,"min":18000000,"med":18000000,"max":18000000,"items":[["Tanah 1.620 m² di Jalan Dewi Sri, area Nakula","./listing/tanah-1620-m2-di-jalan-dewi-sri-area-nakula.html"],["Tanah 1.600 m² bonus rumah layak huni di Kuta","./listing/tanah-1600-m2-bonus-rumah-layak-huni-di-kuta.html"]]},{"name":"Jimbaran & Balangan","n":2,"min":7000000,"med":10750000,"max":14500000,"items":[["Tanah 6.000 m² dekat Pantai Balangan","./listing/tanah-6000-m2-dekat-pantai-balangan.html"],["Tanah ocean view 2 × 650 m² di Balangan","./listing/tanah-ocean-view-2-x-650-m2-di-balangan.html"]]},{"name":"Denpasar","n":2,"min":7500000,"med":10000000,"max":12500000,"items":[["Tanah 202 m² di Gatsu VI, Denpasar","./listing/tanah-202-m2-di-gatsu-vi-denpasar.html"],["Tanah strategis 1.350 m² di Gatot Subroto Barat, Denpasar","./listing/tanah-1350-m2-strategis-di-gatot-subroto-barat-denpasar.html"]]},{"name":"Mengwi","n":1,"min":15000000,"med":15000000,"max":15000000,"items":[["Tanah 1.300 m² zona pink dekat Pantai Seseh","./listing/tanah-1300-m2-zona-pink-dekat-pantai-seseh.html"]]},{"name":"Kuta Selatan","n":1,"min":7500000,"med":7500000,"max":7500000,"items":[["Tanah 1.310 m² di jalan utama Dharmawangsa dekat Poltekpar Nusa Dua","./listing/tanah-1310-m2-jalan-utama-dharmawangsa-nusa-dua.html"]]},{"name":"Kediri","n":1,"min":3800000,"med":3800000,"max":3800000,"items":[["Tanah 450 m² di lingkungan villa Kaba-Kaba","./listing/tanah-450-m2-di-lingkungan-villa-kaba-kaba.html"]]}],L="id",USD=18370;
+var T={"res":"Perkiraan harga penawaran","range":"Kisaran","per":"Median per m²","comp":"Listing pembanding","one":"Baru 1 listing pembanding di area ini — anggap sebagai gambaran kasar.","unitM":"m²","unitA":"are"};
+var BASIS=["Berdasarkan 9 listing tanah yang kami pasarkan di Pecatu & Uluwatu.","Berdasarkan 9 listing tanah yang kami pasarkan di Ungasan.","Berdasarkan 3 listing tanah yang kami pasarkan di Pandawa & Kutuh.","Berdasarkan 3 listing tanah yang kami pasarkan di Ubud & sekitarnya.","Berdasarkan 2 listing tanah yang kami pasarkan di Canggu & Kuta Utara.","Berdasarkan 2 listing tanah yang kami pasarkan di Kuta.","Berdasarkan 2 listing tanah yang kami pasarkan di Jimbaran & Balangan.","Berdasarkan 2 listing tanah yang kami pasarkan di Denpasar.","Berdasarkan 1 listing tanah yang kami pasarkan di Mengwi.","Berdasarkan 1 listing tanah yang kami pasarkan di Kuta Selatan.","Berdasarkan 1 listing tanah yang kami pasarkan di Kediri."], MSG=(a, l, e) => `Halo Pak Bagoes, saya punya tanah di ${a} seluas ${l}. Estimasi di website: ${e}. Saya ingin minta penilaian dan titip jual.`;
+var unit="m",a=document.getElementById("es-a"),l=document.getElementById("es-l"),out=document.getElementById("es-r"),wa=document.getElementById("es-wa"),base=wa.href;
+function big(v){var b=v/1e9;if(L==="id")return v>=1e9?"Rp"+b.toLocaleString("id-ID",{maximumFractionDigits:2})+" Miliar":"Rp"+Math.round(v/1e6).toLocaleString("id-ID")+" jt";
+ if(L==="en")return v>=1e9?"IDR "+b.toLocaleString("en-US",{maximumFractionDigits:2})+" billion":"IDR "+Math.round(v/1e6).toLocaleString("en-US")+" million";
+ return v>=1e9?b.toLocaleString("ru-RU",{maximumFractionDigits:2})+" млрд IDR":Math.round(v/1e6).toLocaleString("ru-RU")+" млн IDR";}
+function m2(v){return L==="id"?"Rp"+(v/1e6).toLocaleString("id-ID",{maximumFractionDigits:1})+" jt/m²":L==="en"?"IDR "+(v/1e6).toLocaleString("en-US",{maximumFractionDigits:1})+"M/m²":(v/1e6).toLocaleString("ru-RU",{maximumFractionDigits:1})+" млн IDR/м²";}
+function usd(v){return USD&&L!=="id"?'<span class="fx">≈ US$'+Math.round(v/USD/1000).toLocaleString("en-US")+"k</span>":"";}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]});}
+function run(){var i=a.value,v=parseFloat(String(l.value).replace(",","."));
+ if(i===""||!(v>0)){wa.href=base;return;}
+ var r=D[i],m=unit==="a"?v*100:v,est=m*r.med,lo=m*r.min,hi=m*r.max,size=(unit==="a"?v+" "+T.unitA+" (":"")+m.toLocaleString(L==="id"?"id-ID":L==="ru"?"ru-RU":"en-US")+" "+T.unitM+(unit==="a"?")":"");
+ out.innerHTML='<div class="k">'+esc(T.res)+'</div><div class="big">'+esc(big(est))+'</div>'+usd(est)+
+  '<dl>'+(r.n>1?'<dt>'+esc(T.range)+'</dt><dd>'+esc(big(lo))+' – '+esc(big(hi))+'</dd>':'')+'<dt>'+esc(T.per)+'</dt><dd>'+esc(m2(r.med))+'</dd></dl>'+
+  '<p>'+esc(BASIS[i])+(r.n<2?' '+esc(T.one):'')+'</p><div class="k" style="margin-top:12px">'+esc(T.comp)+'</div><ul>'+r.items.map(function(x){return '<li><a href="'+x[1]+'">'+esc(x[0])+'</a></li>';}).join("")+'</ul>';
+ wa.href="https://wa.me/62812868080?text="+encodeURIComponent(MSG(r.name,size,big(est)+(r.n>1?" ("+big(lo)+" – "+big(hi)+")":"")));}
+a.addEventListener("change",run);l.addEventListener("input",run);
+[].forEach.call(document.querySelectorAll(".es .u button"),function(b){b.addEventListener("click",function(){unit=b.getAttribute("data-u");[].forEach.call(document.querySelectorAll(".es .u button"),function(x){x.setAttribute("aria-pressed",x===b);});run();});});
+})();
+</script>
+  <div id="kontak"><section class="contact" aria-labelledby="c-head">
+    <div class="eyebrow" style="color:var(--sand)">Info &amp; survey lokasi</div>
+    <h2 id="c-head">Bali Are Property</h2>
+    <div class="phone" id="phone" data-noi18n="">0812 868 080</div>
+    <div class="actions">
+      <a class="btn primary" href="https://wa.me/62812868080?text=Halo%20Pak%20Bagoes%2C%20saya%20ingin%20info%20listing%20properti." target="_blank" rel="noopener" data-href-id="https://wa.me/62812868080?text=Halo%20Pak%20Bagoes%2C%20saya%20ingin%20info%20listing%20properti.">Chat WhatsApp</a>
+      <button class="btn ghost" id="copy" type="button">Salin nomor</button>
+    </div>
+    <div class="actions">
+      <a class="btn ghost" href="inquiry.html#buyer">Form cari properti</a>
+      <a class="btn ghost" href="inquiry.html#owner">Form titip jual</a>
+    </div>
+    <p class="follow-l" style="margin:6px 0 0;font-size:14px;opacity:.85">Ikuti listing baru &amp; berita properti:</p>
+    <div class="actions">
+      <a class="btn ghost" href="https://whatsapp.com/channel/0029VbD8IGrEgGfNYeVYfD3J" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.4-4.2A8 8 0 1 1 8.6 19z"></path></svg><span data-noi18n="">WhatsApp Channel</span></a>
+      <a class="btn ghost" href="https://t.me/baliareproperty" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4L3 11l6 2 2 6 3-4 5 4z"></path><path d="M9 13l12-9"></path></svg><span data-noi18n="">Telegram</span></a>
+      <a class="btn ghost" href="https://www.google.com/maps?cid=18329018382978472684" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><span>Google Maps &amp; ulasan</span></a>
+      <a class="btn ghost" href="https://search.google.com/local/writereview?placeid=ChIJISU0EPtB0i0R7FoJpxvBXf4" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"></path></svg><span>Beri ulasan Google</span></a>
+    </div>
+  </section></div>
+  <footer><span>© 2009–2026 Bali Are Property · Harga dapat berubah sewaktu-waktu. Sketsa hanya ilustrasi; data resmi mengikuti sertifikat.</span></footer>
+</div>
+<script>
+(function(){
+  var btn=document.getElementById('copy');
+  btn.addEventListener('click',function(){
+    var done=function(){btn.textContent='Nomor disalin';setTimeout(function(){btn.textContent='Salin nomor'},1800)};
+    var sel=function(){var r=document.createRange();r.selectNodeContents(document.getElementById('phone'));var s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='Nomor terpilih, tekan salin'};
+    try{navigator.clipboard.writeText('0812868080').then(done,sel)}catch(e){sel()}
+  });
+})();
+</script>
+<script src="/views.js" defer></script>
+<script src="/cards.js" defer></script>
+<script src="/simpan.js" defer></script>
+<script src="i18n.js"></script>
+</body>
+</html>
