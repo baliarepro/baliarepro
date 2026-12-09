@@ -308,6 +308,7 @@ function renderPrices({ rows, L, root, esc, date, ...rest }) {
     <p>${esc(t.ownP)}</p>
     <div class="actions">
       <a class="btn wa" href="${wa}" target="_blank" rel="noopener">${waIcon}${esc(t.wa)}</a>
+      <a class="btn ghost" href="${root}estimasi-harga-tanah.html">${esc(EST[L].h1)}</a>
       <a class="btn ghost" href="${root}inquiry.html#owner">${esc(t.ownBtn)}</a>
     </div>
   </section>
@@ -315,4 +316,114 @@ function renderPrices({ rows, L, root, esc, date, ...rest }) {
   return shell({ L, root, esc, title: t.title, body, ...rest });
 }
 
-module.exports = { areaFaq, priceFaq, areaList, renderArea, renderAreaHub, renderSold, SOLD, renderPrices, PRICES, AREAS, matches, L10N, fmtIdr };
+// ---------- Estimasi harga tanah untuk pemilik (permintaan pemilik 9 Des 2026) ----------
+// Dari data yang sama dengan harga-tanah.html: luas × harga penawaran per m² (min / median / maks) listing tanah tersedia per area.
+const EST = {
+  id: { title: "Berapa Harga Tanah Saya? Estimasi Harga Tanah di Bali 2026 | Bali Are Property", eyebrow: "Untuk pemilik tanah",
+    h1: "Berapa harga tanah saya?", lead: "Pilih area dan isi luas tanah — kami hitung perkiraan harga penawaran dari listing tanah yang sedang kami pasarkan di area itu.",
+    desc: "Estimasi harga tanah di Bali 2026: pilih area (Ungasan, Jimbaran, Pecatu, Pandawa, Canggu, Ubud …) dan luas, lihat kisaran harga dari listing sekitar. Gratis, lalu konsultasi via WhatsApp.",
+    area: "Area tanah", size: "Luas tanah", unitM: "m²", unitA: "are", calc: "Hitung estimasi", pick: "Pilih area…",
+    res: "Perkiraan harga penawaran", range: "Kisaran", per: "Median per m²", basis: (n, a) => `Berdasarkan ${n} listing tanah yang kami pasarkan di ${a}.`, one: "Baru 1 listing pembanding di area ini — anggap sebagai gambaran kasar.",
+    comp: "Listing pembanding", factors: "Harga akhir dipengaruhi: zona (ITR), lebar & akses jalan, view (laut/sawah), posisi hook, bentuk tanah, dan status sertifikat.",
+    note: "Ini perkiraan harga PENAWARAN dari listing kami, bukan harga transaksi, NJOP, atau penilaian (appraisal) resmi.",
+    cta: "Minta penilaian gratis & titip jual", ctaP: "Kirim lokasi dan foto tanah via WhatsApp — Bagoes (agen properti Bali sejak 2009) bandingkan dengan pasar dan bantu pasarkan ke buyer lokal & internasional.",
+    wa: "Minta penilaian via WhatsApp", form: "Isi form titip jual", none: "Area Anda tidak ada di daftar?", noneP: "Tanyakan saja via WhatsApp — kami punya data dan jaringan di hampir seluruh Bali.",
+    waMsg: (a, l, e) => `Halo Pak Bagoes, saya punya tanah di ${a} seluas ${l}. Estimasi di website: ${e}. Saya ingin minta penilaian dan titip jual.`, waNone: "Halo Pak Bagoes, saya punya tanah di Bali dan ingin tahu kisaran harganya. Lokasinya di ", upd: "Data diperbarui", items: "listing tanah" },
+  en: { title: "What Is My Land Worth? Bali Land Price Estimate 2026 | Bali Are Property", eyebrow: "For land owners",
+    h1: "What is my land worth?", lead: "Pick the area and enter the land size — we estimate an asking price from the land listings we currently market in that area.",
+    desc: "Bali land price estimate 2026: choose an area (Ungasan, Jimbaran, Pecatu, Pandawa, Canggu, Ubud …) and size, see the price range from nearby listings. Free, then talk on WhatsApp.",
+    area: "Land area (location)", size: "Land size", unitM: "m²", unitA: "are", calc: "Estimate", pick: "Choose an area…",
+    res: "Estimated asking price", range: "Range", per: "Median per m²", basis: (n, a) => `Based on ${n} land listings we market in ${a}.`, one: "Only 1 comparable listing in this area so far — treat it as a rough guide.",
+    comp: "Comparable listings", factors: "The final price depends on zoning (ITR), road width & access, view (ocean/rice field), corner position, plot shape and title status.",
+    note: "This is an estimate of ASKING prices from our listings — not a transaction price, NJOP tax value or official appraisal.",
+    cta: "Get a free valuation & sell with us", ctaP: "Send the location and photos on WhatsApp — Bagoes (Bali property agent since 2009) compares it with the market and markets it to local & international buyers.",
+    wa: "Ask for a valuation on WhatsApp", form: "Fill in the listing form", none: "Your area isn't listed?", noneP: "Just ask on WhatsApp — we have data and contacts across most of Bali.",
+    waMsg: (a, l, e) => `Hello Pak Bagoes, I own land in ${a}, ${l}. The website estimate: ${e}. I'd like a valuation and to list it for sale.`, waNone: "Hello Pak Bagoes, I own land in Bali and would like to know its price range. It is located in ", upd: "Data updated", items: "land listings" },
+  ru: { title: "Сколько стоит моя земля? Оценка цены участка на Бали 2026 | Bali Are Property", eyebrow: "Для владельцев земли",
+    h1: "Сколько стоит моя земля?", lead: "Выберите район и укажите площадь — мы рассчитаем ориентировочную цену предложения по участкам, которые сейчас продаём в этом районе.",
+    desc: "Оценка цены земли на Бали 2026: выберите район (Унгасан, Джимбаран, Пекату, Пандава, Чангу, Убуд …) и площадь, посмотрите диапазон цен по соседним объектам. Бесплатно, затем — WhatsApp.",
+    area: "Район участка", size: "Площадь участка", unitM: "м²", unitA: "аре", calc: "Рассчитать", pick: "Выберите район…",
+    res: "Ориентировочная цена предложения", range: "Диапазон", per: "Медиана за м²", basis: (n, a) => `На основе ${n} участков, которые мы продаём в районе ${a}.`, one: "Пока только 1 сопоставимый объект в этом районе — считайте это грубым ориентиром.",
+    comp: "Сопоставимые объекты", factors: "Итоговая цена зависит от зоны (ITR), ширины дороги и подъезда, вида (океан/рис), углового положения, формы участка и статуса сертификата.",
+    note: "Это оценка цен ПРЕДЛОЖЕНИЯ по нашим объектам, а не цена сделки, кадастровая стоимость (NJOP) или официальная оценка.",
+    cta: "Бесплатная оценка и продажа через нас", ctaP: "Пришлите локацию и фото в WhatsApp — Багус (агент по недвижимости на Бали с 2009 г.) сравнит с рынком и предложит участок местным и иностранным покупателям.",
+    wa: "Запросить оценку в WhatsApp", form: "Заполнить форму продажи", none: "Вашего района нет в списке?", noneP: "Просто спросите в WhatsApp — у нас есть данные и контакты почти по всему Бали.",
+    waMsg: (a, l, e) => `Здравствуйте, Багус! У меня участок в районе ${a}, ${l}. Оценка на сайте: ${e}. Хочу получить оценку и выставить на продажу.`, waNone: "Здравствуйте, Багус! У меня участок на Бали, хочу узнать диапазон цены. Он находится в ", upd: "Данные обновлены", items: "участков" }
+};
+const EST_CSS = `<style>
+.es{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:18px;margin-top:8px}
+.es-f,.es-r{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px}
+.es label{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
+.es select,.es input{width:100%;font:inherit;font-size:17px;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card,transparent);color:inherit}
+.es .row{display:flex;gap:8px;margin-bottom:14px}.es .row input{flex:1}
+.es .u{display:flex;border:1px solid var(--line);border-radius:12px;overflow:hidden;flex:none}.es .u button{font:inherit;font-weight:700;padding:0 14px;border:0;background:transparent;color:inherit;cursor:pointer}
+.es .u button[aria-pressed=true]{background:var(--sea);color:#fff}
+.es-r .big{font-family:var(--display);font-size:clamp(30px,6vw,44px);font-weight:800;line-height:1.05;margin:4px 0 6px}
+.es-r .k{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.es-r .fx{display:block;color:var(--muted);font-size:14px}
+.es-r dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:12px 0;font-size:15px}.es-r dt{color:var(--muted)}.es-r dd{margin:0;font-weight:700}
+.es-r ul{margin:6px 0 0;padding-left:18px;font-size:14px}.es-r li{margin:3px 0}.es-r a{color:var(--sea)}
+.es-r .warn{font-size:13px;color:var(--muted);margin-top:10px}.es-empty{color:var(--muted)}
+@media (max-width:760px){.es{grid-template-columns:1fr}}
+</style>`;
+function renderEstimate({ rows, L, root, esc, date, kurs, ...rest }) {
+  const t = EST[L];
+  const data = rows.map((r) => ({ name: r.name, n: r.n, min: r.min, med: r.med, max: r.max, items: r.items.slice(0, 6).map((i) => [i.title, root + i.href]) }));
+  const S = { basis: rows.map(() => 0), one: t.one };
+  const waNone = "https://wa.me/62812868080?text=" + encodeURIComponent(t.waNone);
+  const body = `
+  ${PRICE_CSS}${EST_CSS}
+  <header class="ar-hero">
+    <div class="eyebrow">${esc(t.eyebrow)}</div>
+    <h1>${esc(t.h1)}</h1>
+    <p class="lead">${esc(t.lead)}</p>
+    <div class="ar-stats"><span>${rows.reduce((a, r) => a + r.n, 0)} ${esc(t.items)}<small>${esc(t.upd)} ${esc(date)}</small></span></div>
+  </header>
+  <section class="es" data-noi18n>
+    <form class="es-f" id="es-f" onsubmit="return false">
+      <label for="es-a">${esc(t.area)}</label>
+      <div class="row"><select id="es-a"><option value="">${esc(t.pick)}</option>${rows.map((r, i) => `<option value="${i}">${esc(r.name)} (${r.n})</option>`).join("")}</select></div>
+      <label for="es-l">${esc(t.size)}</label>
+      <div class="row"><input id="es-l" type="number" inputmode="decimal" min="1" step="any" placeholder="500"><span class="u" role="group"><button type="button" data-u="m" aria-pressed="true">${esc(t.unitM)}</button><button type="button" data-u="a" aria-pressed="false">${esc(t.unitA)}</button></span></div>
+      <p class="warn">${esc(t.factors)}</p>
+    </form>
+    <div class="es-r" id="es-r" aria-live="polite"><p class="es-empty">${esc(t.lead)}</p></div>
+  </section>
+  <p class="pt-note">${esc(t.note)}</p>
+  <section class="ask">
+    <h2>${esc(t.cta)}</h2>
+    <p>${esc(t.ctaP)}</p>
+    <div class="actions">
+      <a class="btn wa" id="es-wa" href="${waNone}" target="_blank" rel="noopener">${waIcon}${esc(t.wa)}</a>
+      <a class="btn ghost" href="${root}inquiry.html#owner">${esc(t.form)}</a>
+    </div>
+    <p style="margin-top:14px;color:var(--muted)"><b>${esc(t.none)}</b> ${esc(t.noneP)} <a href="${waNone}" target="_blank" rel="noopener">WhatsApp →</a></p>
+  </section>
+  <p style="margin-top:28px"><a class="more-link" href="${root}harga-tanah.html">${esc(PRICES[L].h1)} →</a></p>
+<script>
+(function(){
+var D=${JSON.stringify(data)},L=${JSON.stringify(L)},USD=${(kurs && kurs.usd) || 0};
+var T=${JSON.stringify({ res: t.res, range: t.range, per: t.per, comp: t.comp, one: t.one, unitM: t.unitM, unitA: t.unitA })};
+var BASIS=${JSON.stringify(rows.map((r) => t.basis(r.n, r.name)))}, MSG=${t.waMsg.toString()};
+var unit="m",a=document.getElementById("es-a"),l=document.getElementById("es-l"),out=document.getElementById("es-r"),wa=document.getElementById("es-wa"),base=wa.href;
+function big(v){var b=v/1e9;if(L==="id")return v>=1e9?"Rp"+b.toLocaleString("id-ID",{maximumFractionDigits:2})+" Miliar":"Rp"+Math.round(v/1e6).toLocaleString("id-ID")+" jt";
+ if(L==="en")return v>=1e9?"IDR "+b.toLocaleString("en-US",{maximumFractionDigits:2})+" billion":"IDR "+Math.round(v/1e6).toLocaleString("en-US")+" million";
+ return v>=1e9?b.toLocaleString("ru-RU",{maximumFractionDigits:2})+" млрд IDR":Math.round(v/1e6).toLocaleString("ru-RU")+" млн IDR";}
+function m2(v){return L==="id"?"Rp"+(v/1e6).toLocaleString("id-ID",{maximumFractionDigits:1})+" jt/m²":L==="en"?"IDR "+(v/1e6).toLocaleString("en-US",{maximumFractionDigits:1})+"M/m²":(v/1e6).toLocaleString("ru-RU",{maximumFractionDigits:1})+" млн IDR/м²";}
+function usd(v){return USD&&L!=="id"?'<span class="fx">≈ US$'+Math.round(v/USD/1000).toLocaleString("en-US")+"k</span>":"";}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]});}
+function run(){var i=a.value,v=parseFloat(String(l.value).replace(",","."));
+ if(i===""||!(v>0)){wa.href=base;return;}
+ var r=D[i],m=unit==="a"?v*100:v,est=m*r.med,lo=m*r.min,hi=m*r.max,size=(unit==="a"?v+" "+T.unitA+" (":"")+m.toLocaleString(L==="id"?"id-ID":L==="ru"?"ru-RU":"en-US")+" "+T.unitM+(unit==="a"?")":"");
+ out.innerHTML='<div class="k">'+esc(T.res)+'</div><div class="big">'+esc(big(est))+'</div>'+usd(est)+
+  '<dl>'+(r.n>1?'<dt>'+esc(T.range)+'</dt><dd>'+esc(big(lo))+' – '+esc(big(hi))+'</dd>':'')+'<dt>'+esc(T.per)+'</dt><dd>'+esc(m2(r.med))+'</dd></dl>'+
+  '<p>'+esc(BASIS[i])+(r.n<2?' '+esc(T.one):'')+'</p><div class="k" style="margin-top:12px">'+esc(T.comp)+'</div><ul>'+r.items.map(function(x){return '<li><a href="'+x[1]+'">'+esc(x[0])+'</a></li>';}).join("")+'</ul>';
+ wa.href="https://wa.me/62812868080?text="+encodeURIComponent(MSG(r.name,size,big(est)+(r.n>1?" ("+big(lo)+" – "+big(hi)+")":"")));}
+a.addEventListener("change",run);l.addEventListener("input",run);
+[].forEach.call(document.querySelectorAll(".es .u button"),function(b){b.addEventListener("click",function(){unit=b.getAttribute("data-u");[].forEach.call(document.querySelectorAll(".es .u button"),function(x){x.setAttribute("aria-pressed",x===b);});run();});});
+})();
+</script>`;
+  return shell({ L, root, esc, title: t.title, body, ...rest });
+}
+
+module.exports = { renderEstimate, EST, areaFaq, priceFaq, areaList, renderArea, renderAreaHub, renderSold, SOLD, renderPrices, PRICES, AREAS, matches, L10N, fmtIdr };

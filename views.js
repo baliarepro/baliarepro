@@ -5,6 +5,7 @@
    Klik tombol WhatsApp juga dihitung per iklan: kunci "wa-<slug>" (laporan mingguan tools/views-report.js). */
 (function () {
   var NS = "baliarepro.github.io";
+  window.BAP_WA_TRACK = 1; // app.js tidak menghitung "wa-umum" lagi di halaman ini
   var host = location.hostname;
   var live = host === "baliareproperty.com" || host === "www.baliareproperty.com" || host === "baliarepro.github.io";
   var L = (document.documentElement.lang || "id").slice(0, 2);

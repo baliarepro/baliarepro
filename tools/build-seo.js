@@ -387,6 +387,7 @@ ${copyScript}
 })();
 </script>
 <script src="/views.js" defer></script>
+<script src="/wa-cta.js?v=1" defer></script>
 <script src="/simpan.js" defer></script>
 <script src="/kabari.js" defer></script>
 <script src="${rel(file, "i18n.js")}"></script>
@@ -470,6 +471,17 @@ ${copyScript}
         seoBlock: seo({ L, pageUrl: alts[L], alts, desc: t.desc, ogTitle: t.h1, jsonld }) });
       html = setFlags(html, Object.fromEntries(LANGS.map((k) => [k, rel(file, langDir(k) + "harga-tanah.html")])), L);
       write(file, html);
+      // Estimasi harga tanah untuk pemilik (data sama dengan harga-tanah.html)
+      {
+        const efile = langDir(L) + "estimasi-harga-tanah.html";
+        const ealts = Object.fromEntries(LANGS.map((k) => [k, url(k, "estimasi-harga-tanah.html")]));
+        const et = AR.EST[L];
+        const ejsonld = { "@context": "https://schema.org", "@graph": [AGENT, { "@type": "WebApplication", name: et.h1, description: et.desc, url: ealts[L], inLanguage: L, applicationCategory: "FinanceApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "IDR" } }] };
+        let ehtml = AR.renderEstimate({ ...common, rows, date, root: rel(efile, langDir(L)), i18nSrc: rel(efile, "i18n.js"),
+          seoBlock: seo({ L, pageUrl: ealts[L], alts: ealts, desc: et.desc, ogTitle: et.h1, jsonld: ejsonld }) });
+        ehtml = setFlags(ehtml, Object.fromEntries(LANGS.map((k) => [k, rel(efile, langDir(k) + "estimasi-harga-tanah.html")])), L);
+        write(efile, ehtml);
+      }
     }
     for (const a of list) {
       const file = langDir(L) + "area/" + a.slug + ".html";
@@ -748,7 +760,7 @@ ${copyScript}
 
   // ---------- Sitemap & robots ----------
   const today = new Date().toISOString().slice(0, 10);
-  const pages = ["", "about.html", "faq.html", "proyek.html", ...require("./proyek.js").PROJECTS.map((p) => "proyek/" + p.slug + ".html"), "news.html", ...require("./news.js").NEWS.map((a) => "news/" + a.slug + ".html"), "guide.html", ...require("./guide.js").ARTICLES.map((a) => "guide/" + a.slug + ".html"), "listings.html", "inquiry.html", "kalkulator.html", "terjual.html", "harga-tanah.html", "area/", ...idAreas.map((a) => "area/" + a.slug + ".html"), ...idCards.map((c) => "listing/" + c.slug + ".html")];
+  const pages = ["", "about.html", "faq.html", "proyek.html", ...require("./proyek.js").PROJECTS.map((p) => "proyek/" + p.slug + ".html"), "news.html", ...require("./news.js").NEWS.map((a) => "news/" + a.slug + ".html"), "guide.html", ...require("./guide.js").ARTICLES.map((a) => "guide/" + a.slug + ".html"), "listings.html", "inquiry.html", "kalkulator.html", "terjual.html", "harga-tanah.html", "estimasi-harga-tanah.html", "area/", ...idAreas.map((a) => "area/" + a.slug + ".html"), ...idCards.map((c) => "listing/" + c.slug + ".html")];
   const urls = pages.flatMap((p) => LANGS.map((L) => `  <url>
     <loc>${url(L, p)}</loc>
     <lastmod>${today}</lastmod>
@@ -786,6 +798,7 @@ ${urls.join("\n")}
 - [Developer projects](${url("en", "proyek.html")}): ${require("./proyek.js").PROJECTS.map((p) => `[${p.name}](${url("en", "proyek/" + p.slug + ".html")}) (${p.developer}, ${p.en.area}; ${p.en.card} ${p.en.apt ? "Apartments" : "Villas"} from IDR ${(p.priceFrom / 1e9).toFixed(2)}B${p.completion ? ", target completion " + p.completion : ""})`).join(" · ")}
 - [Property by area](${url("en", "area/")}): ${idAreas.map((a) => `[${a.name.en}](${url("en", "area/" + a.slug + ".html")})`).join(" · ")}
 - [Buying cost calculator](${url("en", "kalkulator.html")}): estimate BPHTB transfer tax, notary/PPAT fee, VAT and leasehold costs in Bali
+- [Land price estimate for owners](${url("en", "estimasi-harga-tanah.html")}): choose an area and land size to see an estimated asking price range from current Bali land listings
 
 ## Listings (English)
 

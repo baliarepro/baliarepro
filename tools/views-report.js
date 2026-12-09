@@ -30,6 +30,12 @@ async function main() {
   const counts = {}, wa = {};
   for (const l of live) { counts[l.slug] = await count(l.slug); await wait(350); wa[l.slug] = await count(l.slug, "wa-"); await wait(350); }
   wa.umum = await count("umum", "wa-");
+  // Klik WA per jenis halaman (app.js "wa-p-<jenis>") & tombol tanya cepat (wa-cta.js "wa-q-<n>") — sejak 9 Des 2026
+  const SRC = { beranda: "Beranda", listing: "Halaman listing", katalog: "Katalog", area: "Halaman area", proyek: "Proyek", berita: "Berita", guide: "Guide",
+    kalkulator: "Kalkulator", estimasi: "Estimasi harga tanah", "harga-tanah": "Harga tanah", terjual: "Terjual", form: "Form", tentang: "Tentang", faq: "FAQ", lain: "Lainnya" };
+  const src = {}, q = {};
+  for (const k of Object.keys(SRC)) { src[k] = await count(k, "wa-p-"); await wait(300); }
+  for (const n of [1, 2, 3, 4]) { q[n] = await count(String(n), "wa-q-"); await wait(300); }
   const PJS = require("./proyek-content.js").PROJECTS;
   for (const pj of PJS) { const k = "proyek-" + pj.slug; counts[k] = await count(k); await wait(350); wa[k] = await count(k, "wa-"); await wait(350); }
   const ok = Object.values(counts).filter((v) => v !== null).length;
@@ -52,10 +58,12 @@ async function main() {
     waTotal: rows.reduce((a, r) => a + (r.wa || 0), 0) + (wa.umum || 0), waUmum: wa.umum || 0,
     waTop: waRank.slice(0, 5).map((r) => ({ slug: r.slug, title: r.title, wa: r.wa, waWeek: r.waWeek })),
     quiet: (base ? byWeek.filter((r) => r.week === 0 && !r.isNew) : byTotal.filter((r) => r.total === 0)).map((r) => ({ slug: r.slug, title: r.title, total: r.total })),
+    waSrc: Object.keys(SRC).map((k) => { const t = src[k] ?? null, bb = base && base.src ? base.src[k] : undefined; return { k, label: SRC[k], total: t, week: t !== null && typeof bb === "number" ? Math.max(0, t - bb) : null }; }).filter((x) => x.total),
+    waQ: [1, 2, 3, 4].map((n) => ({ n, label: ["Masih tersedia?", "Minta lokasi & foto", "Jadwalkan survei", "Harga bisa nego?"][n - 1], total: q[n] ?? null })).filter((x) => x.total),
     rows,
     projects: PJS.map((pj) => { const k = "proyek-" + pj.slug, t = counts[k] ?? null, b = base ? base.counts[k] : undefined, w = wa[k] ?? null, wb = base && base.wa ? base.wa[k] : undefined;
       return { slug: pj.slug, name: pj.name, total: t, week: t !== null && typeof b === "number" ? Math.max(0, t - b) : null, wa: w, waWeek: w !== null && typeof wb === "number" ? Math.max(0, w - wb) : null }; }) };
-  snaps.push({ date: today, counts, wa });
+  snaps.push({ date: today, counts, wa, src, q });
   const out = { updated: new Date().toISOString(), report, snapshots: snaps.filter((s, i, a) => a.findIndex((x) => x.date === s.date) === i).slice(-10) };
   fs.writeFileSync(FILE, JSON.stringify(out, null, 2) + "\n");
   console.log(text(out));
@@ -71,6 +79,8 @@ function text(d) {
   r.top.forEach((x, i) => L.push(`${i + 1}. ${x.title}: ${r.since ? "+" + x.week + " minggu ini, " : ""}${x.total} total`));
   if (r.waTop && r.waTop.length) L.push(`Klik WhatsApp terbanyak${r.since ? " (7 hari)" : ""}: ` + r.waTop.map((x) => `${x.title} (${r.since && x.waWeek !== null ? "+" + x.waWeek : x.wa})`).join("; ") + ` · total klik WA: ${r.waTotal}`);
   else if (r.waTotal !== undefined) L.push(`Klik WhatsApp: belum ada data (penghitung mulai 20 Nov 2026).`);
+  if (r.waSrc && r.waSrc.length) L.push("Klik WA per halaman: " + r.waSrc.map((x) => `${x.label} ${x.total}${x.week !== null ? " (+" + x.week + ")" : ""}`).join(" · "));
+  if (r.waQ && r.waQ.length) L.push("Tombol tanya cepat: " + r.waQ.map((x) => `${x.label} ${x.total}`).join(" · "));
   if (r.quiet.length) L.push(`Sepi (${r.since ? "0 dilihat minggu ini" : "belum pernah dilihat"}): ${r.quiet.length} listing — ${r.quiet.slice(0, 5).map((x) => x.title).join("; ")}${r.quiet.length > 5 ? "; …" : ""}`);
   return L.join("\n");
 }

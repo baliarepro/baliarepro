@@ -63,6 +63,33 @@
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", add); else add();
   })();
 
+  // ---------- Hitung klik WhatsApp di semua halaman (permintaan pemilik 9 Des 2026) ----------
+  // Kunci abacus "wa-p-<jenis halaman>" (beranda, listing, katalog, area, proyek, berita, …), 1x per sesi per jenis.
+  // Halaman tanpa views.js (beranda, berita, guide, kalkulator, harga tanah, …) juga menambah "wa-umum".
+  (function () {
+    var h = location.hostname;
+    if (!(h === "baliareproperty.com" || h === "www.baliareproperty.com" || h === "baliarepro.github.io")) return;
+    function kind() {
+      var p = location.pathname.replace(/^\/(en|ru)(\/|$)/, "/");
+      if (/^\/(index\.html)?$/.test(p)) return "beranda";
+      var m = [["listing/", "listing"], ["listings.html", "katalog"], ["area/", "area"], ["proyek", "proyek"], ["news", "berita"], ["guide", "guide"],
+        ["kalkulator", "kalkulator"], ["estimasi-harga-tanah", "estimasi"], ["harga-tanah", "harga-tanah"], ["terjual", "terjual"], ["inquiry", "form"], ["about", "tentang"], ["faq", "faq"]];
+      for (var i = 0; i < m.length; i++) if (p.indexOf("/" + m[i][0]) === 0) return m[i][1];
+      return "lain";
+    }
+    function hit(k) {
+      try { if (sessionStorage.getItem("bapw-" + k) === "1") return; sessionStorage.setItem("bapw-" + k, "1"); } catch (x) {}
+      try { fetch("https://abacus.jasoncameron.dev/hit/baliarepro.github.io/" + k, { keepalive: true, mode: "cors" }).catch(function () {}); } catch (x) {}
+    }
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest('a[href*="wa.me/62812868080"]');
+      if (!a) return;
+      hit("wa-p-" + kind());
+      var q = a.getAttribute("data-waq"); if (q) hit("wa-q-" + q); // tombol tanya cepat (wa-cta.js)
+      if (!window.BAP_WA_TRACK) hit("wa-umum");
+    }, true);
+  })();
+
   // ---------- Bar WhatsApp tetap di atas layar (katalog & detail listing, tetap tampil saat di-scroll) ----------
   (function () {
     // Hanya di katalog listing & halaman detail listing (permintaan pemilik 18 Nov 2026)
