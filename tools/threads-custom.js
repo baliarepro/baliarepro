@@ -1,6 +1,7 @@
 // Posting khusus ke Threads (permintaan pemilik 8 Des 2026): carousel/gambar dari folder di repo + caption.txt.
 // Pakai: node tools/threads-custom.js <folder-relatif> [topik]   (mis. img/posting/total-listing-2026-12 Bali)
-// Folder berisi poll.json → posting teks + polling (tanpa gambar).
+// Folder berisi poll.json → posting teks + polling (tanpa gambar). Tanpa gambar & tanpa poll.json → posting teks saja.
+// reply-to.txt (opsional) = folder posting lain di img/posting/ → posting ini jadi balasan di bawah posting itu.
 // Gambar = file *.jpg/*.png di folder (urut nama), dilayani GitHub Pages; menunggu sampai URL bisa dibuka.
 // Status: tools/threads-custom-state.json { posted: {folder: {id, permalink, at}}, errors }.
 const fs = require("fs"), path = require("path");
@@ -8,10 +9,12 @@ const { api, ready, dec, read, post } = require("./threads-post.js");
 const ROOT = path.resolve(__dirname, ".."), BASE = "https://baliareproperty.com/";
 const STATE = path.join(ROOT, "tools/threads-custom-state.json");
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
-// Posting teks + polling (poll.json: {"options": ["…", "…", …]}).
-async function postPoll(uid, token, text, topic, options) {
-  const pa = {}; options.forEach((o, i) => { pa["option_" + "abcd"[i]] = o; });
-  const creation = (await api("POST", uid + "/threads", { media_type: "TEXT", text, poll_attachment: JSON.stringify(pa), ...(topic ? { topic_tag: topic } : {}) }, token)).id;
+// Posting teks (+ polling bila options ada; poll.json: {"options": ["…", "…", …]}), opsional sebagai balasan (replyTo = id).
+async function postText(uid, token, text, topic, options, replyTo) {
+  const q = { media_type: "TEXT", text };
+  if (options) { const pa = {}; options.forEach((o, i) => { pa["option_" + "abcd"[i]] = o; }); q.poll_attachment = JSON.stringify(pa); }
+  if (replyTo) q.reply_to_id = replyTo; else if (topic) q.topic_tag = topic;
+  const creation = (await api("POST", uid + "/threads", q, token)).id;
   await ready(creation, token);
   const pub = await api("POST", uid + "/threads_publish", { creation_id: creation }, token);
   let permalink = "";
@@ -30,6 +33,13 @@ async function postPoll(uid, token, text, topic, options) {
     const opts = poll.options || [];
     if (opts.length < 2 || opts.length > 4 || opts.some((o) => !o || [...o].length > 25)) throw new Error("poll.json: 2–4 opsi, masing-masing 1–25 karakter");
   }
+  const rf = path.join(ROOT, folder, "reply-to.txt");
+  let replyTo = null;
+  if (fs.existsSync(rf)) {
+    const parent = fs.readFileSync(rf, "utf8").trim().replace(/^\/+|\/+$/g, "");
+    if (!st.posted[parent]) { console.log("Menunggu posting induk tayang dulu:", parent); return; }
+    replyTo = st.posted[parent].id;
+  }
   const files = poll ? [] : fs.readdirSync(path.join(ROOT, folder)).filter((f) => /\.(jpe?g|png)$/i.test(f)).sort();
   const text = fs.readFileSync(path.join(ROOT, folder, "caption.txt"), "utf8").trim();
   if (Buffer.byteLength(text) > 500) throw new Error("Caption > 500 byte");
@@ -42,7 +52,7 @@ async function postPoll(uid, token, text, topic, options) {
   const token = (ts.token && dec(ts.token)) || process.env.THREADS_TOKEN;
   const me = await api("GET", "me", { fields: "id" }, token);
   try {
-    const r = poll ? await postPoll(me.id, token, text, topic, poll.options) : await post(me.id, token, urls, text, topic);
+    const r = (poll || replyTo || !urls.length) ? await postText(me.id, token, text, topic, poll && poll.options, replyTo) : await post(me.id, token, urls, text, topic);
     st.posted[folder] = r; delete st.errors[folder]; console.log("Tayang di Threads:", r.permalink);
   } catch (e) { st.errors[folder] = { at: new Date().toISOString(), msg: e.message }; fs.writeFileSync(STATE, JSON.stringify(st, null, 2) + "\n"); throw e; }
   fs.writeFileSync(STATE, JSON.stringify(st, null, 2) + "\n");
