@@ -3,6 +3,10 @@
 // d = deskripsi (±140–165 karakter: fakta utama + harga + ajakan WhatsApp). Fakta HANYA dari kartu di listings.html.
 // H1 di halaman tetap memakai judul kartu. Listing baru: tambahkan entri di sini dengan slug yang sama.
 module.exports = {
+  "tanah-200-m2-di-jalan-pemuda-iv-renon-denpasar": {
+    id: { t: "Dijual Tanah 200 m² SHM di Jl. Pemuda IV, Renon, Denpasar Bali", d: "Kavling terakhir 2 are ±8×25 m di Renon, SHM sudah pecah, zona kuning, hadap utara, jalan 7 m, PDAM & listrik. Rp18,5 jt/m², total Rp3,7 M nett. WhatsApp." },
+    en: { t: "200 m² Freehold Land for Sale in Renon, Denpasar Bali", d: "Last 2-are plot ±8×25 m on Jl. Pemuda IV, Renon, split SHM, yellow zone, north-facing, 7 m road, PDAM & power. IDR 18.5M/m², IDR 3.7B nett. WhatsApp." },
+    ru: { t: "Продажа участка 200 м² SHM в Реноне, Денпасар, Бали", d: "Последний участок 2 аре ±8×25 м, Jl. Pemuda IV, Ренон, SHM разделён, жёлтая зона, на север, дорога 7 м. 18,5 млн IDR/м², 3,7 млрд нетто. WhatsApp." } },
   "kavling-tanah-mulai-130-m2-dekat-pantai-gunung-payung-nusa-dua": {
     id: { t: "Dijual Kavling Tanah Mulai 130 m² Zona Pariwisata di Nusa Dua Bali", d: "Kavling SHM zona pink ±700 m ke Pantai Gunung Payung, sebelah Bukit Pandawa Golf, jalan paving 6 m. Pre-launching Rp7,5 jt/m², mulai Rp975 jt. WhatsApp." },
     en: { t: "Land Plots from 130 m² for Sale in Nusa Dua Bali, Tourism Zone", d: "SHM plots, pink zone, ±700 m to Gunung Payung Beach, next to Bukit Pandawa Golf, 6 m paved road. Pre-launch IDR 7.5M/m², from IDR 975M. Ask via WhatsApp." },
