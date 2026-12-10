@@ -3,6 +3,10 @@
 // d = deskripsi (±140–165 karakter: fakta utama + harga + ajakan WhatsApp). Fakta HANYA dari kartu di listings.html.
 // H1 di halaman tetap memakai judul kartu. Listing baru: tambahkan entri di sini dengan slug yang sama.
 module.exports = {
+  "tanah-500-m2-di-jalan-balangan-1-dekat-nirmala-ungasan": {
+    id: { t: "Dijual Tanah 500 m² SHM di Jl. Balangan 1, Jimbaran, Kuta Selatan Bali", d: "Tanah 5 are SHM, lebar 13 m, hadap timur, jalan 4,5 m, 140 m ke Nirmala & Fitness Plus, 6 km ke Pantai Balangan. Rp5 jt/m², total Rp2,5 M nego. WhatsApp." },
+    en: { t: "500 m² Freehold Land for Sale on Jl. Balangan 1, Jimbaran Bali", d: "5-are SHM plot, 13 m frontage, east-facing, 4.5 m road, 140 m to Nirmala & Fitness Plus, 6 km to Balangan Beach. IDR 5M/m², IDR 2.5B nego. WhatsApp." },
+    ru: { t: "Продажа участка 500 м² SHM на Jl. Balangan 1, Джимбаран, Бали", d: "Участок 5 аре, SHM, фасад 13 м, на восток, дорога 4,5 м, 140 м до Nirmala и Fitness Plus. 5 млн IDR/м², итого 2,5 млрд, торг. WhatsApp." } },
   "tanah-200-m2-di-jalan-pemuda-iv-renon-denpasar": {
     id: { t: "Dijual Tanah 200 m² SHM di Jl. Pemuda IV, Renon, Denpasar Bali", d: "Kavling terakhir 2 are ±8×25 m di Renon, SHM sudah pecah, zona kuning, hadap utara, jalan 7 m, PDAM & listrik. Rp18,5 jt/m², total Rp3,7 M nett. WhatsApp." },
     en: { t: "200 m² Freehold Land for Sale in Renon, Denpasar Bali", d: "Last 2-are plot ±8×25 m on Jl. Pemuda IV, Renon, split SHM, yellow zone, north-facing, 7 m road, PDAM & power. IDR 18.5M/m², IDR 3.7B nett. WhatsApp." },
