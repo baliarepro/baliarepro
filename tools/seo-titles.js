@@ -3,6 +3,10 @@
 // d = deskripsi (±140–165 karakter: fakta utama + harga + ajakan WhatsApp). Fakta HANYA dari kartu di listings.html.
 // H1 di halaman tetap memakai judul kartu. Listing baru: tambahkan entri di sini dengan slug yang sama.
 module.exports = {
+  "kavling-tanah-mulai-130-m2-dekat-pantai-gunung-payung-nusa-dua": {
+    id: { t: "Dijual Kavling Tanah Mulai 130 m² Zona Pariwisata di Nusa Dua Bali", d: "Kavling SHM zona pink ±700 m ke Pantai Gunung Payung, sebelah Bukit Pandawa Golf, jalan paving 6 m. Pre-launching Rp7,5 jt/m², mulai Rp975 jt. WhatsApp." },
+    en: { t: "Land Plots from 130 m² for Sale in Nusa Dua Bali, Tourism Zone", d: "SHM plots, pink zone, ±700 m to Gunung Payung Beach, next to Bukit Pandawa Golf, 6 m paved road. Pre-launch IDR 7.5M/m², from IDR 975M. Ask via WhatsApp." },
+    ru: { t: "Продажа участков от 130 м² в Нуса-Дуа, Бали, туристическая зона", d: "Участки SHM, розовая зона, ±700 м до пляжа Гунунг Паюнг, рядом гольф Bukit Pandawa, дорога 6 м. Предстарт 7,5 млн IDR/м², от 975 млн. WhatsApp." } },
   "tanah-300-m2-siap-bangun-di-perum-bali-cliff-ungasan": {
     id: { t: "Dijual Tanah 300 m² SHM Siap Bangun di Perum Bali Cliff, Ungasan Bali", d: "Tanah 3 are SHM zona kuning di Perum Bali Cliff, Ungasan, langsung pemilik. Lebar depan 20 m, datar, akses 4 m. Rp775 jt/are, total Rp2,325 M. WhatsApp." },
     en: { t: "300 m² Freehold Land for Sale in Bali Cliff Estate, Ungasan Bali", d: "3-are SHM plot, yellow zone, Bali Cliff Estate, Ungasan, direct owner. 20 m frontage, flat, 4 m road. IDR 775M/are, IDR 2.325B total. Ask via WhatsApp." },
