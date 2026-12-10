@@ -526,5 +526,11 @@
   "st": "live",
   "price": 7287500000,
   "text": "Rp7,2875 Miliar"
+ },
+ "tanah-hook-1000-m2-di-jalan-nuansa-timur-jimbaran": {
+  "added": "2026-12-10",
+  "price": 10000000000,
+  "text": "Rp10 Miliar",
+  "st": "live"
  }
 }
