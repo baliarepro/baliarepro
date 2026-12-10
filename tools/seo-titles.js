@@ -3,6 +3,10 @@
 // d = deskripsi (±140–165 karakter: fakta utama + harga + ajakan WhatsApp). Fakta HANYA dari kartu di listings.html.
 // H1 di halaman tetap memakai judul kartu. Listing baru: tambahkan entri di sini dengan slug yang sama.
 module.exports = {
+  "tanah-kavling-150-m2-di-jalan-pengiyasan-iii-sanur": {
+    id: { t: "Dijual Tanah Kavling 150 m² SHM di Jl. Pengiyasan III, Sanur Bali", d: "Sisa 2 kavling 1,5 are SHM di lingkungan villa Sanur, 9,6×15 m, hadap barat, jalan paving 5 m, 2,3 km ke Pantai Mertasari. Rp13 jt/m², Rp1,95 M nego. WhatsApp." },
+    en: { t: "150 m² Freehold Land Plot for Sale in Sanur, Bali", d: "2 plots left, 1.5 are SHM each in a Sanur villa area, 9.6×15 m, west-facing, 5 m paved road, 2.3 km to Mertasari Beach. IDR 13M/m², IDR 1.95B nego. WhatsApp." },
+    ru: { t: "Продажа участка 150 м² SHM в Сануре, Бали", d: "Осталось 2 участка по 1,5 аре, SHM, район вилл Санура, 9,6×15 м, на запад, дорога 5 м, 2,3 км до пляжа. 13 млн IDR/м², 1,95 млрд, торг. WhatsApp." } },
   "tanah-766-m2-di-jalan-puri-dukuh-balangan-jimbaran": {
     id: { t: "Dijual Tanah 766 m² SHM di Jl. Puri Dukuh, Balangan, Jimbaran Bali", d: "Tanah 7,66 are SHM zona kuning, 13×59 m melebar ke jalan, 2 akses jalan 5 m, cocok dipecah kavling, 2,9 km ke Pantai Balangan. Rp750 jt/are, total Rp5,745 M. WhatsApp." },
     en: { t: "766 m² Freehold Land for Sale in Balangan, Jimbaran Bali", d: "7.66-are SHM plot, yellow zone, 13×59 m along the road, 2 frontages, 5 m roads, ideal to subdivide, 2.9 km to Balangan Beach. IDR 750M/are, IDR 5.745B. WhatsApp." },
