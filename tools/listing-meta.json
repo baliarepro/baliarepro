@@ -532,5 +532,11 @@
   "price": 10000000000,
   "text": "Rp10 Miliar",
   "st": "live"
+ },
+ "tanah-300-m2-siap-bangun-di-perum-bali-cliff-ungasan": {
+  "added": "2026-12-10",
+  "price": 2325000000,
+  "text": "Rp2,325 Miliar",
+  "st": "live"
  }
 }
