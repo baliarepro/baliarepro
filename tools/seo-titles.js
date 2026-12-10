@@ -3,6 +3,10 @@
 // d = deskripsi (±140–165 karakter: fakta utama + harga + ajakan WhatsApp). Fakta HANYA dari kartu di listings.html.
 // H1 di halaman tetap memakai judul kartu. Listing baru: tambahkan entri di sini dengan slug yang sama.
 module.exports = {
+  "tanah-766-m2-di-jalan-puri-dukuh-balangan-jimbaran": {
+    id: { t: "Dijual Tanah 766 m² SHM di Jl. Puri Dukuh, Balangan, Jimbaran Bali", d: "Tanah 7,66 are SHM zona kuning, 13×59 m melebar ke jalan, 2 akses jalan 5 m, cocok dipecah kavling, 2,9 km ke Pantai Balangan. Rp750 jt/are, total Rp5,745 M. WhatsApp." },
+    en: { t: "766 m² Freehold Land for Sale in Balangan, Jimbaran Bali", d: "7.66-are SHM plot, yellow zone, 13×59 m along the road, 2 frontages, 5 m roads, ideal to subdivide, 2.9 km to Balangan Beach. IDR 750M/are, IDR 5.745B. WhatsApp." },
+    ru: { t: "Продажа участка 766 м² SHM в Баланган, Джимбаран, Бали", d: "Участок 7,66 аре, SHM, жёлтая зона, 13×59 м вдоль дороги, 2 подъезда 5 м, под разделение, 2,9 км до пляжа. 750 млн IDR/аре, итого 5,745 млрд. WhatsApp." } },
   "tanah-500-m2-di-jalan-balangan-1-dekat-nirmala-ungasan": {
     id: { t: "Dijual Tanah 500 m² SHM di Jl. Balangan 1, Jimbaran, Kuta Selatan Bali", d: "Tanah 5 are SHM, lebar 13 m, hadap timur, jalan 4,5 m, 140 m ke Nirmala & Fitness Plus, 6 km ke Pantai Balangan. Rp5 jt/m², total Rp2,5 M nego. WhatsApp." },
     en: { t: "500 m² Freehold Land for Sale on Jl. Balangan 1, Jimbaran Bali", d: "5-are SHM plot, 13 m frontage, east-facing, 4.5 m road, 140 m to Nirmala & Fitness Plus, 6 km to Balangan Beach. IDR 5M/m², IDR 2.5B nego. WhatsApp." },
