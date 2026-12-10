@@ -3,6 +3,10 @@
 // d = deskripsi (±140–165 karakter: fakta utama + harga + ajakan WhatsApp). Fakta HANYA dari kartu di listings.html.
 // H1 di halaman tetap memakai judul kartu. Listing baru: tambahkan entri di sini dengan slug yang sama.
 module.exports = {
+  "tanah-300-m2-siap-bangun-di-perum-bali-cliff-ungasan": {
+    id: { t: "Dijual Tanah 300 m² SHM Siap Bangun di Perum Bali Cliff, Ungasan Bali", d: "Tanah 3 are SHM zona kuning di Perum Bali Cliff, Ungasan, langsung pemilik. Lebar depan 20 m, datar, akses 4 m. Rp775 jt/are, total Rp2,325 M. WhatsApp." },
+    en: { t: "300 m² Freehold Land for Sale in Bali Cliff Estate, Ungasan Bali", d: "3-are SHM plot, yellow zone, Bali Cliff Estate, Ungasan, direct owner. 20 m frontage, flat, 4 m road. IDR 775M/are, IDR 2.325B total. Ask via WhatsApp." },
+    ru: { t: "Продажа участка 300 м² SHM в комплексе Bali Cliff, Унгасан, Бали", d: "Участок 3 аре, SHM, жёлтая зона, Bali Cliff, Унгасан, от владельца. Фасад 20 м, ровный, дорога 4 м. 775 млн IDR/аре, итого 2,325 млрд IDR. WhatsApp." } },
   "tanah-hook-1000-m2-di-jalan-nuansa-timur-jimbaran": {
     id: { t: "Dijual Tanah Hook 1.000 m² SHM di Jl. Nuansa Timur, Jimbaran Bali", d: "Tanah hook 10 are SHM zona kuning di Jimbaran, akses dua sisi jalan 8 m, datar siap bangun, PLN & PDAM. Rp1 M/are, total Rp10 M. Info & survei via WhatsApp." },
     en: { t: "1,000 m² Corner Land for Sale on Jl. Nuansa Timur, Jimbaran Bali", d: "10-are SHM corner plot, yellow zone, Jimbaran, access from two 8 m roads, flat & ready to build, PLN & PDAM. IDR 1B/are, IDR 10B total. Ask via WhatsApp." },
