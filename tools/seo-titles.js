@@ -3,6 +3,8 @@
 // d = deskripsi (±140–165 karakter: fakta utama + harga + ajakan WhatsApp). Fakta HANYA dari kartu di listings.html.
 // H1 di halaman tetap memakai judul kartu. Listing baru: tambahkan entri di sini dengan slug yang sama.
 module.exports = {
+  "tanah-1325m2-di-jimbaran": {
+    id: { t: "Dijual tanah 1325m² di Jimbaran, Bali", d: "Tanah 1325m² di Jimbaran: SHM. 550.000.000. Info & survei via WhatsApp." } },
   "rumah-semi-villa-2-kamar-tidur-perumahan-2-gate-kuta-selatan": {
     id: { t: "Dijual Rumah Semi Villa 2 KT Fully Furnished di Perumahan 2 Gate, Kuta Selatan Bali", d: "Rumah 2 KT, tanah 108 m², bangunan 75 m², furnished, club house & pool bersama, security 24 jam. SHM elektronik, ±8 menit ke tol. Rp1,75 M nego. WhatsApp." },
     en: { t: "2-Bed Furnished Semi-Villa House in Gated Estate for Sale, South Kuta Bali", d: "2-bed house, 108 m² land, 75 m² building, fully furnished, shared pool club house, 24h security. Electronic SHM, ±8 min to toll road. IDR 1.75B negotiable." },
