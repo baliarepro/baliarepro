@@ -3,6 +3,10 @@
 // d = deskripsi (±140–165 karakter: fakta utama + harga + ajakan WhatsApp). Fakta HANYA dari kartu di listings.html.
 // H1 di halaman tetap memakai judul kartu. Listing baru: tambahkan entri di sini dengan slug yang sama.
 module.exports = {
+  "tanah-hook-1000-m2-di-jalan-nuansa-timur-jimbaran": {
+    id: { t: "Dijual Tanah Hook 1.000 m² SHM di Jl. Nuansa Timur, Jimbaran Bali", d: "Tanah hook 10 are SHM zona kuning di Jimbaran, akses dua sisi jalan 8 m, datar siap bangun, PLN & PDAM. Rp1 M/are, total Rp10 M. Info & survei via WhatsApp." },
+    en: { t: "1,000 m² Corner Land for Sale on Jl. Nuansa Timur, Jimbaran Bali", d: "10-are SHM corner plot, yellow zone, Jimbaran, access from two 8 m roads, flat & ready to build, PLN & PDAM. IDR 1B/are, IDR 10B total. Ask via WhatsApp." },
+    ru: { t: "Продажа углового участка 1 000 м² в Джимбаране, Бали", d: "Угловой участок 10 аре, SHM, жёлтая зона, Джимбаран, подъезд с двух дорог 8 м, ровный, PLN и PDAM. 1 млрд IDR/аре, итого 10 млрд IDR. Пишите в WhatsApp." } },
   "tanah-1325m2-di-jimbaran": {
     id: { t: "Dijual Tanah 1.325 m² SHM Zona Kuning di Jimbaran, Kuta Selatan Bali", d: "Tanah datar 13,25 are SHM zona kuning di Jl. Pura Kayu Sugih, Jimbaran, akses 5 m, dekat Unud & GWK. Rp550 jt/are, total Rp7,29 M. Cocok villa/co-living. WhatsApp." },
     en: { t: "1,325 m² Freehold Land for Sale in Jimbaran, South Kuta Bali", d: "Flat 13.25-are SHM plot, yellow zone, Jl. Pura Kayu Sugih, Jimbaran, 5 m access, near Udayana Uni & GWK. IDR 550M/are, IDR 7.29B total. Villa/co-living. WhatsApp." },
