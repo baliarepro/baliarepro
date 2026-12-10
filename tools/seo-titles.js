@@ -4,7 +4,9 @@
 // H1 di halaman tetap memakai judul kartu. Listing baru: tambahkan entri di sini dengan slug yang sama.
 module.exports = {
   "tanah-1325m2-di-jimbaran": {
-    id: { t: "Dijual tanah 1325m² di Jimbaran, Bali", d: "Tanah 1325m² di Jimbaran: SHM. 550.000.000. Info & survei via WhatsApp." } },
+    id: { t: "Dijual Tanah 1.325 m² SHM Zona Kuning di Jimbaran, Kuta Selatan Bali", d: "Tanah datar 13,25 are SHM zona kuning di Jl. Pura Kayu Sugih, Jimbaran, akses 5 m, dekat Unud & GWK. Rp550 jt/are, total Rp7,29 M. Cocok villa/co-living. WhatsApp." },
+    en: { t: "1,325 m² Freehold Land for Sale in Jimbaran, South Kuta Bali", d: "Flat 13.25-are SHM plot, yellow zone, Jl. Pura Kayu Sugih, Jimbaran, 5 m access, near Udayana Uni & GWK. IDR 550M/are, IDR 7.29B total. Villa/co-living. WhatsApp." },
+    ru: { t: "Продажа участка 1 325 м² SHM в Джимбаране, Южная Кута, Бали", d: "Ровный участок 13,25 аре, SHM, жёлтая зона, Jl. Pura Kayu Sugih, Джимбаран, подъезд 5 м, рядом Удаяна и GWK. 550 млн IDR/аре, итого 7,29 млрд. WhatsApp." } },
   "rumah-semi-villa-2-kamar-tidur-perumahan-2-gate-kuta-selatan": {
     id: { t: "Dijual Rumah Semi Villa 2 KT Fully Furnished di Perumahan 2 Gate, Kuta Selatan Bali", d: "Rumah 2 KT, tanah 108 m², bangunan 75 m², furnished, club house & pool bersama, security 24 jam. SHM elektronik, ±8 menit ke tol. Rp1,75 M nego. WhatsApp." },
     en: { t: "2-Bed Furnished Semi-Villa House in Gated Estate for Sale, South Kuta Bali", d: "2-bed house, 108 m² land, 75 m² building, fully furnished, shared pool club house, 24h security. Electronic SHM, ±8 min to toll road. IDR 1.75B negotiable." },
