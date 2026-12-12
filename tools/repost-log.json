@@ -1,6 +1,32 @@
 {
   "items": [
     {
+      "slug": "villa-4-kamar-tidur-di-kayu-tulang-kuta-utara",
+      "at": "2026-12-12T14:18:20.898Z",
+      "deleted": [
+        {
+          "ch": "Facebook",
+          "url": "https://www.facebook.com/122200437038916210/posts/122205346220916210"
+        },
+        {
+          "ch": "Telegram",
+          "url": "https://t.me/baliareproperty/533"
+        }
+      ],
+      "manual": [
+        {
+          "ch": "Instagram",
+          "url": "https://www.instagram.com/p/Dg2Y0t0DJyf/",
+          "err": "DELETE 18080757905470886: (#10) Insufficient permissions to access this data"
+        },
+        {
+          "ch": "Threads",
+          "url": "https://www.threads.com/@bali.are/post/Dg2Y5bZnNcy",
+          "err": "DELETE 17970226148981482: Application does not have permission for this action"
+        }
+      ]
+    },
+    {
       "slug": "tanah-1325m2-di-jimbaran",
       "at": "2026-12-10T06:33:41.652Z",
       "deleted": [
