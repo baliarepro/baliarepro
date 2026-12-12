@@ -259,9 +259,15 @@
  },
  "villa-4-kamar-tidur-di-kayu-tulang-kuta-utara": {
   "added": "2026-11-20",
-  "price": 12000000000,
-  "text": "Rp12 Miliar",
-  "st": "live"
+  "price": 11500000000,
+  "text": "Rp11,5 Miliar",
+  "st": "live",
+  "drop": {
+   "from": "Rp12 Miliar",
+   "to": "Rp11,5 Miliar",
+   "at": "2026-12-12",
+   "ts": "2026-12-12T13:13:48.897Z"
+  }
  },
  "villa-modern-3-kamar-tidur-di-berawa": {
   "added": "2026-11-04",
