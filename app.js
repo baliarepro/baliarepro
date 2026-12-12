@@ -90,6 +90,42 @@
     }, true);
   })();
 
+  // ---------- Statistik pengunjung anonim (permintaan pemilik 12 Des 2026) ----------
+  // 1x per sesi browser: jenis perangkat, sistem, browser, bahasa perangkat, versi bahasa situs, sumber kunjungan,
+  // perkiraan wilayah dari zona waktu. Hanya angka total per kategori (abacus "st-<grup>-<nilai>"); tanpa cookie,
+  // tanpa IP, tanpa identitas. Dibaca tools/views-report.js (laporan Senin & tab Status admin).
+  (function () {
+    var h = location.hostname;
+    if (!(h === "baliareproperty.com" || h === "www.baliareproperty.com" || h === "baliarepro.github.io")) return;
+    try { if (sessionStorage.getItem("bap-st") === "1") return; sessionStorage.setItem("bap-st", "1"); } catch (x) { return; }
+    var ua = navigator.userAgent || "", r = document.referrer || "", q = location.search || "";
+    var tablet = /iPad|Tablet|Tab\b|SM-T|Nexus (7|9|10)/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) || (/Android/.test(ua) && !/Mobile/.test(ua));
+    var dev = tablet ? "tablet" : /Mobi|iPhone|Android/i.test(ua) ? "hp" : "desktop";
+    var os = /Android/i.test(ua) ? "android" : /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? "ios" : /Windows/.test(ua) ? "windows" : /Mac OS X|Macintosh/.test(ua) ? "mac" : /Linux|CrOS/.test(ua) ? "linux" : "lain";
+    var br = /Instagram/i.test(ua) ? "instagram-app" : /FBAN|FBAV|FB_IAB/i.test(ua) ? "facebook-app" : /Threads|Barcelona/i.test(ua) ? "threads-app" : /TikTok|musical_ly|BytedanceWebview/i.test(ua) ? "tiktok-app" : /Telegram/i.test(ua) ? "telegram-app" : /WhatsApp/i.test(ua) ? "whatsapp-app" : /SamsungBrowser/i.test(ua) ? "samsung" : /Edg\//.test(ua) ? "edge" : /OPR\/|Opera/.test(ua) ? "opera" : /Firefox|FxiOS/.test(ua) ? "firefox" : /CriOS|Chrome\//.test(ua) ? "chrome" : /Safari/.test(ua) ? "safari" : "lain";
+    var lg = (navigator.language || "").slice(0, 2).toLowerCase(); lg = ["id", "en", "ru"].indexOf(lg) >= 0 ? lg : lg === "ms" ? "id" : "lain";
+    var site = (location.pathname.match(/^\/(en|ru)(\/|$)/) || [0, "id"])[1];
+    var src = /utm_source=([^&]+)/i.exec(q); src = src ? decodeURIComponent(src[1]).toLowerCase() : "";
+    var ref = "";
+    try { ref = r ? new URL(r).hostname : ""; } catch (x) {}
+    var from = br.indexOf("-app") > 0 ? br.replace("-app", "") :
+      /instagram|ig$/.test(src) || /instagram\.com$/.test(ref) ? "instagram" : /facebook|fb$/.test(src) || /facebook\.com$|fb\.com$/.test(ref) ? "facebook" :
+      /threads/.test(src) || /threads\.(net|com)$/.test(ref) ? "threads" : /tiktok/.test(src) || /tiktok\.com$/.test(ref) ? "tiktok" :
+      /telegram|t\.me/.test(src) || /t\.me$|telegram\.org$/.test(ref) ? "telegram" : /whatsapp|wa$/.test(src) || /whatsapp\.com$|wa\.me$/.test(ref) ? "whatsapp" :
+      /google\./.test(ref) ? "google" : /bing\.com$|yandex\.|duckduckgo\.com$|yahoo\.com$|ecosia\.org$/.test(ref) ? "mesin-cari-lain" :
+      /chatgpt\.com$|openai\.com$|perplexity\.ai$|claude\.ai$|gemini\.google\.com$|copilot\.microsoft\.com$/.test(ref) ? "ai" :
+      !ref || /baliareproperty\.com$|baliarepro\.github\.io$/.test(ref) ? "langsung" : "situs-lain";
+    var tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (x) {}
+    var reg = /^Asia\/(Jakarta|Makassar|Jayapura|Pontianak)$/.test(tz) ? "indonesia" : /^Australia\//.test(tz) ? "australia" :
+      /^(Europe\/(Moscow|Volgograd|Kaliningrad|Samara)|Asia\/(Yekaterinburg|Omsk|Novosibirsk|Krasnoyarsk|Irkutsk|Yakutsk|Vladivostok|Magadan|Kamchatka))$/.test(tz) ? "rusia" :
+      /^Europe\//.test(tz) ? "eropa" : /^America\//.test(tz) ? "amerika" : /^Asia\/(Singapore|Kuala_Lumpur|Bangkok|Ho_Chi_Minh|Manila)$/.test(tz) ? "asia-tenggara" :
+      /^Asia\/(Dubai|Riyadh|Qatar|Kuwait|Tel_Aviv|Jerusalem|Istanbul)$/.test(tz) || tz === "Europe/Istanbul" ? "timur-tengah" : /^Asia\//.test(tz) ? "asia-lain" : "lain";
+    var keys = ["st-total", "st-dev-" + dev, "st-os-" + os, "st-br-" + br, "st-lg-" + lg, "st-site-" + site, "st-src-" + from, "st-reg-" + reg];
+    keys.forEach(function (k, i) {
+      setTimeout(function () { try { fetch("https://abacus.jasoncameron.dev/hit/baliarepro.github.io/" + k, { keepalive: true, mode: "cors" }).catch(function () {}); } catch (x) {} }, 400 + i * 150);
+    });
+  })();
+
   // ---------- Bar WhatsApp tetap di atas layar (katalog & detail listing, tetap tampil saat di-scroll) ----------
   (function () {
     // Hanya di katalog listing & halaman detail listing (permintaan pemilik 18 Nov 2026)

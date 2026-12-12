@@ -1112,7 +1112,19 @@ code{background:var(--green-soft);padding:1px 5px;border-radius:5px;font-size:14
     var top = r.top.map(function (x, i) { return '<div class="st ok"><h3>' + (i + 1) + '. ' + esc(x.title) + '</h3><div class="muted">' + (r.since ? "+" + x.week + " minggu ini · " : "") + x.total + ' total · <a target="_blank" rel="noopener" href="listing/' + esc(x.slug) + '.html">buka</a></div></div>'; }).join("");
     var wa = r.waTop && r.waTop.length ? '<div class="st ok"><h3>💬 Klik WhatsApp terbanyak</h3><div class="muted">' + r.waTop.map(function (x) { return esc(x.title) + " (" + (r.since && x.waWeek !== null ? "+" + x.waWeek + " minggu ini, " : "") + x.wa + " total)"; }).join("<br>") + '<br>Total klik WA: ' + r.waTotal + (r.waSrc && r.waSrc.length ? '<br><b>Per halaman:</b> ' + r.waSrc.map(function (x) { return esc(x.label) + ' ' + x.total; }).join(' · ') : '') + (r.waQ && r.waQ.length ? '<br><b>Tanya cepat:</b> ' + r.waQ.map(function (x) { return esc(x.label) + ' ' + x.total; }).join(' · ') : '') + '</div></div>' : (r.waTotal !== undefined ? '<div class="st"><h3>💬 Klik WhatsApp</h3><div class="muted">Belum ada data.</div></div>' : "");
     var quiet = r.quiet.length ? '<div class="st bad"><h3>Sepi (' + r.quiet.length + ')</h3><div class="muted">' + r.quiet.map(function (x) { return esc(x.title); }).join(" · ") + '</div></div>' : "";
-    $("#poplist").innerHTML = head + top + wa + quiet;
+    // Statistik pengunjung anonim (app.js → views-report.js, sejak 12 Des 2026)
+    var vis = "";
+    if (r.visitors && r.visitors.total) {
+      vis = '<div class="st ok"><h3>📱 Pengunjung (' + r.visitors.total + ' sesi sejak ' + esc(r.visitors.since) + (r.visitors.week !== null ? ', +' + r.visitors.week + ' minggu ini' : '') + ')</h3>' +
+        r.visitors.groups.map(function (g) {
+          var t = g.items.reduce(function (a, x) { return a + x.total; }, 0) || 1;
+          return '<div style="margin:8px 0 2px;font-weight:700">' + esc(g.label) + '</div>' + g.items.slice(0, 6).map(function (x) {
+            var pc = Math.round(x.total / t * 100);
+            return '<div style="display:flex;align-items:center;gap:8px;font-size:13px;margin:2px 0"><span style="flex:0 0 42%">' + esc(x.label) + '</span><span style="flex:1;height:8px;border-radius:4px;background:rgba(127,127,127,.18)"><i style="display:block;height:100%;width:' + pc + '%;border-radius:4px;background:#D9A441"></i></span><span style="flex:0 0 64px;text-align:right">' + pc + '% · ' + x.total + '</span></div>';
+          }).join("");
+        }).join("") + '<div class="muted" style="margin-top:6px">Anonim: hanya jumlah per kategori, tanpa cookie/IP/identitas. Wilayah = perkiraan dari zona waktu perangkat.</div></div>';
+    }
+    $("#poplist").innerHTML = head + vis + top + wa + quiet;
   }
   // Cek ketersediaan ≥30 hari (permintaan pemilik 24 Nov 2026); konfirmasi di listing-check.json (root, tidak memicu build)
   var META = "tools/listing-meta.json", CHK = "listing-check.json", meta = {}, chk = {}, STALE = 30;

@@ -36,6 +36,18 @@ async function main() {
   const src = {}, q = {};
   for (const k of Object.keys(SRC)) { src[k] = await count(k, "wa-p-"); await wait(300); }
   for (const n of [1, 2, 3, 4]) { q[n] = await count(String(n), "wa-q-"); await wait(300); }
+  // Statistik pengunjung anonim dari app.js (st-<grup>-<nilai>) — sejak 12 Des 2026
+  const ST = {
+    dev: { label: "Perangkat", v: { hp: "HP", desktop: "Desktop", tablet: "Tablet" } },
+    os: { label: "Sistem", v: { android: "Android", ios: "iPhone/iPad", windows: "Windows", mac: "Mac", linux: "Linux", lain: "Lainnya" } },
+    br: { label: "Browser", v: { chrome: "Chrome", safari: "Safari", samsung: "Samsung", edge: "Edge", firefox: "Firefox", opera: "Opera", "instagram-app": "Dalam app Instagram", "facebook-app": "Dalam app Facebook", "threads-app": "Dalam app Threads", "tiktok-app": "Dalam app TikTok", "telegram-app": "Dalam app Telegram", "whatsapp-app": "Dalam app WhatsApp", lain: "Lainnya" } },
+    src: { label: "Sumber kunjungan", v: { google: "Google", instagram: "Instagram", facebook: "Facebook", threads: "Threads", tiktok: "TikTok", telegram: "Telegram", whatsapp: "WhatsApp", ai: "AI (ChatGPT dll.)", "mesin-cari-lain": "Mesin cari lain", "situs-lain": "Situs lain", langsung: "Langsung / tautan tersimpan" } },
+    reg: { label: "Perkiraan wilayah (zona waktu)", v: { indonesia: "Indonesia", australia: "Australia", rusia: "Rusia", eropa: "Eropa", amerika: "Amerika", "asia-tenggara": "Asia Tenggara", "timur-tengah": "Timur Tengah", "asia-lain": "Asia lain", lain: "Lainnya" } },
+    lg: { label: "Bahasa perangkat", v: { id: "Indonesia", en: "Inggris", ru: "Rusia", lain: "Lainnya" } },
+    site: { label: "Versi situs dibuka", v: { id: "Indonesia", en: "English", ru: "Русский" } },
+  };
+  const st = { total: await count("total", "st-") };
+  for (const g of Object.keys(ST)) for (const v of Object.keys(ST[g].v)) { st[g + "-" + v] = await count(g + "-" + v, "st-"); await wait(250); }
   const PJS = require("./proyek-content.js").PROJECTS;
   for (const pj of PJS) { const k = "proyek-" + pj.slug; counts[k] = await count(k); await wait(350); wa[k] = await count(k, "wa-"); await wait(350); }
   const ok = Object.values(counts).filter((v) => v !== null).length;
@@ -59,11 +71,17 @@ async function main() {
     waTop: waRank.slice(0, 5).map((r) => ({ slug: r.slug, title: r.title, wa: r.wa, waWeek: r.waWeek })),
     quiet: (base ? byWeek.filter((r) => r.week === 0 && !r.isNew) : byTotal.filter((r) => r.total === 0)).map((r) => ({ slug: r.slug, title: r.title, total: r.total })),
     waSrc: Object.keys(SRC).map((k) => { const t = src[k] ?? null, bb = base && base.src ? base.src[k] : undefined; return { k, label: SRC[k], total: t, week: t !== null && typeof bb === "number" ? Math.max(0, t - bb) : null }; }).filter((x) => x.total),
+    visitors: (() => {
+      const bs = base && base.st ? base.st : null, d = (k) => (typeof st[k] === "number" ? st[k] - (bs && typeof bs[k] === "number" ? bs[k] : 0) : null);
+      const wk = bs ? d("total") : null;
+      return { total: st.total ?? null, week: wk, since: (snaps.find((x) => x.st) || {}).date || today,
+        groups: Object.keys(ST).map((g) => ({ g, label: ST[g].label, items: Object.keys(ST[g].v).map((v) => ({ v, label: ST[g].v[v], total: st[g + "-" + v] ?? 0, week: bs ? Math.max(0, d(g + "-" + v) || 0) : null })).filter((x) => x.total).sort((a, b) => b.total - a.total) })).filter((x) => x.items.length) };
+    })(),
     waQ: [1, 2, 3, 4].map((n) => ({ n, label: ["Masih tersedia?", "Minta lokasi & foto", "Jadwalkan survei", "Harga bisa nego?"][n - 1], total: q[n] ?? null })).filter((x) => x.total),
     rows,
     projects: PJS.map((pj) => { const k = "proyek-" + pj.slug, t = counts[k] ?? null, b = base ? base.counts[k] : undefined, w = wa[k] ?? null, wb = base && base.wa ? base.wa[k] : undefined;
       return { slug: pj.slug, name: pj.name, total: t, week: t !== null && typeof b === "number" ? Math.max(0, t - b) : null, wa: w, waWeek: w !== null && typeof wb === "number" ? Math.max(0, w - wb) : null }; }) };
-  snaps.push({ date: today, counts, wa, src, q });
+  snaps.push({ date: today, counts, wa, src, q, st });
   const out = { updated: new Date().toISOString(), report, snapshots: snaps.filter((s, i, a) => a.findIndex((x) => x.date === s.date) === i).slice(-10) };
   fs.writeFileSync(FILE, JSON.stringify(out, null, 2) + "\n");
   console.log(text(out));
@@ -79,6 +97,10 @@ function text(d) {
   r.top.forEach((x, i) => L.push(`${i + 1}. ${x.title}: ${r.since ? "+" + x.week + " minggu ini, " : ""}${x.total} total`));
   if (r.waTop && r.waTop.length) L.push(`Klik WhatsApp terbanyak${r.since ? " (7 hari)" : ""}: ` + r.waTop.map((x) => `${x.title} (${r.since && x.waWeek !== null ? "+" + x.waWeek : x.wa})`).join("; ") + ` · total klik WA: ${r.waTotal}`);
   else if (r.waTotal !== undefined) L.push(`Klik WhatsApp: belum ada data (penghitung mulai 20 Nov 2026).`);
+  if (r.visitors && r.visitors.total) {
+    L.push(`Pengunjung (sesi) sejak ${r.visitors.since}: ${r.visitors.total}${r.visitors.week !== null ? " (+" + r.visitors.week + " minggu ini)" : ""}`);
+    for (const g of r.visitors.groups) { const t = g.items.reduce((a, x) => a + x.total, 0) || 1; L.push(`  ${g.label}: ` + g.items.slice(0, 6).map((x) => `${x.label} ${Math.round((x.total / t) * 100)}%`).join(" · ")); }
+  }
   if (r.waSrc && r.waSrc.length) L.push("Klik WA per halaman: " + r.waSrc.map((x) => `${x.label} ${x.total}${x.week !== null ? " (+" + x.week + ")" : ""}`).join(" · "));
   if (r.waQ && r.waQ.length) L.push("Tombol tanya cepat: " + r.waQ.map((x) => `${x.label} ${x.total}`).join(" · "));
   if (r.quiet.length) L.push(`Sepi (${r.since ? "0 dilihat minggu ini" : "belum pernah dilihat"}): ${r.quiet.length} listing — ${r.quiet.slice(0, 5).map((x) => x.title).join("; ")}${r.quiet.length > 5 ? "; …" : ""}`);
