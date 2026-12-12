@@ -32,7 +32,7 @@ jobs:
   post:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -41,6 +41,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Tunggu gambar terbaru online di Pages
+        run: node tools/wait-pages.js
       - name: Posting ke Instagram
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
