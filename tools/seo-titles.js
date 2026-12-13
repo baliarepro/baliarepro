@@ -3,6 +3,10 @@
 // d = deskripsi (±140–165 karakter: fakta utama + harga + ajakan WhatsApp). Fakta HANYA dari kartu di listings.html.
 // H1 di halaman tetap memakai judul kartu. Listing baru: tambahkan entri di sini dengan slug yang sama.
 module.exports = {
+  "villa-4-kamar-tidur-rooftop-360-ocean-view-ungasan": {
+    id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
+    en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
+    ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
   "tanah-kavling-150-m2-di-jalan-pengiyasan-iii-sanur": {
     id: { t: "Dijual Tanah Kavling 150 m² SHM di Jl. Pengiyasan III, Sanur Bali", d: "Sisa 2 kavling 1,5 are SHM di lingkungan villa Sanur, 9,6×15 m, hadap barat, jalan paving 5 m, 2,3 km ke Pantai Mertasari. Rp13 jt/m², Rp1,95 M nego. WhatsApp." },
     en: { t: "150 m² Freehold Land Plot for Sale in Sanur, Bali", d: "2 plots left, 1.5 are SHM each in a Sanur villa area, 9.6×15 m, west-facing, 5 m paved road, 2.3 km to Mertasari Beach. IDR 13M/m², IDR 1.95B nego. WhatsApp." },
