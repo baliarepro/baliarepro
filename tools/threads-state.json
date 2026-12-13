@@ -523,11 +523,11 @@
   "errors": {},
   "tokenSeenAt": "2026-11-08T03:42:41.925Z",
   "token": {
-    "iv": "pvD3rfaECr+Dyar0",
-    "tag": "79onTEVeNHp1VKZjE4V2fw==",
-    "data": "eIDEhCIneloAVd80D3ezW6cBYB15OWP1Twk+Uov3f890yrlca6Rs/hYpkRfeT3ImkR6Er78P/dcZIo3YFpbvMV5WUb2YrkMhX2I6HHOi4jIpaSpbC7KJsD8Tj86I3/gwwLj7KOXo6htcWq0LyyIbdPSzfTubXyU1pnUQD5mzLqAAbkWra26PXrVPSKqLqvS18BlTBKQPZMjrSCRTWeO76QbSLODHDkHFhIue+QFlT3vlsMmSn/2ajH0="
+    "iv": "GsW6CHt5ILKNnLsr",
+    "tag": "fC4oGjOPR7Rxh7BzJ4VhEQ==",
+    "data": "J1DC85gXPcm4z1kWj/lPZxMWjXsEiSyCU3S/xcg9zt0giC/Uh2kLoWE7m5CQdkxJhWZuKfyZtztO6FH6xw9I04ZZqK/3h9iVozdVxeKSWtagZS2lT4AAYtUXPF0z6jjz1bzqnHdT1Hhol9u6wGx+17BfoednHKD++f9opcQe2TnByxivV4pAX2mxWqRkNQnKaRTSuQ7o8eNVo+GYnoec+NJpiUFDLrQGBN7e2FVh/zaQ0YR65mGwcr4Fgg=="
   },
-  "tokenRefreshedAt": "2026-12-06T07:19:06.771Z",
+  "tokenRefreshedAt": "2026-12-13T13:14:22.877Z",
   "drops": {
     "tanah-350-m2-di-jalan-utama-canggu": {
       "id": "18177831676457453",
