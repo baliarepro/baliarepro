@@ -81,6 +81,9 @@ def main():
     todo = [x for x in live_with_drive() if len(photos(x[0])) < MAX]
     if re.match(r"^\d+/\d+$", arg):
         k, m = map(int, arg.split("/")); todo = todo[k - 1::m]
+    elif "=" in arg:
+        # slug=URL-folder-Drive (listing baru yang link Drive-nya tidak ditampilkan di kartu)
+        todo = [tuple(p.split("=", 1)) for p in arg.split(",") if "=" in p]
     else:
         want = set(arg.split(",")); todo = [x for x in todo if x[0] in want]
     log = {}
