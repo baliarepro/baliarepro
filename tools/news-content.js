@@ -5,6 +5,584 @@
 //    pts: [3 fakta ≤70 karakter], arti: 1 kalimat "artinya bagi Anda" ≤110 karakter}. Tanpa ig, slide dibuat otomatis dari judul & isi.
 const NEWS = [
   {
+    "slug": "nusa-dua-sertifikasi-gstc-destinasi-pertama-indonesia",
+    "date": "2026-12-14",
+    "ig": {
+      "stat": "GSTC",
+      "statL": "The Nusa Dua jadi kawasan pertama di Indonesia bersertifikat GSTC Destinasi",
+      "h": "The Nusa Dua raih sertifikasi GSTC Destinasi pertama di RI",
+      "pts": [
+        "Diserahkan 13 Des 2026 di Management Office The Nusa Dua, Badung",
+        "4 pilar: tata kelola, manfaat sosial-ekonomi, budaya, lingkungan",
+        "Audit surveilans GSTC dijadwalkan 2027 untuk memantau kepatuhan"
+      ],
+      "arti": "Standar global menambah daya tarik kawasan Nusa Dua bagi tamu premium dan investor di Kuta Selatan."
+    },
+    "sources": [
+      {
+        "t": "ANTARA Bali – The Nusa Dua kantongi sertifikasi keberlanjutan global (14 Des 2026)",
+        "u": "https://bali.antaranews.com/berita/421679/the-nusa-dua-kantongi-sertifikasi-keberlanjutan-global"
+      },
+      {
+        "t": "ANTARA Bali – ITDC perkuat kemitraan dengan tenant di kawasan The Nusa Dua (11 Des 2026)",
+        "u": "https://bali.antaranews.com/foto/421455/itdc-perkuat-kemitraan-dengan-tenant-di-kawasan-the-nusa-dua"
+      }
+    ],
+    "id": {
+      "tag": "Kuta Selatan",
+      "title": "The Nusa Dua jadi kawasan pertama di Indonesia yang meraih sertifikasi GSTC Destinasi",
+      "summary": "Kawasan pariwisata The Nusa Dua yang dikelola ITDC menerima sertifikasi Global Sustainable Tourism Council (GSTC) Destinasi pada 13 Desember 2026, yang pertama di Indonesia.",
+      "body": [
+        {
+          "p": "Kawasan pariwisata The Nusa Dua di Kabupaten Badung menerima sertifikasi Global Sustainable Tourism Council (GSTC) Destinasi dalam acara di Wantilan, Management Office The Nusa Dua, pada Minggu, 13 Desember 2026. Menurut pengelolanya, InJourney Tourism Development Corporation (ITDC), The Nusa Dua kini menjadi kawasan pertama di Indonesia yang tersertifikasi dengan standar pariwisata berkelanjutan internasional ini."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Sertifikasi mencakup empat pilar: pengelolaan destinasi berkelanjutan, manfaat sosial dan ekonomi bagi masyarakat lokal, pelestarian warisan budaya, dan perlindungan lingkungan.",
+            "Plt. Direktur Utama ITDC Ahmad Fajar mengaitkan capaian ini dengan filosofi Tri Hita Karana.",
+            "Perwakilan lembaga penilai Control Union, Gayan Wejesiriwardana, menyebut penilaian dilakukan objektif berdasarkan bukti penerapan di lapangan.",
+            "Audit surveilans GSTC Destinasi dijadwalkan pada 2027 untuk memantau kepatuhan berkelanjutan.",
+            "Beberapa hari sebelumnya, 10 Desember 2026, ITDC menggelar acara apresiasi bagi hotel dan tenant The Nusa Dua untuk memperkuat sinergi dan menjaga kualitas layanan kawasan."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer, investor, dan pemilik lahan"
+        },
+        {
+          "p": "Nusa Dua adalah salah satu kawasan resort terencana tertua di Bali dan bertetangga langsung dengan Benoa, Ungasan, Kutuh, dan Jimbaran. Sertifikasi global seperti ini memperkuat citra kawasan di mata wisatawan premium, operator hotel, dan pembeli asing yang makin memperhatikan aspek keberlanjutan. Bagi Bali Are Property (agen properti independen sejak 2009), sinyal ini positif untuk properti di sekitar Nusa Dua, terutama villa sewa yang menyasar tamu keluarga dan MICE. Namun nilai properti tetap ditentukan oleh legalitas, akses, dan harga per m² yang wajar, jadi bandingkan beberapa listing sebelum memutuskan."
+        },
+        {
+          "note": "Informasi ini bukan nasihat investasi."
+        }
+      ]
+    },
+    "en": {
+      "tag": "South Kuta",
+      "title": "The Nusa Dua becomes the first area in Indonesia to earn GSTC Destination certification",
+      "summary": "The Nusa Dua tourism area, managed by ITDC, received Global Sustainable Tourism Council (GSTC) Destination certification on 13 December 2026, the first in Indonesia.",
+      "body": [
+        {
+          "p": "The Nusa Dua tourism area in Badung Regency received Global Sustainable Tourism Council (GSTC) Destination certification at a ceremony at the Wantilan, Management Office The Nusa Dua, on Sunday, 13 December 2026. According to its manager, InJourney Tourism Development Corporation (ITDC), The Nusa Dua is now the first area in Indonesia certified to this international sustainable tourism standard."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "The certification covers four pillars: sustainable destination management, social and economic benefits for local communities, cultural heritage preservation, and environmental protection.",
+            "ITDC acting President Director Ahmad Fajar linked the achievement to the Tri Hita Karana philosophy.",
+            "Gayan Wejesiriwardana of the assessor Control Union said the assessment was objective and based on evidence of implementation on the ground.",
+            "A GSTC Destination surveillance audit is scheduled for 2027 to monitor ongoing compliance.",
+            "A few days earlier, on 10 December 2026, ITDC held an appreciation event for hotels and tenants of The Nusa Dua to strengthen synergy and maintain service quality in the area."
+          ]
+        },
+        {
+          "h": "What it means for buyers, investors and landowners"
+        },
+        {
+          "p": "Nusa Dua is one of Bali's oldest planned resort areas and borders Benoa, Ungasan, Kutuh and Jimbaran. A global certification like this strengthens the area's image among premium travellers, hotel operators and foreign buyers who increasingly look at sustainability. For Bali Are Property (an independent agency since 2009), this is a positive signal for property around Nusa Dua, especially rental villas aimed at families and MICE guests. Property value, however, still depends on legal status, access and a fair price per m², so compare several listings before deciding."
+        },
+        {
+          "note": "This is not investment advice."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Южная Кута",
+      "title": "The Nusa Dua стала первым районом Индонезии с сертификатом GSTC для дестинаций",
+      "summary": "Туристический район The Nusa Dua под управлением ITDC 13 декабря 2026 года получил сертификат Global Sustainable Tourism Council (GSTC) для дестинаций — первый в Индонезии.",
+      "body": [
+        {
+          "p": "Туристический район The Nusa Dua в округе Бадунг получил сертификат Global Sustainable Tourism Council (GSTC) для дестинаций на церемонии в Wantilan, Management Office The Nusa Dua, в воскресенье, 13 декабря 2026 года. По словам управляющей компании InJourney Tourism Development Corporation (ITDC), The Nusa Dua стала первым районом Индонезии, сертифицированным по этому международному стандарту устойчивого туризма."
+        },
+        {
+          "h": "Главные факты"
+        },
+        {
+          "ul": [
+            "Сертификация охватывает четыре направления: устойчивое управление дестинацией, социальную и экономическую пользу для местных жителей, сохранение культурного наследия и защиту окружающей среды.",
+            "И. о. президент-директора ITDC Ахмад Фаджар связал это достижение с философией Три Хита Карана.",
+            "Представитель оценщика Control Union Гаян Веджесиривардана заявил, что оценка была объективной и основана на подтверждённой практике на месте.",
+            "Надзорный аудит GSTC для дестинаций запланирован на 2027 год для контроля дальнейшего соответствия.",
+            "За несколько дней до этого, 10 декабря 2026 года, ITDC провела мероприятие благодарности для отелей и арендаторов The Nusa Dua, чтобы укрепить сотрудничество и сохранить качество сервиса в районе."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей, инвесторов и владельцев земли"
+        },
+        {
+          "p": "Нуса-Дуа — один из старейших спланированных курортных районов Бали, граничащий с Беноа, Унгасаном, Кутухом и Джимбараном. Такая международная сертификация укрепляет имидж района в глазах премиальных туристов, гостиничных операторов и иностранных покупателей, которые всё больше обращают внимание на устойчивость. Для Bali Are Property (независимое агентство с 2009 года) это позитивный сигнал для недвижимости вокруг Нуса-Дуа, особенно арендных вилл для семей и гостей MICE. Однако стоимость объекта по-прежнему зависит от юридического статуса, подъезда и разумной цены за м², поэтому сравните несколько объектов перед решением."
+        },
+        {
+          "note": "Это не инвестиционная рекомендация."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tol-pekutatan-mengwi-tender-2027-usulan-jalur-utara",
+    "date": "2026-12-14",
+    "ig": {
+      "stat": "±42 km",
+      "statL": "rencana panjang tol Pekutatan–Mengwi, dari semula ±96 km",
+      "h": "Tol Bali jadi Pekutatan–Mengwi, tender ditargetkan 2027",
+      "pts": [
+        "Gilimanuk–Pekutatan batal ditol, diganti pelebaran jalan nasional",
+        "Fraksi Golkar DPRD Bali usul rute utara Gilimanuk–Seririt–Soka",
+        "Koster: usulan baru wajib tertulis dengan kajian yang kuat"
+      ],
+      "arti": "Akses Tabanan dan Jembrana bisa membaik; pastikan rute final sebelum membeli lahan dekat rencana tol."
+    },
+    "sources": [
+      {
+        "t": "IDN Times Bali – Rute Tol Gilimanuk Dipersoalkan, Gubernur Koster Minta Kajian Kuat (8 Des 2026)",
+        "u": "https://bali.idntimes.com/news/bali/rute-tol-gilimanuk-dipersoalkan-gubernur-koster-minta-kajian-kuat-00-pfsg1-x56s95"
+      },
+      {
+        "t": "Radar Banyuwangi – DPRD Bali Usul Tol Gilimanuk-Mengwi Dialihkan ke Jalur Utara Bali, Ini Alasannya (8 Des 2026)",
+        "u": "https://radarbanyuwangi.jawapos.com/nasional/2612080017/dprd-bali-usul-tol-gilimanuk-mengwi-dialihkan-ke-jalur-utara-bali-ini-alasannya"
+      }
+    ],
+    "id": {
+      "tag": "Infrastruktur",
+      "title": "Tol Bali kini Pekutatan–Mengwi dengan tender 2027, DPRD usul jalur utara Gilimanuk–Seririt–Soka",
+      "summary": "Gubernur Wayan Koster menegaskan ruas Gilimanuk–Pekutatan tidak lagi dibangun sebagai tol; tol yang dikerjakan adalah Pekutatan–Mengwi dengan tender direncanakan 2027. Fraksi Golkar DPRD Bali mengusulkan rute alternatif lewat utara.",
+      "body": [
+        {
+          "p": "Dalam rapat paripurna DPRD Bali pada Senin, 7 Desember 2026, anggota Fraksi Golkar Agung Bagus Tri Candra Arka meminta Gubernur Wayan Koster mempertimbangkan perubahan rute tol menjadi Gilimanuk–Seririt–Soka, melewati Jembrana, Buleleng, dan Tabanan."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Menurut Koster, sudah diputuskan ruas Gilimanuk–Pekutatan tidak dibangun tol; jalan nasional yang ada akan dilebarkan dan ditingkatkan.",
+            "Tol yang direncanakan membentang dari Pekutatan (Jembrana) ke Mengwi (Badung). Radar Banyuwangi mencatat panjangnya sekitar 42 km, turun dari sekitar 96 km pada rencana awal.",
+            "Tender tol Pekutatan–Mengwi direncanakan pada 2027, sesuai paparan Kementerian PU di rapat Komisi V DPR RI yang disampaikan Koster.",
+            "Golkar menilai rute utara dapat membuka akses ke Lovina, Singaraja, Kintamani, Amed, Tulamben, dan Padang Bai, serta mengurangi ketimpangan; disebutkan sekitar 95% investasi Bali terpusat di Sarbagita.",
+            "Koster meminta usulan baru diajukan tertulis dengan argumentasi dan kajian yang kuat, karena proses perencanaan sudah berjalan dan tender segera dimulai."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer, investor, dan pemilik lahan"
+        },
+        {
+          "p": "Tol akan memperpendek waktu tempuh dari barat Bali ke koridor Mengwi, pintu menuju Canggu, Kerobokan, dan Denpasar. Lahan di Tabanan dan Jembrana di sekitar rencana tol biasanya cepat dilirik spekulan begitu kabar tender muncul. Bali Are Property (agen properti independen sejak 2009) menyarankan calon buyer tidak membeli hanya berdasarkan isu: tunggu penetapan lokasi resmi, cek zona tata ruang dan status lahan (termasuk LP2B), dan waspadai lahan yang mungkin terkena pembebasan. Selama rute masih diperdebatkan, harga yang sudah memasukkan \"premi tol\" perlu ditawar dengan hati-hati."
+        },
+        {
+          "note": "Informasi ini bukan nasihat hukum atau investasi. Rute dan jadwal proyek dapat berubah sesuai keputusan pemerintah."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Infrastructure",
+      "title": "Bali toll road now Pekutatan–Mengwi with a 2027 tender; DPRD proposes a northern Gilimanuk–Seririt–Soka route",
+      "summary": "Governor Wayan Koster said the Gilimanuk–Pekutatan section will no longer be built as a toll road; the planned toll is Pekutatan–Mengwi, with tendering scheduled for 2027. The Golkar faction of the Bali DPRD has proposed an alternative northern route.",
+      "body": [
+        {
+          "p": "At a Bali DPRD plenary session on Monday, 7 December 2026, Golkar faction member Agung Bagus Tri Candra Arka asked Governor Wayan Koster to consider changing the toll route to Gilimanuk–Seririt–Soka, through Jembrana, Buleleng and Tabanan."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "According to Koster, it has been decided that the Gilimanuk–Pekutatan section will not be a toll road; the existing national road will be widened and upgraded.",
+            "The planned toll runs from Pekutatan (Jembrana) to Mengwi (Badung). Radar Banyuwangi reports its length at about 42 km, down from about 96 km in the original plan.",
+            "Tendering for the Pekutatan–Mengwi toll is planned for 2027, according to the Ministry of Public Works at a DPR RI Commission V hearing, as relayed by Koster.",
+            "Golkar argues a northern route could open access to Lovina, Singaraja, Kintamani, Amed, Tulamben and Padang Bai and reduce inequality, citing that about 95% of Bali's investment is concentrated in Sarbagita.",
+            "Koster asked that any new proposal be submitted in writing with strong arguments and studies, because planning is already underway and the tender is about to begin."
+          ]
+        },
+        {
+          "h": "What it means for buyers, investors and landowners"
+        },
+        {
+          "p": "The toll will cut travel time from western Bali to the Mengwi corridor, the gateway to Canggu, Kerobokan and Denpasar. Land in Tabanan and Jembrana near a planned toll often attracts speculators as soon as tender news appears. Bali Are Property (an independent agency since 2009) advises buyers not to buy on rumours alone: wait for the official route determination, check the spatial zoning and land status (including LP2B farmland protection), and watch out for land that may be subject to acquisition. While the route is still being debated, prices that already include a \"toll premium\" should be negotiated carefully."
+        },
+        {
+          "note": "This is not legal or investment advice. Project routes and schedules may change according to government decisions."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Инфраструктура",
+      "title": "Платная трасса Бали теперь Пекутатан–Менгви с тендером в 2027 году; DPRD предлагает северный маршрут Гилиманук–Серирит–Сока",
+      "summary": "Губернатор Ваян Костер заявил, что участок Гилиманук–Пекутатан больше не будет строиться как платная дорога; планируется трасса Пекутатан–Менгви, тендер намечен на 2027 год. Фракция Golkar в DPRD Бали предложила альтернативный северный маршрут.",
+      "body": [
+        {
+          "p": "На пленарном заседании DPRD Бали в понедельник, 7 декабря 2026 года, член фракции Golkar Агунг Багус Три Чандра Арка попросил губернатора Ваяна Костера рассмотреть изменение маршрута трассы на Гилиманук–Серирит–Сока через Джембрану, Булеленг и Табанан."
+        },
+        {
+          "h": "Главные факты"
+        },
+        {
+          "ul": [
+            "По словам Костера, уже решено, что участок Гилиманук–Пекутатан не будет платной дорогой; существующую национальную дорогу расширят и модернизируют.",
+            "Планируемая трасса проходит от Пекутатана (Джембрана) до Менгви (Бадунг). По данным Radar Banyuwangi, её длина около 42 км вместо примерно 96 км в первоначальном плане.",
+            "Тендер на трассу Пекутатан–Менгви запланирован на 2027 год — так Министерство общественных работ сообщило на слушаниях Комиссии V DPR RI, как передал Костер.",
+            "Golkar считает, что северный маршрут откроет доступ к Ловине, Сингарадже, Кинтамани, Амеду, Туламбену и Паданг-Баю и сократит неравенство, указывая, что около 95% инвестиций Бали сосредоточено в Сарбагите.",
+            "Костер попросил подавать новые предложения письменно, с вескими аргументами и исследованиями, поскольку планирование уже идёт и тендер скоро начнётся."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей, инвесторов и владельцев земли"
+        },
+        {
+          "p": "Трасса сократит время в пути с запада Бали до коридора Менгви — ворот в Чангу, Керобокан и Денпасар. Земля в Табанане и Джембране рядом с планируемой трассой часто привлекает спекулянтов сразу после новостей о тендере. Bali Are Property (независимое агентство с 2009 года) советует не покупать только на слухах: дождитесь официального утверждения трассы, проверьте зонирование и статус земли (включая охрану сельхозземель LP2B) и учитывайте риск изъятия участка под строительство. Пока маршрут обсуждается, к ценам, уже включающим «премию за трассу», стоит подходить осторожно."
+        },
+        {
+          "note": "Это не юридическая и не инвестиционная рекомендация. Маршрут и сроки проекта могут измениться по решению властей."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "okupansi-hotel-badung-nataru-2026-95-100-persen",
+    "date": "2026-12-14",
+    "ig": {
+      "stat": "95–100%",
+      "statL": "proyeksi okupansi hotel Badung saat puncak Natal & Tahun Baru",
+      "h": "PHRI: okupansi hotel Badung bisa 95–100% saat Nataru",
+      "pts": [
+        "Per 7 Des 2026 okupansi awal bulan sekitar 60% (data PHRI Badung)",
+        "Puncak libur diperkirakan 27 Desember 2026 – 5 Januari 2027",
+        "BPS: wisnus ke Bali Jan–Okt 2026 naik 4,58% dari tahun lalu"
+      ],
+      "arti": "Musim puncak penting bagi pendapatan villa sewa; pastikan izin lengkap agar bisa menikmatinya dengan tenang."
+    },
+    "sources": [
+      {
+        "t": "Balinetizen – Libur Akhir Tahun 2026, Okupansi Hotel di Badung Diprediksi Capai 100 Persen (10 Des 2026)",
+        "u": "https://www.balinetizen.com/libur-akhir-tahun-2026-okupansi-hotel-di-badung-diprediksi-capai-100-persen/"
+      }
+    ],
+    "id": {
+      "tag": "Pasar hotel",
+      "title": "PHRI Bali proyeksikan okupansi hotel di Badung 95–100% saat puncak libur Natal dan Tahun Baru",
+      "summary": "PHRI Bali memperkirakan tingkat hunian hotel di Kabupaten Badung mencapai 95–100% pada puncak libur Natal dan Tahun Baru 2026–2027, naik dari sekitar 60% di awal Desember.",
+      "body": [
+        {
+          "p": "Perhimpunan Hotel dan Restoran Indonesia (PHRI) Bali optimistis menyambut musim libur akhir tahun. Sekretaris PHRI Bali Perry Markus menyebut industri pariwisata Bali siap menghadapi lonjakan kunjungan."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Okupansi hotel di Badung pada puncak Natal dan Tahun Baru 2026–2027 diproyeksikan 95–100%.",
+            "Data PHRI Badung per 7 Desember 2026 menunjukkan okupansi awal bulan sekitar 60%.",
+            "Puncak kunjungan diperkirakan berlangsung 27 Desember 2026 sampai 5 Januari 2027; sebagian wisatawan datang lebih awal untuk Natal, sebagian untuk malam Tahun Baru.",
+            "Menurut BPS, kunjungan wisatawan nusantara ke Bali Januari–Oktober 2026 naik 4,58% dibanding periode yang sama 2025.",
+            "Perry mengingatkan keberhasilan pariwisata tidak hanya diukur dari jumlah kunjungan atau okupansi, tetapi juga lama tinggal, belanja per wisatawan, dan manfaat langsung bagi warga lokal."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer, investor, dan pemilik lahan"
+        },
+        {
+          "p": "Badung, yang mencakup Kuta, Kuta Utara, dan Kuta Selatan, adalah pusat akomodasi Bali. Okupansi mendekati penuh di musim puncak menunjukkan permintaan menginap tetap kuat, tetapi angka awal Desember sekitar 60% juga mengingatkan bahwa okupansi tidak tinggi sepanjang tahun. Bali Are Property (agen properti independen sejak 2009) menyarankan investor villa menghitung pendapatan dengan rata-rata tahunan, bukan angka puncak, dan memastikan villa memiliki izin usaha akomodasi yang lengkap agar tetap aman beroperasi saat pengawasan diperketat di musim ramai."
+        },
+        {
+          "note": "Informasi ini bukan nasihat investasi. Kinerja sewa setiap properti berbeda."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Hotel market",
+      "title": "PHRI Bali projects 95–100% hotel occupancy in Badung at the Christmas and New Year peak",
+      "summary": "PHRI Bali expects hotel occupancy in Badung Regency to reach 95–100% at the peak of the 2026–2027 Christmas and New Year holidays, up from around 60% in early December.",
+      "body": [
+        {
+          "p": "The Indonesian Hotel and Restaurant Association (PHRI) Bali is optimistic about the year-end holiday season. PHRI Bali Secretary Perry Markus said Bali's tourism industry is ready for the surge in visitors."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "Hotel occupancy in Badung at the 2026–2027 Christmas and New Year peak is projected at 95–100%.",
+            "PHRI Badung data as of 7 December 2026 show early-month occupancy of around 60%.",
+            "The peak is expected from 27 December 2026 to 5 January 2027; some tourists arrive early for Christmas, others for New Year's Eve.",
+            "According to BPS, domestic tourist visits to Bali in January–October 2026 rose 4.58% compared with the same period of 2025.",
+            "Perry noted that tourism success should not be measured only by arrivals or occupancy, but also by length of stay, spending per tourist and direct benefits to local residents."
+          ]
+        },
+        {
+          "h": "What it means for buyers, investors and landowners"
+        },
+        {
+          "p": "Badung, which covers Kuta, North Kuta and South Kuta, is Bali's accommodation hub. Near-full occupancy at peak season shows that demand for stays remains strong, but the early-December figure of around 60% is also a reminder that occupancy is not high all year. Bali Are Property (an independent agency since 2009) advises villa investors to model income on annual averages rather than peak figures, and to make sure the villa has a complete accommodation business licence so it can operate safely when inspections are stepped up in the busy season."
+        },
+        {
+          "note": "This is not investment advice. Rental performance differs for each property."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Гостиничный рынок",
+      "title": "PHRI Бали прогнозирует загрузку отелей Бадунга 95–100% в пик рождественских и новогодних праздников",
+      "summary": "PHRI Бали ожидает, что загрузка отелей в округе Бадунг достигнет 95–100% в пик праздников Рождества и Нового года 2026–2027, против примерно 60% в начале декабря.",
+      "body": [
+        {
+          "p": "Ассоциация отелей и ресторанов Индонезии (PHRI) Бали с оптимизмом встречает сезон новогодних праздников. Секретарь PHRI Бали Перри Маркус заявил, что туристическая отрасль Бали готова к наплыву гостей."
+        },
+        {
+          "h": "Главные факты"
+        },
+        {
+          "ul": [
+            "Загрузка отелей Бадунга в пик Рождества и Нового года 2026–2027 прогнозируется на уровне 95–100%.",
+            "По данным PHRI Бадунга на 7 декабря 2026 года, загрузка в начале месяца составляла около 60%.",
+            "Пик ожидается с 27 декабря 2026 года по 5 января 2027 года: часть туристов приезжает заранее к Рождеству, часть — к новогодней ночи.",
+            "По данным BPS, число поездок внутренних туристов на Бали в январе–октябре 2026 года выросло на 4,58% по сравнению с тем же периодом 2025 года.",
+            "Перри отметил, что успех туризма нельзя измерять только числом визитов или загрузкой — важны также продолжительность пребывания, расходы на одного туриста и прямая польза для местных жителей."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей, инвесторов и владельцев земли"
+        },
+        {
+          "p": "Бадунг, куда входят Кута, Северная Кута и Южная Кута, — центр размещения на Бали. Почти полная загрузка в пиковый сезон показывает, что спрос на проживание остаётся высоким, но показатель около 60% в начале декабря напоминает: загрузка высока не круглый год. Bali Are Property (независимое агентство с 2009 года) советует инвесторам в виллы рассчитывать доход по среднегодовым показателям, а не по пиковым, и убедиться, что у виллы есть полная лицензия на бизнес по размещению, чтобы спокойно работать, когда в сезон усиливаются проверки."
+        },
+        {
+          "note": "Это не инвестиционная рекомендация. Доходность аренды у каждого объекта своя."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "revisi-rtrw-denpasar-2026-2046-sawah-322-hektare",
+    "date": "2026-12-14",
+    "ig": {
+      "stat": "322 ha",
+      "statL": "sawah Denpasar disebut beralih ke non-pertanian di revisi RTRW (analisis WALHI Bali)",
+      "h": "Revisi RTRW Denpasar 2026–2046 dikritik soal sawah 322 ha",
+      "pts": [
+        "322,92 ha (25,17%) sawah aktual dialihkan ke non-pertanian",
+        "KEKAL, FRONTIER & WALHI Bali nilai konsultasi publik cacat prosedur",
+        "Tuntutan: KLHS dibuka lengkap & konsultasi publik II diulang"
+      ],
+      "arti": "Zonasi Denpasar bisa berubah; cek KKPR dan tata ruang terbaru sebelum membeli lahan sawah untuk dibangun."
+    },
+    "sources": [
+      {
+        "t": "Balinetizen – KEKAL, FRONTIER dan WALHI Bali Kritisi Revisi RTRW Denpasar: Sawah Hilang 322 Hektar, Konsultasi Publik Dinilai Cacat Prosedur (13 Des 2026)",
+        "u": "https://www.balinetizen.com/kekal-frontier-dan-walhi-bali-kritisi-revisi-rtrw-denpasar-sawah-hilang-322-hektar-konsultasi-publik-dinilai-cacat-prosedur/"
+      }
+    ],
+    "id": {
+      "tag": "Tata ruang",
+      "title": "Revisi RTRW Denpasar 2026–2046 dikritik: 322 hektare sawah disebut beralih fungsi, konsultasi publik dinilai cacat prosedur",
+      "summary": "Pemkot Denpasar sedang merevisi Rencana Tata Ruang Wilayah (RTRW) 2026–2046. KEKAL Bali, FRONTIER Bali, dan WALHI Bali menyebut sekitar 322 hektare sawah aktual akan beralih ke penggunaan non-pertanian.",
+      "body": [
+        {
+          "p": "Pemerintah Kota Denpasar sedang meninjau dan merevisi RTRW untuk periode 2026–2046. Pada Sabtu, 12 Desember 2026, KEKAL Bali, FRONTIER Bali, dan WALHI Bali menggelar diskusi publik di Sumerta Kelod, Denpasar Selatan, untuk mengkritisi rancangan tersebut."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Analisis ahli geografi lingkungan WALHI Bali, Ida Bagus Arya Yoga Bharata, menemukan 322,92 hektare (25,17%) sawah aktual dialihkan ke penggunaan non-pertanian.",
+            "Sebanyak 322,70 hektare (25,15%) diindikasikan menjadi lahan terbangun yang menurut WALHI dapat memperparah banjir di Denpasar.",
+            "WALHI menilai dokumen KLHS (Kajian Lingkungan Hidup Strategis) tidak dapat diakses sejak awal penyusunan raperda, dan Konsultasi Publik I dan II oleh Dinas PUPR tidak mengundang perwakilan desa adat dan subak.",
+            "Tiga tuntutan: membuka paket KLHS lengkap paling lambat 30 hari sebelum konsultasi berikutnya, mengulang Konsultasi Publik II dengan tabel tanggapan atas setiap masukan, dan menggelar konsultasi di wilayah terdampak.",
+            "Pengkritik mengaitkan keterlibatan desa adat dan subak dengan kebijakan Gubernur Wayan Koster melindungi lahan pertanian pangan berkelanjutan (LP2B)."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer, investor, dan pemilik lahan"
+        },
+        {
+          "p": "RTRW menentukan zona apa yang boleh dibangun di setiap bidang tanah. Revisi bisa membuka sawah untuk permukiman atau usaha, tetapi juga bisa diubah lagi bila keberatan publik diterima, dan lahan yang ditetapkan sebagai LP2B tidak boleh dialihfungsikan. Bali Are Property (agen properti independen sejak 2009) menyarankan calon buyer di Denpasar tidak berasumsi sawah pasti bisa dibangun: minta pengecekan KKPR atau informasi tata ruang resmi, jangan membayar lunas sebelum zonasi jelas, dan perhatikan juga risiko banjir di lahan rendah."
+        },
+        {
+          "note": "Informasi ini bukan nasihat hukum. Data alih fungsi berasal dari analisis WALHI Bali; rancangan RTRW masih dapat berubah sebelum ditetapkan."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Spatial planning",
+      "title": "Denpasar's 2026–2046 spatial plan revision criticised: 322 hectares of rice fields said to be converted, public consultation called procedurally flawed",
+      "summary": "Denpasar City Government is revising its 2026–2046 Regional Spatial Plan (RTRW). KEKAL Bali, FRONTIER Bali and WALHI Bali say about 322 hectares of actual rice fields would shift to non-agricultural use.",
+      "body": [
+        {
+          "p": "Denpasar City Government is reviewing and revising its RTRW for 2026–2046. On Saturday, 12 December 2026, KEKAL Bali, FRONTIER Bali and WALHI Bali held a public discussion in Sumerta Kelod, South Denpasar, to critique the draft."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "An analysis by WALHI Bali environmental geographer Ida Bagus Arya Yoga Bharata found 322.92 hectares (25.17%) of actual rice fields being converted to non-agricultural use.",
+            "A further 322.70 hectares (25.15%) is indicated as built-up land, which WALHI says could worsen flooding in Denpasar.",
+            "WALHI says the KLHS (Strategic Environmental Assessment) document was not accessible from the start of drafting, and that Public Consultations I and II run by the Public Works and Spatial Planning Office did not invite customary village (desa adat) and subak representatives.",
+            "Three demands: publish the full KLHS package at least 30 days before the next consultation, repeat Public Consultation II with a response table for every input, and hold consultations in affected areas.",
+            "Critics linked the involvement of customary villages and subak to Governor Wayan Koster's policy of protecting sustainable food farmland (LP2B)."
+          ]
+        },
+        {
+          "h": "What it means for buyers, investors and landowners"
+        },
+        {
+          "p": "The RTRW determines what may be built on each plot. A revision can open rice fields to housing or business, but it can also change again if public objections are accepted, and land designated as LP2B cannot be converted. Bali Are Property (an independent agency since 2009) advises buyers in Denpasar not to assume a rice field can be built on: request a KKPR check or official spatial-planning information, do not pay in full before the zoning is clear, and also consider flood risk on low-lying land."
+        },
+        {
+          "note": "This is not legal advice. The conversion figures come from WALHI Bali's analysis; the draft RTRW may still change before it is enacted."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Зонирование",
+      "title": "Пересмотр генплана Денпасара на 2026–2046 годы критикуют: 322 гектара рисовых полей могут сменить назначение, общественные консультации названы проведёнными с нарушениями",
+      "summary": "Администрация Денпасара пересматривает Региональный план территориального развития (RTRW) на 2026–2046 годы. KEKAL Bali, FRONTIER Bali и WALHI Bali заявляют, что около 322 гектаров действующих рисовых полей перейдут под несельскохозяйственное использование.",
+      "body": [
+        {
+          "p": "Администрация Денпасара проводит пересмотр RTRW на период 2026–2046 годов. В субботу, 12 декабря 2026 года, KEKAL Bali, FRONTIER Bali и WALHI Bali провели публичную дискуссию в Сумерта-Келод (Южный Денпасар) с критикой проекта."
+        },
+        {
+          "h": "Главные факты"
+        },
+        {
+          "ul": [
+            "Анализ эколога-географа WALHI Bali Иды Багуса Арьи Йоги Бхараты показал, что 322,92 гектара (25,17%) действующих рисовых полей переводятся под несельскохозяйственное использование.",
+            "Ещё 322,70 гектара (25,15%) обозначены как застраиваемые земли, что, по мнению WALHI, может усилить наводнения в Денпасаре.",
+            "WALHI указывает, что документ KLHS (стратегическая экологическая оценка) был недоступен с начала подготовки проекта, а Общественные консультации I и II, проведённые Управлением общественных работ и территориального планирования, прошли без представителей традиционных деревень (desa adat) и субаков.",
+            "Три требования: опубликовать полный пакет KLHS не позднее чем за 30 дней до следующей консультации, повторить Общественную консультацию II с таблицей ответов на каждое предложение и провести консультации в затронутых районах.",
+            "Критики связали участие традиционных деревень и субаков с политикой губернатора Ваяна Костера по защите устойчивых сельхозземель (LP2B)."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей, инвесторов и владельцев земли"
+        },
+        {
+          "p": "RTRW определяет, что можно строить на каждом участке. Пересмотр может открыть рисовые поля под жильё или бизнес, но может и снова измениться, если возражения общественности будут приняты, а земли со статусом LP2B переводить нельзя. Bali Are Property (независимое агентство с 2009 года) советует покупателям в Денпасаре не исходить из того, что на рисовом поле точно можно строить: запросите проверку KKPR или официальную информацию о зонировании, не платите полностью до прояснения зоны и учитывайте риск подтопления на низинных участках."
+        },
+        {
+          "note": "Это не юридическая консультация. Данные о смене назначения земель — из анализа WALHI Bali; проект RTRW ещё может измениться до утверждения."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "pungutan-wisatawan-asing-bali-rp368-miliar-november-2026",
+    "date": "2026-12-14",
+    "ig": {
+      "stat": "Rp368 M",
+      "statL": "penerimaan pungutan wisatawan asing Bali hingga 30 November 2026",
+      "h": "Pungutan wisman Bali Rp368 miliar, kepatuhan naik 38–40%",
+      "pts": [
+        "Hampir setara total 2025 (Rp369 miliar); target 2026 Rp500 miliar",
+        "Tingkat bayar: 32% (2024), 34,8% (2025), ±38–40% (akhir Nov 2026)",
+        "Wisman 2026 sudah 6,4 juta, target 7 juta diperkirakan tercapai"
+      ],
+      "arti": "Pelaku akomodasi akan dilibatkan sebagai titik bayar; siapkan info pungutan bagi tamu villa Anda."
+    },
+    "sources": [
+      {
+        "t": "ANTARA Bali – Penerimaan pungutan wisatawan asing (PWA) di Bali tembus Rp368 miliar (9 Des 2026)",
+        "u": "https://bali.antaranews.com/berita/421271/penerimaan-pungutan-wisatawan-asing-pwa-di-bali-tembus-rp368-miliar"
+      }
+    ],
+    "id": {
+      "tag": "Pariwisata",
+      "title": "Pungutan wisatawan asing Bali tembus Rp368 miliar per akhir November 2026, kepatuhan bayar naik ke 38–40%",
+      "summary": "Dinas Pariwisata Bali mencatat penerimaan pungutan wisatawan asing (PWA) lebih dari Rp368 miliar hingga 30 November 2026, hampir setara total 2025, dengan target 2026 Rp500 miliar.",
+      "body": [
+        {
+          "p": "Kepala Dinas Pariwisata Provinsi Bali I Wayan Sumarajaya melaporkan penerimaan pungutan wisatawan asing (PWA) tahun 2026 mencapai lebih dari Rp368 miliar per 30 November 2026."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Angka ini hampir menyamai total penerimaan 2025 yang lebih dari Rp369 miliar.",
+            "Tingkat kepatuhan bayar terus naik: 32% pada 2024 (penerimaan lebih dari Rp318 miliar), 34,8% pada 2025, dan diperkirakan 38–40% per akhir November 2026.",
+            "Target penerimaan PWA 2026 adalah Rp500 miliar; menurut Dispar Bali masih diperlukan upaya tambahan untuk mencapainya.",
+            "Sosialisasi selama ini melibatkan agen perjalanan daring (OTA), maskapai, dan konsulat, dan akan diperluas ke pelaku usaha pariwisata yang bisa menjadi titik pembayaran atau mitra.",
+            "Kunjungan wisman 2026 disebut sudah 6,4 juta dan target 7 juta diperkirakan tercapai hingga akhir tahun."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer, investor, dan pemilik lahan"
+        },
+        {
+          "p": "Kepatuhan bayar yang terus naik menunjukkan pungutan wisatawan asing makin menjadi bagian rutin perjalanan ke Bali. Karena Dispar berencana melibatkan pelaku usaha sebagai titik pembayaran, pemilik villa dan pengelola akomodasi sebaiknya bersiap memberi informasi PWA kepada tamu asing. Bali Are Property (agen properti independen sejak 2009) juga mencatat angka kunjungan wisman yang menuju target 7 juta sebagai sinyal permintaan yang stabil bagi villa sewa."
+        },
+        {
+          "note": "Informasi ini bukan nasihat hukum atau investasi."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Tourism",
+      "title": "Bali's foreign tourist levy tops Rp368 billion by end-November 2026, payment compliance rises to 38–40%",
+      "summary": "The Bali Tourism Office recorded foreign tourist levy (PWA) receipts of more than Rp368 billion as of 30 November 2026, nearly equal to the full 2025 total, against a 2026 target of Rp500 billion.",
+      "body": [
+        {
+          "p": "Bali Provincial Tourism Office head I Wayan Sumarajaya reported that 2026 foreign tourist levy (PWA) receipts reached more than Rp368 billion as of 30 November 2026."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "The figure nearly matches the full 2025 total of more than Rp369 billion.",
+            "Payment compliance keeps rising: 32% in 2024 (receipts of more than Rp318 billion), 34.8% in 2025, and an estimated 38–40% as of late November 2026.",
+            "The 2026 PWA target is Rp500 billion; according to the tourism office, more effort is needed to reach it.",
+            "Outreach so far has involved online travel agents (OTAs), airlines and consulates, and will be expanded to tourism businesses that could act as payment points or partners.",
+            "Foreign arrivals in 2026 are said to have reached 6.4 million, and the 7 million target is expected to be met by year-end."
+          ]
+        },
+        {
+          "h": "What it means for buyers, investors and landowners"
+        },
+        {
+          "p": "Steadily rising compliance shows that the foreign tourist levy is becoming a routine part of travelling to Bali. Because the tourism office plans to involve businesses as payment points, villa owners and accommodation managers should be ready to inform foreign guests about the PWA. Bali Are Property (an independent agency since 2009) also sees foreign arrivals heading towards the 7 million target as a signal of stable demand for rental villas."
+        },
+        {
+          "note": "This is not legal or investment advice."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Туризм",
+      "title": "Туристический сбор с иностранцев на Бали к концу ноября 2026 года превысил Rp368 млрд, уровень оплаты вырос до 38–40%",
+      "summary": "Управление туризма Бали зафиксировало поступления туристического сбора с иностранцев (PWA) более Rp368 млрд на 30 ноября 2026 года — почти столько же, сколько за весь 2025 год; цель на 2026 год — Rp500 млрд.",
+      "body": [
+        {
+          "p": "Глава Управления туризма провинции Бали И Ваян Сумараджая сообщил, что поступления туристического сбора с иностранцев (PWA) за 2026 год на 30 ноября 2026 года превысили Rp368 млрд."
+        },
+        {
+          "h": "Главные факты"
+        },
+        {
+          "ul": [
+            "Сумма почти равна итогу 2025 года — более Rp369 млрд.",
+            "Доля оплативших сбор растёт: 32% в 2024 году (поступления более Rp318 млрд), 34,8% в 2025 году и, по оценке, 38–40% на конец ноября 2026 года.",
+            "Цель по PWA на 2026 год — Rp500 млрд; по словам управления туризма, для её достижения нужны дополнительные усилия.",
+            "Информационная работа до сих пор велась с онлайн-турагентствами (OTA), авиакомпаниями и консульствами и будет расширена на туристический бизнес, который может стать точками оплаты или партнёрами.",
+            "Число иностранных туристов в 2026 году, по данным управления, уже 6,4 млн, и цель в 7 млн, как ожидается, будет достигнута к концу года."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей, инвесторов и владельцев земли"
+        },
+        {
+          "p": "Постоянный рост доли оплативших показывает, что туристический сбор с иностранцев становится привычной частью поездки на Бали. Поскольку управление туризма планирует привлечь бизнес в качестве точек оплаты, владельцам вилл и управляющим стоит быть готовыми информировать иностранных гостей о PWA. Bali Are Property (независимое агентство с 2009 года) также видит в приближении турпотока к цели в 7 млн сигнал стабильного спроса на арендные виллы."
+        },
+        {
+          "note": "Это не юридическая и не инвестиционная рекомендация."
+        }
+      ]
+    }
+  },
+  {
     "slug": "wisman-bali-oktober-2026-okupansi-hotel-tertinggi",
     "date": "2026-12-07",
     "ig": {
