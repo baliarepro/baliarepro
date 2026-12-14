@@ -160,6 +160,56 @@ function parseRp(t) {
   const idAreas = AR.areaList(idCards.map((c) => ({ ...c, total: prices[c.slug] })));
   const areasFor = (L) => idAreas.map((a) => ({ ...a, cards: a.cards.map((c) => ({ ...out[L].cards.find((x) => x.slug === c.slug), total: prices[c.slug] })) }));
   const areaOf = (slug) => idAreas.filter((a) => a.cards.some((c) => c.slug === slug)).pop(); // paling spesifik
+
+  // ---------- Feed listing untuk portal (Lamudi dll.) — permintaan pemilik 14 Des 2026 ----------
+  const writeFeed = () =>
+  // feed.xml + feed.json di root: semua listing tampil & belum terjual (listing yang laku/diturunkan hilang dari feed = turun di portal).
+  // Villa/rumah/komersial: alamat hanya patokan area (tanpa alamat lengkap/titik peta); link Maps hanya untuk tanah.
+  {
+    const xe = (v) => String(v == null ? "" : v).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    const meta = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "tools/listing-meta.json"), "utf8")); } catch (e) { return {}; } })();
+    const TYPE = { tanah: "land", villa: "villa", rumah: "house", komersial: "commercial" };
+    const num = (t) => { const m = String(t || "").replace(/\./g, "").replace(",", ".").match(/[\d.]+/); return m ? parseFloat(m[0]) : null; };
+    const spec = (c, re) => (c.specs.find(([n]) => re.test(n)) || [])[1] || "";
+    const enOf = Object.fromEntries(out.en.cards.map((c) => [c.slug, c]));
+    const items = idCards.filter((c) => !c.sold && !/data-status="hidden"/.test(c.cardHtml)).map((c) => {
+      const all = c.cardHtml.replace(/<[^>]+>/g, " ");
+      const hlLab = (c.cardHtml.match(/<div class="hl"><small>([^<]*)<\/small>/) || c.cardHtml.match(/<div[^>]*><small>([^<]*)<\/small><b>/) || [])[1] || "";
+      const status = spec(c, /^Status$/i), labels = [...c.cardHtml.matchAll(/<small>([^<]*)<\/small><b>/g)].map((m) => m[1]).join(" | ");
+      const rent = /sewa|per tahun|\/th/i.test(hlLab) && !/leasehold/i.test(hlLab);
+      const lease = /leasehold/i.test(hlLab) || (/leasehold/i.test(status) && !/freehold|SHM/i.test(status + hlLab));
+      const offer = rent ? "rent" : lease ? "leasehold" : "sale";
+      const yrs = ((hlLab + " " + status).match(/(\d{1,2})\s*(tahun|th\b|years?)/i) || [])[1];
+      const usd = (c.priceBs.find((t) => /US\$|USD/.test(t)) || "").replace(/[^\d]/g, "");
+      const kab = (c.areaSub.match(/(Kabupaten|Kota)\s+([^·]+)/) || [])[2] || "";
+      const eb = c.eyebrow.split("·").map((x) => x.trim()).filter(Boolean);
+      const maps = c.typeKey === "tanah" ? ((c.cardHtml.match(/href="(https:\/\/(?:www\.)?(?:google\.[^"]*\/maps|maps\.app\.goo\.gl|goo\.gl\/maps)[^"]*)"/) || [])[1] || "") : "";
+      const en = enOf[c.slug] || {};
+      return { id: c.slug, url: url("id", "listing/" + c.slug + ".html"), url_en: url("en", "listing/" + c.slug + ".html"), url_ru: url("ru", "listing/" + c.slug + ".html"),
+        type: TYPE[c.typeKey] || c.typeKey, offer, title: c.title, title_en: en.title || "", description: c.desc.replace(/\s+/g, " ").trim(), description_en: (en.desc || "").replace(/\s+/g, " ").trim(),
+        price: prices[c.slug] || null, currency: "IDR", price_text: c.priceText.trim(), price_label: hlLab.trim(), price_lines: labels, price_usd: usd ? +usd : null, lease_years: yrs ? +yrs : null,
+        land_m2: num(spec(c, /Luas tanah/i)), building_m2: num(spec(c, /Luas bangunan/i)), bedrooms: num(spec(c, /Kamar tidur/i)), bathrooms: num(spec(c, /Kamar mandi/i)),
+        certificate: spec(c, /Sertifikat|Legalitas/i) || (/SHM/.test(status) ? "SHM" : ""), zoning: spec(c, /^Zona/i),
+        location: { area: eb[0] || "", district: eb[1] || c.areaTitle.replace(/^Area\s+/i, ""), regency: kab.trim(), province: "Bali", country: "ID",
+          address: [eb.join(", "), kab ? "Kab. " + kab.trim() : "", "Bali"].filter(Boolean).join(", "), maps },
+        images: photosOf(c.slug).map((p) => BASE + p), specs: c.specs, added: (meta[c.slug] || {}).added || "", price_drop: (meta[c.slug] || {}).drop ? meta[c.slug].drop.at : "",
+        agent: { name: "Bagoes – Bali Are Property", phone: "+62812868080", whatsapp: "https://wa.me/62812868080", email: "", office: "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237" } };
+    });
+    const gen = new Date().toISOString();
+    fs.writeFileSync(path.join(ROOT, "feed.json"), JSON.stringify({ generated: gen, source: BASE, count: items.length, listings: items }, null, 1) + "\n");
+    const tag = (k, v) => (v === null || v === undefined || v === "" ? "" : `<${k}>${xe(v)}</${k}>`);
+    const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<listings generated="${gen}" source="${BASE}" count="${items.length}">\n` + items.map((x) =>
+      `<listing>${tag("id", x.id)}${tag("url", x.url)}${tag("url_en", x.url_en)}${tag("type", x.type)}${tag("offer", x.offer)}` +
+      `<title lang="id">${xe(x.title)}</title><title lang="en">${xe(x.title_en)}</title><description lang="id">${xe(x.description)}</description><description lang="en">${xe(x.description_en)}</description>` +
+      `<price currency="IDR">${x.price || ""}</price>${tag("price_text", x.price_text)}${tag("price_label", x.price_label)}${tag("price_lines", x.price_lines)}${tag("price_usd", x.price_usd)}${tag("lease_years", x.lease_years)}` +
+      `${tag("land_m2", x.land_m2)}${tag("building_m2", x.building_m2)}${tag("bedrooms", x.bedrooms)}${tag("bathrooms", x.bathrooms)}${tag("certificate", x.certificate)}${tag("zoning", x.zoning)}` +
+      `<location>${tag("area", x.location.area)}${tag("district", x.location.district)}${tag("regency", x.location.regency)}${tag("province", "Bali")}${tag("country", "ID")}${tag("address", x.location.address)}${tag("maps", x.location.maps)}</location>` +
+      `<images>${x.images.map((u) => `<image>${xe(u)}</image>`).join("")}</images>` +
+      `<specs>${x.specs.map(([n, v]) => `<spec name="${xe(n)}">${xe(v)}</spec>`).join("")}</specs>${tag("added", x.added)}${tag("price_drop", x.price_drop)}` +
+      `<agent>${tag("name", x.agent.name)}${tag("phone", x.agent.phone)}${tag("whatsapp", x.agent.whatsapp)}${tag("office", x.agent.office)}</agent></listing>`).join("\n") + "\n</listings>\n";
+    fs.writeFileSync(path.join(ROOT, "feed.xml"), xml);
+    console.log("feed.xml/feed.json:", items.length, "listing");
+  };
   const CALC_BTN = { id: "Hitung biaya beli", en: "Estimate buying costs", ru: "Рассчитать расходы" };
   const calcIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg>';
 
@@ -300,6 +350,7 @@ html[lang=en] .gallery a[data-more]::after{content:attr(data-more) " photos"}htm
       return rp + "?v=" + require("crypto").createHash("md5").update(fs.readFileSync(path.join(ROOT, rp))).digest("hex").slice(0, 8);
     });
   };
+  writeFeed();
   // Foto sampul + jumlah foto untuk kartu katalog bergaya ringkas (cards.js)
   {
     const covers = {};
