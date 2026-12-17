@@ -763,6 +763,87 @@ const PROJECTS = [
       near: ["±2 мин до международных школ", "±5 мин до магазинов и ресторанов", "±7 мин до больницы", "±10 мин до пляжа и порта Санура"],
       devAbout: "Olea Land — девелопер вилл на Бали с 2009 г. (Bale Kuwum, Batanta Villa, Hideaway Jimbaran, Canggu и Goa Gong)."
     }
+  },
+  {
+    slug: "horizon-uluwatu-villas",
+    name: "Horizon Uluwatu Villas",
+    developer: "Horizon Uluwatu Villas",
+    added: "2026-12-17",
+    areaSlug: "pecatu-uluwatu",
+    priceFrom: 5600000000, // presentasi developer "Horizon_Uluwatu_Villas_EN.pdf" (diterima 17 Des 2026)
+    priceDate: { villa: "2026-12-17" },
+    units: { villa: 3 },
+    rows: [
+      { k: "a", beds: "2", size: "160 / 180 m²", price: "Rp5,6 M", status: "limited" }
+    ],
+    id: {
+      tagline: "Villa Modern Organic 2 kamar tidur dengan rooftop sunset di Uluwatu",
+      intro: "Villa 2 lantai bergaya Modern Organic di jantung Uluwatu: ruang tamu double-height 7,4 m, kolam dengan dinding marmer alami, teras kayu ulin, dan rooftop 50 m² dengan bar untuk menikmati sunset. Diserahkan fully furnished, siap huni dan siap disewakan, di zona pariwisata (pink).",
+      area: "Uluwatu, Kuta Selatan",
+      card: "Villa leasehold 2 KT, bangunan 180 m², rooftop 50 m² dengan bar, kolam marmer, fully furnished, zona pariwisata.",
+      kv: [["Kamar", "2 KT"], ["Kepemilikan", "Leasehold 27 th + 25 th"], ["Zona", "Pariwisata (pink)"]],
+      badges: ["Leasehold 27 + 25 th", "Zona pariwisata", "Fully furnished"],
+      stats: [["180 m²", "luas bangunan"], ["50 m²", "rooftop + bar"], ["10,22%", "proyeksi ROI/tahun*"], ["Rp5,6 M", "harga mulai"]],
+      villa: { own: "Leasehold", h: "Villa 2 kamar tidur + rooftop", p: "Lantai bawah: dapur & ruang tamu 51 m² dengan island onyx bercahaya, kamar tamu 20 m² dengan kamar mandi 8 m², gudang, dan guest WC. Lantai atas: master bedroom 23 m² dengan walk-in wardrobe, kamar mandi 7 m², dan balkon 7 m². Di atasnya rooftop 50 m² dengan lounge dan bar.", a: "Luas tanah", av: "160 m²", b: "Luas bangunan", bv: "180 m²" },
+      rowNames: { a: "Villa Horizon · 2 KT + rooftop" },
+      priceCol: "Harga mulai",
+      priceNote: "Harga mulai dari presentasi developer (diterima Desember 2026). Leasehold 27 tahun dengan perpanjangan 25 tahun. Belum termasuk pajak pembeli dan notaris. Ketersediaan terbatas; harga dapat berubah sewaktu-waktu.",
+      direct: "Harga langsung dari developer",
+      priceTag: " · leasehold 27 + 25 th",
+      postNote: "Harga mulai dari developer (Des 2026). Leasehold 27 th + perpanjangan 25 th. Belum termasuk pajak pembeli & notaris.",
+      pillH: "Kenapa Horizon", pillP: "Villa kompak yang dirancang untuk dihuni maupun disewakan.",
+      pillars: [["Lokasi", "Uluwatu", "Pantai Melasti, Dreamland, Nyang Nyang, Nunggalan, Uluwatu, dan Balangan ±9–15 menit naik motor."], ["Legal", "Zona pariwisata", "Lahan di zona pink (Pariwisata) sehingga villa bisa disewakan harian secara legal."], ["Desain", "Double-height 7,4 m", "Ruang tamu setinggi dua lantai, marmer, onyx, kayu ulin dan jati."], ["Proyeksi sewa*", "± Rp573 jt/tahun", "Proyeksi developer: okupansi 70%, tarif Rp3,4 jt/malam, setelah komisi OTA, perawatan, dan pajak."]],
+      wellC: "Termasuk", wellness: ["Fully furnished", "Dapur lengkap & peralatan", "2 AC + AC kamar", "Water heater & filter air", "Mesin cuci"],
+      featH: "Isi & spesifikasi villa",
+      feats: [["Ruang & fasilitas", ["Dapur & ruang tamu 51 m², island onyx alami bercahaya", "Master bedroom 23 m² + walk-in wardrobe + kamar mandi en-suite", "Kamar tamu 20 m² di blok terpisah + kamar mandi 8 m²", "Kolam 5 × 4 m berdinding marmer, teras kayu ulin, sun lounger, outdoor shower, taman tropis", "Rooftop 50 m² dengan lounge & bar, balkon 7 m²"]], ["Material & konstruksi", ["Onyx & marmer alami, kayu ulin & jati", "Struktur monolit dengan aditif tahan lembap", "Dirancang untuk hujan deras, kelembapan tinggi, dan gempa", "Garansi jangka panjang untuk elemen struktur", "Layanan perawatan & manajemen properti setelah serah terima"]]],
+      near: ["±1 menit ke Jungle Padel", "±2 menit ke spa", "±3 menit ke bank & SPBU", "±4–6 menit ke restoran & pasar", "±9–15 menit ke pantai-pantai Uluwatu"],
+      devAbout: "Developer independen yang membiayai pembangunan sendiri dan mengawasi langsung setiap tahap (menurut materi developer).",
+      roiNote: "*Proyeksi ROI dan pendapatan sewa adalah perhitungan developer, bukan jaminan dan bukan nasihat investasi."
+    },
+    en: {
+      tagline: "Modern Organic 2-bedroom villas with a sunset rooftop in Uluwatu",
+      intro: "Two-storey Modern Organic villas in the heart of Uluwatu: a 7.4 m double-height living room, a pool with a natural marble basin, an ironwood terrace and a 50 m² rooftop with a bar for sunsets. Handed over fully furnished, ready to live in or rent out, in the tourism (pink) zone.",
+      area: "Uluwatu, South Kuta",
+      card: "2-bed leasehold villa, 180 m² building, 50 m² rooftop with bar, marble pool, fully furnished, tourism zone.",
+      kv: [["Bedrooms", "2 BR"], ["Ownership", "Leasehold 27 + 25 yrs"], ["Zoning", "Tourism (pink)"]],
+      badges: ["Leasehold 27 + 25 yrs", "Tourism zone", "Fully furnished"],
+      stats: [["180 m²", "building size"], ["50 m²", "rooftop + bar"], ["10.22%", "projected ROI/yr*"], ["IDR 5.6B", "starting price"]],
+      villa: { own: "Leasehold", h: "2-bedroom villa + rooftop", p: "Ground floor: 51 m² kitchen & living room with a backlit onyx island, 20 m² guest bedroom with an 8 m² bathroom, storage room and guest WC. Upper floor: 23 m² master bedroom with walk-in wardrobe, 7 m² bathroom and 7 m² balcony. Above it, a 50 m² rooftop with lounge and bar.", a: "Land size", av: "160 m²", b: "Building size", bv: "180 m²" },
+      rowNames: { a: "Horizon villa · 2 BR + rooftop" },
+      priceCol: "Starting price",
+      priceNote: "Starting price from the developer's presentation (received December 2026). 27-year leasehold with a 25-year extension. Excludes buyer's taxes and notary. Limited availability; prices may change at any time.",
+      direct: "Developer pricing",
+      pillH: "Why Horizon", pillP: "Compact villas designed for living in or renting out.",
+      pillars: [["Location", "Uluwatu", "Melasti, Dreamland, Nyang Nyang, Nunggalan, Uluwatu and Balangan beaches ±9–15 minutes by scooter."], ["Legal", "Tourism zone", "The plot is in the pink (Pariwisata) zone, so villas can be legally rented to guests."], ["Design", "7.4 m double height", "A two-storey living room, marble, onyx, ironwood and teak."], ["Rental projection*", "± IDR 573M/yr", "Developer projection: 70% occupancy, IDR 3.4M/night, after OTA commission, maintenance and tax."]],
+      wellC: "Included", wellness: ["Fully furnished", "Equipped kitchen & appliances", "Air conditioning", "Water heater & filters", "Washing machine"],
+      featH: "Villa features & specifications",
+      feats: [["Spaces & features", ["51 m² kitchen & living room, backlit natural onyx island", "23 m² master bedroom + walk-in wardrobe + en-suite bathroom", "20 m² guest bedroom in its own block + 8 m² bathroom", "5 × 4 m pool with marble basin, ironwood terrace, sun loungers, outdoor shower, tropical garden", "50 m² rooftop with lounge & bar, 7 m² balcony"]], ["Materials & build", ["Natural onyx & marble, ironwood & teak", "Monolithic structure with moisture-resistant additives", "Designed for heavy rain, high humidity and seismic activity", "Long-term warranty on structural elements", "Maintenance & property management after handover"]]],
+      near: ["±1 min to Jungle Padel", "±2 min to spas", "±3 min to bank & petrol station", "±4–6 min to restaurants & market", "±9–15 min to Uluwatu's beaches"],
+      devAbout: "An independent developer that self-finances construction and personally oversees every stage (per developer materials).",
+      roiNote: "*ROI and rental income are the developer's projections, not a guarantee and not investment advice."
+    },
+    ru: {
+      tagline: "Виллы Modern Organic с 2 спальнями и закатным руфтопом в Улувату",
+      intro: "Двухэтажные виллы в стиле Modern Organic в самом сердце Улувату: гостиная с потолком 7,4 м, бассейн с чашей из натурального мрамора, терраса из железного дерева и руфтоп 50 м² с баром для закатов. Передаются полностью меблированными, готовыми для жизни и аренды, в туристической (розовой) зоне.",
+      area: "Улувату, Южная Кута",
+      card: "Вилла с 2 спальнями (leasehold), дом 180 м², руфтоп 50 м² с баром, мраморный бассейн, мебель, туристическая зона.",
+      kv: [["Спальни", "2 спальни"], ["Право", "Leasehold 27 + 25 лет"], ["Зона", "Туристическая (розовая)"]],
+      badges: ["Leasehold 27 + 25 лет", "Туристическая зона", "С мебелью"],
+      stats: [["180 м²", "площадь дома"], ["50 м²", "руфтоп + бар"], ["10,22%", "прогноз ROI/год*"], ["5,6 млрд IDR", "цена от"]],
+      villa: { own: "Leasehold", h: "Вилла с 2 спальнями + руфтоп", p: "Первый этаж: кухня-гостиная 51 м² с подсвеченным островом из оникса, гостевая спальня 20 м² с ванной 8 м², кладовая и гостевой санузел. Второй этаж: мастер-спальня 23 м² с гардеробной, ванная 7 м² и балкон 7 м². Над ними — руфтоп 50 м² с лаунжем и баром.", a: "Участок", av: "160 м²", b: "Площадь дома", bv: "180 м²" },
+      rowNames: { a: "Вилла Horizon · 2 спальни + руфтоп" },
+      priceCol: "Цена от",
+      priceNote: "Цена от — из презентации девелопера (получена в декабре 2026 г.). Leasehold 27 лет с продлением на 25 лет. Без налогов покупателя и услуг нотариуса. Количество ограничено; цены могут измениться в любой момент.",
+      direct: "Цена девелопера",
+      pillH: "Почему Horizon", pillP: "Компактные виллы для жизни и для сдачи в аренду.",
+      pillars: [["Локация", "Улувату", "Пляжи Меласти, Дримленд, Ньянг-Ньянг, Нунгалан, Улувату и Баланган — ±9–15 минут на скутере."], ["Юридически", "Туристическая зона", "Участок в розовой зоне (Pariwisata): виллы можно легально сдавать гостям."], ["Дизайн", "Потолок 7,4 м", "Гостиная в два этажа, мрамор, оникс, железное дерево и тик."], ["Прогноз аренды*", "± 573 млн IDR/год", "Прогноз девелопера: загрузка 70%, 3,4 млн IDR/ночь, после комиссии OTA, обслуживания и налога."]],
+      wellC: "Включено", wellness: ["Полностью меблирована", "Оборудованная кухня и техника", "Кондиционеры", "Водонагреватель и фильтры", "Стиральная машина"],
+      featH: "Оснащение и спецификации",
+      feats: [["Помещения и оснащение", ["Кухня-гостиная 51 м², остров из натурального оникса с подсветкой", "Мастер-спальня 23 м² + гардеробная + своя ванная", "Гостевая спальня 20 м² в отдельном блоке + ванная 8 м²", "Бассейн 5 × 4 м с мраморной чашей, терраса из железного дерева, шезлонги, уличный душ, тропический сад", "Руфтоп 50 м² с лаунжем и баром, балкон 7 м²"]], ["Материалы и конструкция", ["Натуральный оникс и мрамор, железное дерево и тик", "Монолитная конструкция с влагостойкими добавками", "Рассчитана на ливни, высокую влажность и сейсмику", "Долгосрочная гарантия на конструктив", "Обслуживание и управление после передачи"]]],
+      near: ["±1 мин до Jungle Padel", "±2 мин до спа", "±3 мин до банка и АЗС", "±4–6 мин до ресторанов и рынка", "±9–15 мин до пляжей Улувату"],
+      devAbout: "Независимый девелопер, который сам финансирует строительство и лично контролирует каждый этап (по материалам девелопера).",
+      roiNote: "*ROI и доход от аренды — прогноз девелопера, не гарантия и не инвестиционная рекомендация."
+    }
   }
 ];
 
