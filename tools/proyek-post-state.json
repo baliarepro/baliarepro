@@ -371,6 +371,44 @@
         "trial": "auto",
         "music": "01-aurec-beach-house-584840.mp3"
       }
+    },
+    "horizon-uluwatu-villas": {
+      "ig": {
+        "id": "18141182506633618",
+        "permalink": "https://www.instagram.com/p/DhF3HBnDR2G/",
+        "at": "2026-12-18T13:28:37.243Z"
+      },
+      "th": {
+        "id": "18110649926572982",
+        "permalink": "https://www.threads.com/@bali.are/post/DhF3N7fljpP",
+        "at": "2026-12-18T13:29:35.133Z"
+      },
+      "fb": {
+        "id": "682981281566061_122206191302916210",
+        "permalink": "https://www.facebook.com/122200437038916210/posts/122206191302916210",
+        "at": "2026-12-18T13:29:53.381Z"
+      },
+      "tg": {
+        "id": 555,
+        "permalink": "https://t.me/baliareproperty/555",
+        "at": "2026-12-18T13:29:56.947Z"
+      },
+      "story": {
+        "id": "18030416129939592",
+        "permalink": "https://www.instagram.com/stories/bali.are/",
+        "at": "2026-12-18T13:30:12.757Z"
+      },
+      "fbStory": {
+        "id": "1540679271299934",
+        "at": "2026-12-18T13:30:18.630Z"
+      },
+      "reel": {
+        "id": "18646108585039351",
+        "permalink": "https://www.instagram.com/reel/DhF3WzVRV8p/",
+        "at": "2026-12-18T13:31:12.020Z",
+        "trial": "auto",
+        "music": "02-leberch-nature-piano-628034.mp3"
+      }
     }
   },
   "errors": {}
