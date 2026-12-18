@@ -17,6 +17,11 @@ const BASE = "https://baliareproperty.com/";
 const API = "https://graph.threads.com/v1.0/";
 const STATE = path.join(ROOT, "tools/threads-state.json");
 const MAX_PER_RUN = 2;
+// Putar ulang (permintaan pemilik 18 Des 2026): bila tidak ada listing baru / harga turun, listing tampil & belum terjual
+// yang paling lama tidak tayang di Threads (min. REPOST_DAYS hari) diposting ulang dengan baris "✅ MASIH TERSEDIA".
+// 1 per jalan, maks. REPOST_PER_DAY per hari WITA, hanya pada jalan terjadwal/manual (bukan setelah build). Dicatat di state.reposts.
+const REPOST_DAYS = 10, REPOST_PER_DAY = 2;
+const wita = (t) => new Date(Date.parse(t) + 8 * 36e5).toISOString().slice(0, 10);
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const read = (f, d) => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, f), "utf8")); } catch (e) { return d; } };
 const BULAN = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"];
@@ -40,12 +45,12 @@ function fit(head, body, tail) {
 const topicFor = (t) => (t.kind === "weekly" ? "Bali" : t.l && t.l.type === "villa" ? "Bali" : "Real Estate");
 
 // ---------- Caption ----------
-function listingText(l, drop) {
+function listingText(l, drop, again) {
   const d = parseCard(l.html);
   const main = d.prices.find((p) => p.hl) || d.prices[d.prices.length - 1];
   const pick = ["Luas tanah", "Luas bangunan", "Kamar tidur", "Sertifikat", "Legalitas", "ITR", "ITR / Zonasi", "Zona", "Zonasi", "Posisi", "View"];
   const specs = pick.map((k) => d.specs.find((s) => s[0] === k)).filter(Boolean).slice(0, 4);
-  const head = drop ? `🔻 HARGA TURUN · ${l.title}\n📍 ${l.eyebrow}, Bali` : `🏝️ DIJUAL · ${l.title}\n📍 ${l.eyebrow}, Bali`;
+  const head = drop ? `🔻 HARGA TURUN · ${l.title}\n📍 ${l.eyebrow}, Bali` : again ? `✅ MASIH TERSEDIA · ${l.title}\n📍 ${l.eyebrow}, Bali` : `🏝️ DIJUAL · ${l.title}\n📍 ${l.eyebrow}, Bali`;
   const body = [];
   if (drop && drop.from) body.push(`Sebelumnya ${drop.from.replace(/\s+/g, " ")} → sekarang ${drop.to.replace(/\s+/g, " ")}`);
   if (main) body.push(`💰 ${main.label}: ${main.value}`);
@@ -184,11 +189,24 @@ async function main() {
   }
   Object.entries(ig).sort((a, b) => (a[1].at || "").localeCompare(b[1].at || ""))
     .forEach(([slug]) => { if (!state.posted[slug] && live.has(slug)) todo.push({ kind: "listing", slug, l: live.get(slug) }); });
+  // Tidak ada yang baru → putar ulang 1 listing
+  state.reposts = state.reposts || {};
+  const ev = process.env.GITHUB_EVENT_NAME || "";
+  const today = wita(new Date().toISOString());
+  const doneToday = Object.values(state.reposts).filter((r) => r.at && wita(r.at) === today).length;
+  if (!todo.length && (ev === "schedule" || ev === "workflow_dispatch" || process.env.THREADS_REPOST) && doneToday < REPOST_PER_DAY) {
+    const last = (slug) => Math.max(...[state.posted[slug], state.drops[slug], state.reposts[slug]].map((r) => Date.parse((r || {}).at || 0) || 0));
+    const c = [...live.values()].filter((l) => state.posted[l.slug] && fs.existsSync(path.join(ROOT, "img/ig", l.slug, "meta.json")) && Date.now() - last(l.slug) >= REPOST_DAYS * 864e5)
+      .sort((a, b) => last(a.slug) - last(b.slug))[0];
+    if (c) todo.push({ kind: "listing", slug: c.slug, l: c, again: true });
+    else console.log("Putar ulang Threads: belum ada listing yang cukup lama (min. " + REPOST_DAYS + " hari).");
+  } else if (!todo.length) console.log(`Putar ulang Threads dilewati (event ${ev || "-"}, hari ini ${doneToday}/${REPOST_PER_DAY}).`);
   }
 
   if (!todo.length) { console.log("Tidak ada yang perlu diposting ke Threads."); return; }
   for (const t of todo.slice(0, MAX_PER_RUN)) {
     const k = t.kind === "weekly" ? "weekly:" + t.date : t.slug;
+    if (t.again) console.log("Putar ulang Threads: " + t.slug);
     try {
       let urls, text;
       if (t.kind === "weekly") {
@@ -200,11 +218,12 @@ async function main() {
         const meta = read(`img/ig/${t.slug}/meta.json`, null);
         if (!meta) throw new Error("gambar Instagram belum ada");
         urls = Array.from({ length: meta.images || 1 }, (_, i) => `${BASE}img/ig/${t.slug}/${i + 1}.jpg?v=${IMG_V}`);
-        text = listingText(t.l, t.drop);
+        text = listingText(t.l, t.drop, t.again);
       }
       const r = await post(me.id, token, urls, text, topicFor(t));
       r.topic = topicFor(t);
-      if (t.kind === "weekly") { wstate.weekly[t.date] = r; delete wstate.errors[k]; } else if (t.drop) { state.drops[t.slug] = r; delete state.errors[k]; } else { state.posted[t.slug] = r; delete state.errors[k]; }
+      if (t.kind === "weekly") { wstate.weekly[t.date] = r; delete wstate.errors[k]; } else if (t.again) { state.reposts[t.slug] = r; delete state.errors[k];
+      } else if (t.drop) { state.drops[t.slug] = r; delete state.errors[k]; } else { state.posted[t.slug] = r; delete state.errors[k]; }
       console.log(`✓ ${k} → ${r.permalink || r.id}`);
     } catch (e) {
       console.log(`✗ ${k}: ${e.message}`);
