@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-hook-1371-m2-ocean-view-di-tundun-penyu-jimbaran": {
+    id: { t: "Dijual Tanah Hook 1.371 m² Ocean View di Tundun Penyu, Jimbaran Bali", d: "Tanah 13,71 are SHM zona kuning, posisi hook, view laut, bandara & tol, akses jalan lebar ke Jl. Pantai Tabanan. Rp8,5 jt/m², total Rp11,65 M. Info via WhatsApp." },
+    en: { t: "1,371 m² Ocean-View Corner Land for Sale in Jimbaran, Bali", d: "13.71-are SHM corner plot, yellow zone, Tundun Penyu, ocean, airport & toll road views, wide road to Jl. Pantai Tabanan. IDR 8.5M/m², IDR 11.65B. WhatsApp." },
+    ru: { t: "Продажа углового участка 1 371 м² с видом на океан, Джимбаран", d: "Участок 13,71 аре, SHM, жёлтая зона, угловой, вид на океан, аэропорт и трассу, широкая дорога. 8,5 млн IDR/м², итого 11,65 млрд IDR. Пишите в WhatsApp." } },
   "tanah-5066-m2-di-puri-gading-jimbaran": {
     id: { t: "Dijual Tanah 5.066 m² SHM di Puri Gading, Jimbaran Bali", d: "Tanah 50,66 are SHM zona kuning di Puri Gading Atas, tembus ke Jl. Pantai Balangan, bentuk lebar cocok dipecah kavling. Rp5 jt/m², total Rp25,33 M. WhatsApp." },
     en: { t: "5,066 m² Freehold Land for Sale in Puri Gading, Jimbaran Bali", d: "50.66-are SHM plot, yellow zone, Upper Puri Gading, through access to Jl. Pantai Balangan, wide shape for subdivision. IDR 5M/m², IDR 25.33B total. WhatsApp." },
