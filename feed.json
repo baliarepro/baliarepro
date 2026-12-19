@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T11:00:33.402Z",
+ "generated": "2026-12-19T11:13:42.247Z",
  "source": "https://baliareproperty.com/",
- "count": 90,
+ "count": 91,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -572,7 +572,7 @@
      "Tundun Penyu, Jimbaran, Kuta Selatan"
     ]
    ],
-   "added": "",
+   "added": "2026-12-19",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -3049,6 +3049,77 @@
    ],
    "added": "2026-11-04",
    "price_drop": "2026-11-24",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-70-are-pinggir-jalan-di-pemelisan-canggu",
+   "url": "https://baliareproperty.com/listing/tanah-70-are-pinggir-jalan-di-pemelisan-canggu.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-70-are-pinggir-jalan-di-pemelisan-canggu.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-70-are-pinggir-jalan-di-pemelisan-canggu.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 70 are pinggir jalan di Pemelisan, Canggu (bisa beli sebagian)",
+   "title_en": "70-are roadside land in Pemelisan, Canggu (partial purchase possible)",
+   "description": "Lahan besar 70 are pinggir jalan di Pemelisan, Canggu, dikelilingi villa mewah, boutique hotel, restoran, dan beach club. Bisa dibeli sebagian: lahan depan (pinggir jalan) minimal 20 are atau lahan belakang minimal 10 are. Cocok untuk komplek villa, hotel, komersial, atau hospitality.",
+   "description_en": "Large 70-are roadside parcel in Pemelisan, Canggu, surrounded by luxury villas, boutique hotels, restaurants and beach clubs. Partial purchase possible: front (roadside) land from 20 are or back land from 10 are. Suitable for villa complexes, hotels, commercial or hospitality projects.",
+   "price": 20000000000,
+   "currency": "IDR",
+   "price_text": "Rp20 Miliar",
+   "price_label": "Mulai (lahan belakang 10 are)",
+   "price_lines": "Lahan depan (min. 20 are) | Lahan belakang (min. 10 are) | Mulai (lahan belakang 10 are)",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 7000,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "",
+   "zoning": "",
+   "location": {
+    "area": "Pemelisan",
+    "district": "Canggu",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Pemelisan, Canggu, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/rDHL2eZ78M1vVXWU9"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-70-are-pinggir-jalan-di-pemelisan-canggu/1.jpg?v=c51cdf48",
+    "https://baliareproperty.com/img/wm/tanah-70-are-pinggir-jalan-di-pemelisan-canggu/2.jpg?v=7638f74c",
+    "https://baliareproperty.com/img/wm/tanah-70-are-pinggir-jalan-di-pemelisan-canggu/3.jpg?v=d89972da",
+    "https://baliareproperty.com/img/wm/tanah-70-are-pinggir-jalan-di-pemelisan-canggu/4.jpg?v=d084faf0"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "7.000 m² (70 are), bisa beli sebagian"
+    ],
+    [
+     "Pembelian minimal",
+     "Depan 20 are · Belakang 10 are"
+    ],
+    [
+     "Setara per m²",
+     "Depan Rp24 jt · Belakang Rp20 jt"
+    ],
+    [
+     "Akses jalan",
+     "Pinggir jalan"
+    ],
+    [
+     "Lokasi",
+     "Pemelisan, Canggu, Kuta Utara"
+    ]
+   ],
+   "added": "",
+   "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
     "phone": "+62812868080",
