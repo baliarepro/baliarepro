@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-70-are-pinggir-jalan-di-pemelisan-canggu": {
+    id: { t: "Dijual Tanah 70 Are Pinggir Jalan di Pemelisan, Canggu Bali", d: "Lahan 70 are pinggir jalan di Pemelisan, Canggu, bisa beli sebagian: depan Rp2,4 M/are (min. 20 are), belakang Rp2 M/are (min. 10 are). Cocok villa/hotel. WhatsApp." },
+    en: { t: "70-Are Roadside Land for Sale in Pemelisan, Canggu, Bali", d: "70-are roadside parcel in Pemelisan, Canggu, partial purchase: front IDR 2.4B/are (min. 20 are), back IDR 2B/are (min. 10 are). For villas or hotels. WhatsApp." },
+    ru: { t: "Продажа участка 70 аре у дороги в Пемелисане, Чангу, Бали", d: "Участок 70 аре у дороги в Чангу, можно частично: передняя часть 2,4 млрд IDR/аре (от 20 аре), задняя 2 млрд IDR/аре (от 10 аре). Под виллы, отель. WhatsApp." } },
   "tanah-hook-1371-m2-ocean-view-di-tundun-penyu-jimbaran": {
     id: { t: "Dijual Tanah Hook 1.371 m² Ocean View di Tundun Penyu, Jimbaran Bali", d: "Tanah 13,71 are SHM zona kuning, posisi hook, view laut, bandara & tol, akses jalan lebar ke Jl. Pantai Tabanan. Rp8,5 jt/m², total Rp11,65 M. Info via WhatsApp." },
     en: { t: "1,371 m² Ocean-View Corner Land for Sale in Jimbaran, Bali", d: "13.71-are SHM corner plot, yellow zone, Tundun Penyu, ocean, airport & toll road views, wide road to Jl. Pantai Tabanan. IDR 8.5M/m², IDR 11.65B. WhatsApp." },
