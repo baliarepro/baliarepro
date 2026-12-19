@@ -15,6 +15,9 @@ const { parseCard } = require("./ig-images.js");
 const ROOT = path.resolve(__dirname, "..");
 const BASE = "https://baliareproperty.com/";
 const API = "https://graph.threads.com/v1.0/";
+// Penanda sumber kunjungan (permintaan pemilik 19 Des 2026): klik dari posting Threads — termasuk yang tampil di IG/FB — tercatat "threads" di statistik pengunjung.
+const UTM = "?utm_source=threads&utm_medium=social";
+const utm = (t) => t.replace(/https:\/\/baliareproperty\.com\/[^\s)]*/g, (u) => /utm_/.test(u) ? u : u + (u.includes("?") ? "&" : "?") + UTM.slice(1));
 const STATE = path.join(ROOT, "tools/threads-state.json");
 const MAX_PER_RUN = 2;
 // Putar ulang (permintaan pemilik 18 Des 2026): bila tidak ada listing baru / harga turun, listing tampil & belum terjual
@@ -56,7 +59,7 @@ function listingText(l, drop, again) {
   if (main) body.push(`💰 ${main.label}: ${main.value}`);
   if (specs.length) body.push(specs.map((s) => `${s[0]}: ${s[1]}`).join(" · "));
   d.points.slice(0, 2).forEach((p) => body.push(`✓ ${p}`));
-  const tail = `\nDetail, foto & PDF: ${BASE}listing/${l.slug}.html\nWA Bagoes: +62 812 868 080`;
+  const tail = `\nDetail, foto & PDF: ${BASE}listing/${l.slug}.html${UTM}\nWA Bagoes: +62 812 868 080`;
   return fit(head, body, tail);
 }
 
@@ -66,7 +69,7 @@ function weeklyText(date, w) {
     const items = w.items.map((s) => NEWS.find((n) => n.slug === s)).filter(Boolean);
     const head = `📰 Berita Properti Bali Minggu Ini · ${tglIndo(date)}`;
     const body = items.map((n, i) => `${i + 1}. ${n.id.title}`);
-    const tail = `\nBaca lengkap: ${BASE}news.html\nRingkasan berita, bukan nasihat investasi.`;
+    const tail = `\nBaca lengkap: ${BASE}news.html${UTM}\nRingkasan berita, bukan nasihat investasi.`;
     return fit(head, body, tail);
   }
   const { EDU } = require("./ig-edu-content.js");
@@ -233,5 +236,5 @@ async function main() {
   }
 }
 
-module.exports = { listingText, weeklyText, api, ready, dec, read, post };
+module.exports = { listingText, weeklyText, api, ready, dec, read, post, utm, UTM };
 if (require.main === module) main().catch((e) => { console.error(e.message); process.exit(1); });

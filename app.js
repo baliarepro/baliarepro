@@ -108,7 +108,10 @@
     var src = /utm_source=([^&]+)/i.exec(q); src = src ? decodeURIComponent(src[1]).toLowerCase() : "";
     var ref = "";
     try { ref = r ? new URL(r).hostname : ""; } catch (x) {}
-    var from = br.indexOf("-app") > 0 ? br.replace("-app", "") :
+    // utm_source didahulukan dari browser dalam app (mis. posting Threads yang tampil & diklik di Instagram → tetap "threads")
+    var fromSrc = !src ? "" : /threads/.test(src) ? "threads" : /instagram|^ig$/.test(src) ? "instagram" : /facebook|^fb$/.test(src) ? "facebook" :
+      /tiktok/.test(src) ? "tiktok" : /telegram/.test(src) ? "telegram" : /whatsapp|^wa$/.test(src) ? "whatsapp" : "";
+    var from = fromSrc ? fromSrc : br.indexOf("-app") > 0 ? br.replace("-app", "") :
       /instagram|ig$/.test(src) || /instagram\.com$/.test(ref) ? "instagram" : /facebook|fb$/.test(src) || /facebook\.com$|fb\.com$/.test(ref) ? "facebook" :
       /threads/.test(src) || /threads\.(net|com)$/.test(ref) ? "threads" : /tiktok/.test(src) || /tiktok\.com$/.test(ref) ? "tiktok" :
       /telegram|t\.me/.test(src) || /t\.me$|telegram\.org$/.test(ref) ? "telegram" : /whatsapp|wa$/.test(src) || /whatsapp\.com$|wa\.me$/.test(ref) ? "whatsapp" :

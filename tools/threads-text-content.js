@@ -299,7 +299,228 @@ Ciri khasnya:
 ☕ kafe estetik tiap 200 meter
 🛵 tanjakan yang bikin motor matic berdoa
 
-Cari tanah atau villa di Bukit? baliareproperty.com · WA 0812 868 080` }
+Cari tanah atau villa di Bukit? baliareproperty.com · WA 0812 868 080` },
+
+  // ---- Tambahan 19 Des 2026 (permintaan pemilik: tambah followers) — lebih banyak pertanyaan, opini & polling.
+  // Posting dengan `poll` dipilih otomatis 1x per minggu oleh threads-text.js.
+  { id: "poll-pilih-properti", cat: "diskusi", topic: "Real Estate", poll: ["Tanah, bangun sendiri", "Villa siap huni", "Rumah tinggal", "Belum kepikiran"], text:
+`Pertanyaan serius 🙋‍♂️
+
+Kalau hari ini kamu beli properti pertama di Bali, pilih yang mana?
+
+Vote dulu, lalu tulis alasannya di komentar 👇` },
+
+  { id: "diskusi-sewa-atau-beli", cat: "diskusi", topic: "Bali", text:
+`Tinggal lama di Bali: lebih baik sewa atau beli?
+
+🏠 Sewa: fleksibel, bisa pindah area kapan saja
+🔑 Beli: aset sendiri, bisa disewakan saat pulang
+
+Kamu pilih yang mana, dan kenapa? Kami penasaran 👇` },
+
+  { id: "opini-view-laut", cat: "diskusi", topic: "Bali", text:
+`Opini yang mungkin nggak populer:
+
+Tanah view laut belum tentu investasi terbaik.
+
+Yang sering lebih menentukan: akses jalan, zonasi yang jelas, dan jarak ke pantai/kafe yang ramai.
+
+Setuju atau nggak? Kasih alasanmu 👇` },
+
+  { id: "brand-hari-agen", cat: "brand", topic: "Real Estate", text:
+`Satu hari jadi agen properti di Bali:
+
+☀️ Pagi: survei tanah di Bukit, cek patok & akses jalan
+🛵 Siang: antar calon pembeli lihat villa
+📄 Sore: cek berkas sertifikat & zonasi
+📱 Malam: balas chat "masih ada?" 😄
+
+Mau lihat isi hari kami yang lain? Follow biar nggak ketinggalan.` },
+
+  { id: "buyer-ceritakan-budget", cat: "buyer", topic: "Real Estate", text:
+`Coba main tebak-tebakan 🎯
+
+Tulis di komentar: budget + area incaran + jenis properti.
+Contoh: "Rp3 M, Ungasan, tanah"
+
+Kami balas dengan gambaran apa yang realistis didapat di sana. Gratis, tanpa harus beli.` },
+
+  { id: "diskusi-kerja-dari-bali", cat: "diskusi", topic: "Bali", text:
+`Buat yang kerja remote:
+
+Kalau bisa pindah ke Bali 1 tahun, kamu pilih tinggal di mana?
+
+🏄 Canggu / Pererenan
+🌊 Uluwatu / Bukit
+🌿 Ubud
+🏙️ Sanur / Denpasar
+
+Kenapa? Penasaran alasan kalian 👇` },
+
+  { id: "owner-pertanyaan-jual", cat: "owner", topic: "Real Estate", text:
+`Untuk pemilik tanah atau villa di Bali:
+
+Apa yang bikin kamu belum mau jual / titip jual ke agen?
+
+Takut harga dijatuhkan? Takut ribet? Belum tahu harga pasarnya?
+
+Komentar aja, kami jawab apa adanya. Kalau penasaran harga, coba estimasi gratis di baliareproperty.com` },
+
+  { id: "edu-are-meter", cat: "edukasi", topic: "Real Estate", text:
+`Kuis kecil 🧮
+
+Di Bali, harga tanah sering ditulis "per are".
+1 are = berapa m²?
+
+Jawab di komentar tanpa googling ya 😄
+(jawabannya ada di halaman harga tanah per area di baliareproperty.com)` },
+
+  { id: "poll-area-favorit", cat: "diskusi", topic: "Bali", poll: ["Kuta Selatan (Bukit)", "Kuta Utara (Canggu dsk)", "Ubud & Gianyar", "Tabanan / lainnya"], text:
+`Polling minggu ini 🗳️
+
+Menurutmu, area mana di Bali yang paling menarik untuk beli properti tahun depan?
+
+Vote, lalu kasih alasanmu di komentar. Kami penasaran beda pendapat buyer lokal & luar negeri.` },
+
+  { id: "diskusi-salah-beli", cat: "diskusi", topic: "Real Estate", text:
+`Cerita dong 🙏
+
+Pernah lihat (atau ngalamin) orang yang menyesal beli tanah/villa di Bali?
+
+Apa penyebabnya? Akses jalan? Zonasi? Harga ketinggian? Sertifikat?
+
+Ceritamu bisa menyelamatkan orang lain dari kesalahan yang sama 👇` },
+
+  { id: "tips-tanya-ke-agen", cat: "tips", topic: "Real Estate", text:
+`5 pertanyaan wajib ke agen sebelum survei tanah:
+
+1. Sertifikatnya apa? SHM atau HGB?
+2. Zonasinya apa?
+3. Akses jalan lebar berapa?
+4. Harga nett atau masih nego?
+5. Boleh minta foto & lokasi dulu?
+
+Ada pertanyaan lain yang menurutmu wajib? Tambahkan di komentar 👇` },
+
+  { id: "opini-leasehold", cat: "diskusi", topic: "Real Estate", text:
+`Leasehold 25–30 tahun:
+jebakan atau peluang?
+
+Ada yang bilang "uang hilang karena tanahnya bukan milik kita".
+Ada juga yang bilang "modal lebih kecil, sewa harian bisa cepat balik modal".
+
+Kamu tim mana? Debat sehat di komentar 👇` },
+
+  { id: "buyer-listing-pilihan", cat: "buyer", topic: "Real Estate", text:
+`Tantangan buat kamu 👀
+
+Buka baliareproperty.com, pilih 1 listing yang paling menarik buatmu, lalu tulis di komentar kenapa.
+
+Yang alasannya paling masuk akal kami ajak survei bareng (gratis) kalau sedang di Bali.` },
+
+  { id: "brand-pertanyaan-terbanyak", cat: "brand", topic: "Real Estate", text:
+`Pertanyaan yang paling sering masuk ke WA kami:
+
+1. "Masih ada?"
+2. "Bisa nego?"
+3. "Lokasi tepatnya di mana?"
+4. "Orang asing boleh beli?"
+
+Jawaban nomor 4 paling panjang 😅
+Mau kami bahas di posting berikutnya? Balas "4" di komentar.` },
+
+  { id: "diskusi-tanah-vs-emas", cat: "diskusi", topic: "Real Estate", text:
+`Punya dana nganggur, mana yang kamu pilih:
+
+🏝️ Tanah di Bali
+🥇 Emas
+📈 Saham / reksa dana
+🏦 Deposito
+
+Bukan nasihat investasi, cuma penasaran cara pikir kalian. Tulis pilihan + alasannya 👇` },
+
+  { id: "owner-foto-hp", cat: "owner", topic: "Real Estate", text:
+`Pemilik properti, coba cek galeri HP kamu:
+
+Foto tanah/villa yang kamu punya sekarang sudah cukup buat menarik pembeli?
+
+Tips cepat: foto siang hari, dari 4 sudut, jalan masuk, dan pemandangan sekitar.
+
+Mau kami nilai fotomu? Kirim lewat WA 0812 868 080.` },
+
+  { id: "poll-freehold-leasehold", cat: "diskusi", topic: "Real Estate", poll: ["Freehold (SHM)", "Leasehold 25–30 th", "Tergantung harga", "Masih bingung bedanya"], text:
+`Polling minggu ini 🗳️
+
+Kalau beli villa di Bali, kamu lebih pilih freehold atau leasehold?
+
+Yang pilih "masih bingung", tulis pertanyaanmu di komentar, kami jelaskan dengan bahasa sederhana.` },
+
+  { id: "diskusi-hal-kecil", cat: "diskusi", topic: "Bali", text:
+`Hal kecil yang bikin kamu jatuh cinta sama Bali?
+
+Buat kami: bau dupa pagi-pagi, canang di depan toko, dan sunset di Bukit yang nggak pernah sama tiap hari 🌅
+
+Giliran kamu 👇` },
+
+  { id: "edu-biaya-tersembunyi", cat: "edukasi", topic: "Real Estate", text:
+`Banyak buyer cuma siapkan uang sebesar harga tanah. Padahal ada biaya lain:
+
+• BPHTB (pajak pembeli)
+• Honor notaris/PPAT
+• Biaya balik nama
+• PPh untuk penjual
+
+Mau tahu kira-kira totalnya? Coba kalkulator biaya beli di baliareproperty.com
+
+Biaya apa lagi yang sering kelupaan? 👇` },
+
+  { id: "brand-kenapa-bali", cat: "brand", topic: "Bali", text:
+`Kenapa kami fokus di Bali sejak 2009?
+
+Karena tiap tahun selalu ada yang baru: area yang dulu sepi jadi ramai, jalan baru dibuka, pembeli datang dari negara yang berbeda.
+
+Kamu sendiri pertama kali ke Bali tahun berapa? Dan area mana yang paling berubah menurutmu? 👇` },
+
+  { id: "buyer-tanya-apa-saja", cat: "buyer", topic: "Real Estate", text:
+`Sesi tanya jawab 🙋‍♂️
+
+Tanya APA SAJA soal beli tanah, villa, atau rumah di Bali di kolom komentar.
+
+Harga per area, sertifikat, zonasi, proses beli, biaya notaris... semua kami jawab di sini.` },
+
+  { id: "diskusi-villa-impian", cat: "diskusi", topic: "Bali", text:
+`Villa impianmu di Bali itu kayak gimana?
+
+🏊 Private pool
+🌾 View sawah
+🌊 View laut
+🛏️ Berapa kamar?
+📍 Area mana?
+
+Tulis versi kamu di komentar. Siapa tahu ada di listing kami 😉` },
+
+  { id: "poll-penting-tanah", cat: "diskusi", topic: "Real Estate", poll: ["View laut / sawah", "Akses jalan lebar", "Zonasi jelas", "Harga per are"], text:
+`Polling minggu ini 🗳️
+
+Saat pilih tanah di Bali, apa yang PALING kamu utamakan?
+
+Cuma boleh pilih satu 😄 Alasannya tulis di komentar.` },
+
+  { id: "tips-follow-listing", cat: "tips", topic: "Real Estate", text:
+`Cara paling gampang pantau listing baru di Bali:
+
+1. Follow akun ini di Threads
+2. Aktifkan notifikasi 🔔
+3. Atau gabung channel Telegram t.me/baliareproperty
+
+Listing bagus biasanya cepat ditanya orang. Yang tahu duluan, yang dapat duluan.` },
+
+  { id: "poll-budget", cat: "diskusi", topic: "Real Estate", poll: ["< Rp2 M", "Rp2–5 M", "Rp5–10 M", "> Rp10 M"], text:
+`Polling anonim 🗳️
+
+Kalau beli properti di Bali, budget kamu kira-kira di kisaran mana?
+
+Hasilnya kami pakai untuk memilih listing yang kami tampilkan ke depan. Tidak ada yang tahu kamu vote apa 😉` }
 ];
 
 module.exports = { POSTS };
