@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T10:23:17.353Z",
+ "generated": "2026-12-19T10:47:22.484Z",
  "source": "https://baliareproperty.com/",
- "count": 88,
+ "count": 89,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -398,6 +398,85 @@
     [
      "View",
      "Ocean view"
+    ],
+    [
+     "Bentuk tanah",
+     "Lebar, muka panjang (cocok dipecah)"
+    ],
+    [
+     "Akses jalan",
+     "Tembus ke Jl. Pantai Balangan"
+    ],
+    [
+     "Lokasi",
+     "Puri Gading Atas, Jimbaran, Kuta Selatan"
+    ]
+   ],
+   "added": "2026-12-19",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-5066-m2-di-puri-gading-jimbaran",
+   "url": "https://baliareproperty.com/listing/tanah-5066-m2-di-puri-gading-jimbaran.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-5066-m2-di-puri-gading-jimbaran.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-5066-m2-di-puri-gading-jimbaran.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 5.066 m² di Puri Gading Atas, Jimbaran, cocok untuk kavling",
+   "title_en": "5,066 m² land in Upper Puri Gading, Jimbaran, ideal for subdivision",
+   "description": "Lahan 50,66 are SHM zona kuning di bagian atas Puri Gading dengan akses tembus ke Jl. Pantai Balangan. Bentuk tanah lebar dengan muka panjang, ideal untuk dipecah kavling, proyek villa, atau hunian. Salah satu harga paling terjangkau di kawasan sekitarnya.",
+   "description_en": "50.66-are SHM (freehold) plot in the yellow zone in the upper part of Puri Gading, with through access to Jl. Pantai Balangan. Wide shape with long frontage, ideal for subdivision, a villa project or housing. One of the most affordable prices in the surrounding area.",
+   "price": 25330000000,
+   "currency": "IDR",
+   "price_text": "Rp25,33 Miliar",
+   "price_label": "Total 5.066 m²",
+   "price_lines": "Harga per m² | Harga per are | Total 5.066 m²",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 5066,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "SHM",
+   "zoning": "Kuning (hunian)",
+   "location": {
+    "area": "Puri Gading Atas",
+    "district": "Jimbaran",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Puri Gading Atas, Jimbaran, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/vo8FZYwtrjx2bGf1A"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-5066-m2-di-puri-gading-jimbaran/1.jpg?v=79f0220e",
+    "https://baliareproperty.com/img/wm/tanah-5066-m2-di-puri-gading-jimbaran/2.jpg?v=95d17292",
+    "https://baliareproperty.com/img/wm/tanah-5066-m2-di-puri-gading-jimbaran/3.jpg?v=cbe935fd",
+    "https://baliareproperty.com/img/wm/tanah-5066-m2-di-puri-gading-jimbaran/4.jpg?v=062f2ff6"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "5.066 m² (50,66 are)"
+    ],
+    [
+     "Sertifikat",
+     "SHM"
+    ],
+    [
+     "Zona",
+     "Kuning (hunian)"
+    ],
+    [
+     "View",
+     "Non ocean view"
     ],
     [
      "Bentuk tanah",
