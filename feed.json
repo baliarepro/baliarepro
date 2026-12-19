@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T10:47:22.484Z",
+ "generated": "2026-12-19T11:00:33.402Z",
  "source": "https://baliareproperty.com/",
- "count": 89,
+ "count": 90,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -489,6 +489,87 @@
     [
      "Lokasi",
      "Puri Gading Atas, Jimbaran, Kuta Selatan"
+    ]
+   ],
+   "added": "2026-12-19",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-hook-1371-m2-ocean-view-di-tundun-penyu-jimbaran",
+   "url": "https://baliareproperty.com/listing/tanah-hook-1371-m2-ocean-view-di-tundun-penyu-jimbaran.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-hook-1371-m2-ocean-view-di-tundun-penyu-jimbaran.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-hook-1371-m2-ocean-view-di-tundun-penyu-jimbaran.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah hook 1.371 m² full ocean view di Tundun Penyu, Jimbaran",
+   "title_en": "1,371 m² corner plot with full ocean view in Tundun Penyu, Jimbaran",
+   "description": "Lahan tinggi 13,71 are SHM zona kuning di Tundun Penyu, di atas Puri Gading, dengan akses langsung ke Jl. Pantai Tabanan. Panorama laut, Bandara Ngurah Rai, dan Tol Bali Mandara. Posisi hook dengan akses jalan lebar — ideal untuk private villa atau investasi.",
+   "description_en": "Elevated 13.71-are SHM (freehold) plot in the yellow zone in Tundun Penyu, above Puri Gading, with direct access to Jl. Pantai Tabanan. Panoramic views of the ocean, Ngurah Rai Airport and the Bali Mandara toll road. Corner position with wide road access — ideal for a private villa or investment.",
+   "price": 11653500000,
+   "currency": "IDR",
+   "price_text": "Rp11,6535 Miliar",
+   "price_label": "Total 1.371 m²",
+   "price_lines": "Harga per m² | Harga per are | Total 1.371 m²",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 1371,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "SHM",
+   "zoning": "Kuning (hunian)",
+   "location": {
+    "area": "Tundun Penyu",
+    "district": "Jimbaran",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Tundun Penyu, Jimbaran, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/L28NYkoKDHvJECFw5"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-hook-1371-m2-ocean-view-di-tundun-penyu-jimbaran/1.jpg?v=0525cc0c",
+    "https://baliareproperty.com/img/wm/tanah-hook-1371-m2-ocean-view-di-tundun-penyu-jimbaran/2.jpg?v=f77448a1",
+    "https://baliareproperty.com/img/wm/tanah-hook-1371-m2-ocean-view-di-tundun-penyu-jimbaran/3.jpg?v=17753b01",
+    "https://baliareproperty.com/img/wm/tanah-hook-1371-m2-ocean-view-di-tundun-penyu-jimbaran/4.jpg?v=3880714d",
+    "https://baliareproperty.com/img/wm/tanah-hook-1371-m2-ocean-view-di-tundun-penyu-jimbaran/5.jpg?v=69e9404e",
+    "https://baliareproperty.com/img/wm/tanah-hook-1371-m2-ocean-view-di-tundun-penyu-jimbaran/6.jpg?v=5315e443"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "1.371 m² (13,71 are)"
+    ],
+    [
+     "Sertifikat",
+     "SHM"
+    ],
+    [
+     "Zona",
+     "Kuning (hunian)"
+    ],
+    [
+     "View",
+     "Full ocean, bandara & tol"
+    ],
+    [
+     "Posisi",
+     "Hook (sudut)"
+    ],
+    [
+     "Akses jalan",
+     "Jalan lebar, langsung ke Jl. Pantai Tabanan"
+    ],
+    [
+     "Lokasi",
+     "Tundun Penyu, Jimbaran, Kuta Selatan"
     ]
    ],
    "added": "",
