@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T04:13:40.711Z",
+ "generated": "2026-12-19T10:23:17.353Z",
  "source": "https://baliareproperty.com/",
- "count": 87,
+ "count": 88,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -332,6 +332,87 @@
     ]
    ],
    "added": "2026-12-10",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-1-hektar-ocean-view-di-puri-gading-jimbaran",
+   "url": "https://baliareproperty.com/listing/tanah-1-hektar-ocean-view-di-puri-gading-jimbaran.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-1-hektar-ocean-view-di-puri-gading-jimbaran.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-1-hektar-ocean-view-di-puri-gading-jimbaran.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 1 hektar ocean view di Puri Gading Atas, Jimbaran",
+   "title_en": "1-hectare ocean-view land in Upper Puri Gading, Jimbaran",
+   "description": "Lahan strategis 100 are SHM zona kuning di bagian atas Puri Gading dengan akses tembus ke Jl. Pantai Balangan. Ocean view, bentuk tanah lebar dengan muka panjang — ideal untuk dipecah kavling, proyek villa, atau pengembangan hunian. Salah satu harga termurah di kawasan sekitarnya.",
+   "description_en": "Strategic 100-are SHM (freehold) plot in the yellow zone in the upper part of Puri Gading, with through access to Jl. Pantai Balangan. Ocean views and a wide shape with long frontage — ideal for subdivision, a villa project or residential development. One of the lowest prices in the surrounding area.",
+   "price": 50000000000,
+   "currency": "IDR",
+   "price_text": "Rp50 Miliar",
+   "price_label": "Total 10.000 m²",
+   "price_lines": "Harga per m² | Harga per are | Total 10.000 m²",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 10000,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "SHM",
+   "zoning": "Kuning (hunian)",
+   "location": {
+    "area": "Puri Gading Atas",
+    "district": "Jimbaran",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Puri Gading Atas, Jimbaran, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/uLmDvJMmPkqHuvvm6"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-1-hektar-ocean-view-di-puri-gading-jimbaran/1.jpg?v=f47a5877",
+    "https://baliareproperty.com/img/wm/tanah-1-hektar-ocean-view-di-puri-gading-jimbaran/2.jpg?v=88b83d7d",
+    "https://baliareproperty.com/img/wm/tanah-1-hektar-ocean-view-di-puri-gading-jimbaran/3.jpg?v=ee606d9e",
+    "https://baliareproperty.com/img/wm/tanah-1-hektar-ocean-view-di-puri-gading-jimbaran/4.jpg?v=933f47a4",
+    "https://baliareproperty.com/img/wm/tanah-1-hektar-ocean-view-di-puri-gading-jimbaran/5.jpg?v=d2e2a283",
+    "https://baliareproperty.com/img/wm/tanah-1-hektar-ocean-view-di-puri-gading-jimbaran/6.jpg?v=24dc6563"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "10.000 m² (100 are / 1 ha)"
+    ],
+    [
+     "Sertifikat",
+     "SHM"
+    ],
+    [
+     "Zona",
+     "Kuning (hunian)"
+    ],
+    [
+     "View",
+     "Ocean view"
+    ],
+    [
+     "Bentuk tanah",
+     "Lebar, muka panjang (cocok dipecah)"
+    ],
+    [
+     "Akses jalan",
+     "Tembus ke Jl. Pantai Balangan"
+    ],
+    [
+     "Lokasi",
+     "Puri Gading Atas, Jimbaran, Kuta Selatan"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
