@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T12:29:13.723Z",
+ "generated": "2026-12-20T13:05:49.385Z",
  "source": "https://baliareproperty.com/",
- "count": 91,
+ "count": 92,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -3119,6 +3119,88 @@
     ]
    ],
    "added": "2026-12-19",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-2743-m2-disewakan-di-pantai-pererenan",
+   "url": "https://baliareproperty.com/listing/tanah-2743-m2-disewakan-di-pantai-pererenan.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-2743-m2-disewakan-di-pantai-pererenan.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-2743-m2-disewakan-di-pantai-pererenan.html",
+   "type": "land",
+   "offer": "leasehold",
+   "title": "Tanah komersial 2.743 m² disewakan di jalan utama Pantai Pererenan",
+   "title_en": "2,743 m² commercial land for lease on the main road of Pererenan Beach",
+   "description": "Lahan komersial 27,43 are langsung di jalan utama Pantai Pererenan, kawasan lifestyle yang berkembang pesat. Lebar depan 27 meter, SHM, zona pariwisata, dikelilingi kafe, hotel, dan guest house. Disewakan minimal 25 tahun, cocok untuk kafe, restoran, gym, villa, atau boutique hotel.",
+   "description_en": "27.43-are commercial land directly on the main road of Pererenan Beach, a fast-growing lifestyle destination. 27 m frontage, SHM, tourism zoning, surrounded by cafes, hotels and guest houses. For lease, minimum 25 years; ideal for a cafe, restaurant, gym, villas or a boutique hotel.",
+   "price": 37716000000,
+   "currency": "IDR",
+   "price_text": "Rp37,716 Miliar",
+   "price_label": "Total 25 tahun (minimal)",
+   "price_lines": "Sewa per are/tahun | Sewa 27,43 are/tahun | Total 25 tahun (minimal)",
+   "price_usd": null,
+   "lease_years": 25,
+   "land_m2": 2743,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "SHM",
+   "zoning": "Pariwisata (ITR)",
+   "location": {
+    "area": "Pantai Pererenan",
+    "district": "Canggu",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Pantai Pererenan, Canggu, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/F3m7phthuDYjDhjH6"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-2743-m2-disewakan-di-pantai-pererenan/1.jpg?v=b8a2205f",
+    "https://baliareproperty.com/img/wm/tanah-2743-m2-disewakan-di-pantai-pererenan/2.jpg?v=d5860e09",
+    "https://baliareproperty.com/img/wm/tanah-2743-m2-disewakan-di-pantai-pererenan/3.jpg?v=cda6eb64",
+    "https://baliareproperty.com/img/wm/tanah-2743-m2-disewakan-di-pantai-pererenan/4.jpg?v=31f5f88c",
+    "https://baliareproperty.com/img/wm/tanah-2743-m2-disewakan-di-pantai-pererenan/5.jpg?v=eb58ed9d",
+    "https://baliareproperty.com/img/wm/tanah-2743-m2-disewakan-di-pantai-pererenan/6.jpg?v=371e583c",
+    "https://baliareproperty.com/img/wm/tanah-2743-m2-disewakan-di-pantai-pererenan/7.jpg?v=c390fc5f"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "2.743 m² (27,43 are)"
+    ],
+    [
+     "Status",
+     "Leasehold (sewa) minimal 25 tahun"
+    ],
+    [
+     "Sertifikat",
+     "SHM"
+    ],
+    [
+     "Zona",
+     "Pariwisata (ITR)"
+    ],
+    [
+     "Lebar depan",
+     "27 m"
+    ],
+    [
+     "Akses jalan",
+     "Jalan utama Pantai Pererenan"
+    ],
+    [
+     "Lokasi",
+     "Pantai Pererenan, Canggu, Kuta Utara"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
