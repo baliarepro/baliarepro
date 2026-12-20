@@ -101,7 +101,7 @@
     if (!sold && cov && age(cov.d) <= 30) badges.push(["d", "↓ " + T.drop]);
     else if (!sold && cov && age(cov.a) <= 14) badges.push(["n", T.nw]);
     if (c.classList.contains("recommended")) badges.push(["k", "★ " + T.rec]);
-    var lease = /lease|аренд/i.test(legalTxt), free = /freehold|SHM|HGB|собствен/i.test(legalTxt);
+    var lease = /lease|аренд|\bsewa|over ?(kontrak|contract)/i.test(legalTxt), free = /freehold|SHM|HGB|собствен|\bjual\b/i.test(legalTxt);
     if (free && lease) badges.push(["", "Freehold / Leasehold"]); else if (lease) badges.push(["", "Leasehold"]); else if (free) badges.push(["", "Freehold"]);
     var b0 = c.querySelector(".card-top > .badge");
     if (b0 && !sold) badges.push([b0.classList.contains("sand") ? "g" : "", txt(b0)]);
@@ -165,17 +165,17 @@
   if (document.body.hasAttribute("data-listing") || !document.querySelector(".chip[data-j]")) return;
   var L = (document.documentElement.lang || "id").slice(0, 2);
   var T = {
-    id: { price: "Budget", land: "Luas tanah", beds: "Kamar tidur", sort: "Urutkan", any: "Semua", def: "Bawaan", cheap: "Harga termurah", exp: "Harga termahal", big: "Tanah terluas",
+    id: { ten: "Kepemilikan", free: "Freehold (hak milik)", lease: "Leasehold (sewa jangka panjang)", price: "Budget", land: "Luas tanah", beds: "Kamar tidur", sort: "Urutkan", any: "Semua", def: "Bawaan", cheap: "Harga termurah", exp: "Harga termahal", big: "Tanah terluas",
       reset: "Reset", found: "listing cocok", none: "Belum ada listing yang cocok dengan filter ini.", wa: "Kabari saya lewat WhatsApp",
       notifyH: "🔔 Kabari saya bila ada listing baru", notifyP: "Belum ketemu yang pas? Tulis kebutuhan Anda, kami kabari lewat WhatsApp begitu ada listing yang cocok.",
       type: "Jenis", area: "Area incaran", budget: "Budget", name: "Nama (opsional)", send: "Kirim lewat WhatsApp", follow: "Atau ikuti semua listing baru di", types: ["Tanah", "Villa", "Rumah", "Komersial"],
       msg: function (o) { return "Halo Pak Bagoes, tolong kabari saya bila ada listing baru yang cocok:\n• Jenis: " + o.type + "\n• Area: " + o.area + "\n• Budget: " + o.budget + (o.land ? "\n• Luas tanah: " + o.land : "") + (o.name ? "\nNama: " + o.name : "") + "\nTerima kasih."; } },
-    en: { price: "Budget", land: "Land size", beds: "Bedrooms", sort: "Sort", any: "Any", def: "Default", cheap: "Lowest price", exp: "Highest price", big: "Largest land",
+    en: { ten: "Ownership", free: "Freehold", lease: "Leasehold", price: "Budget", land: "Land size", beds: "Bedrooms", sort: "Sort", any: "Any", def: "Default", cheap: "Lowest price", exp: "Highest price", big: "Largest land",
       reset: "Reset", found: "matching listings", none: "No listings match these filters yet.", wa: "Notify me on WhatsApp",
       notifyH: "🔔 Notify me about new listings", notifyP: "Haven't found the right one? Tell us what you need and we'll message you on WhatsApp when a matching listing comes in.",
       type: "Type", area: "Preferred area", budget: "Budget", name: "Name (optional)", send: "Send via WhatsApp", follow: "Or follow every new listing on", types: ["Land", "Villa", "House", "Commercial"],
       msg: function (o) { return "Hello Pak Bagoes, please let me know when a new listing matches:\n• Type: " + o.type + "\n• Area: " + o.area + "\n• Budget: " + o.budget + (o.land ? "\n• Land size: " + o.land : "") + (o.name ? "\nName: " + o.name : "") + "\nThank you."; } },
-    ru: { price: "Бюджет", land: "Площадь участка", beds: "Спальни", sort: "Сортировка", any: "Любая", def: "По умолчанию", cheap: "Сначала дешевле", exp: "Сначала дороже", big: "Самый большой участок",
+    ru: { ten: "Право", free: "Freehold (собственность)", lease: "Leasehold (аренда)", price: "Бюджет", land: "Площадь участка", beds: "Спальни", sort: "Сортировка", any: "Любая", def: "По умолчанию", cheap: "Сначала дешевле", exp: "Сначала дороже", big: "Самый большой участок",
       reset: "Сбросить", found: "подходящих объектов", none: "Пока нет объектов по этим фильтрам.", wa: "Сообщите мне в WhatsApp",
       notifyH: "🔔 Сообщите о новых объектах", notifyP: "Не нашли подходящее? Опишите, что ищете, — мы напишем в WhatsApp, когда появится подходящий объект.",
       type: "Тип", area: "Район", budget: "Бюджет", name: "Имя (необязательно)", send: "Отправить в WhatsApp", follow: "Или подписывайтесь на новые объекты:", types: ["Участок", "Вилла", "Дом", "Коммерция"],
@@ -212,10 +212,19 @@
     var v = ""; [].some.call(c.querySelectorAll("dl.specs > div"), function (d) { if (rx.test(txt(d.querySelector("dt")))) { v = txt(d.querySelector("dd")); return true; } }); return v;
   }
   function landOf(c) { var s = specOf(c, /^(Luas tanah|Luas tanah total|Land size|Площадь участка)/i); if (!s) return NaN; var n = numIn(s); return /\bha\b|га/.test(s) && !/m²|м²/.test(s) ? n * 1e4 : n; }
+  // Freehold / Leasehold (permintaan pemilik 20 Des 2026): dari judul, spesifikasi (label + isi) & label baris harga.
+  // "Sewa …" (jangka panjang / per tahun) = leasehold, sama seperti versi EN/RU ("lease", "аренда"). Tanpa keterangan sewa = freehold.
+  function tenureOf(c) {
+    var t = txt(c.querySelector("h4")) + " " + [].map.call(c.querySelectorAll("dl.specs > div"), txt).join(" ") + " " +
+      [].map.call(c.querySelectorAll(".price small"), txt).join(" ");
+    var lease = /lease|аренд|\bsewa|disewakan|over ?(kontrak|contract)|\brent/i.test(t);
+    var free = /freehold|\bSHM\b|\bHGB\b|hak milik|собствен|\bjual\b|\bsale\b|продаж/i.test(t);
+    return (free || !lease ? "f" : "") + (lease ? "l" : "");
+  }
   function bedsOf(c) { var s = specOf(c, /^(Kamar tidur|Bedrooms|Спальни)/i); var m = /\d+/.exec(s); return m ? +m[0] : NaN; }
 
   var cards = [].slice.call(document.querySelectorAll("section.type article.card")).map(function (c, i) {
-    return { el: c, i: i, area: c.closest(".area"), price: priceOf(c), land: landOf(c), beds: bedsOf(c), sold: c.classList.contains("sold") };
+    return { el: c, i: i, area: c.closest(".area"), ten: tenureOf(c), price: priceOf(c), land: landOf(c), beds: bedsOf(c), sold: c.classList.contains("sold") };
   });
   var areas = [].slice.call(document.querySelectorAll("section.type .area"));
   areas.forEach(function (a) { a.dataset.cfOrig = a.hasAttribute("data-empty") ? "1" : ""; });
@@ -238,7 +247,8 @@
   var opt = function (vals, any) { return '<option value="">' + any + "</option>" + vals.map(function (v, i) { return '<option value="' + i + '">' + v + "</option>"; }).join(""); };
   var bar = document.createElement("div");
   bar.className = "cf"; bar.setAttribute("data-noi18n", "");
-  bar.innerHTML = '<label>' + T.price + '<select data-f="p">' + opt(B, T.any) + '</select></label>' +
+  bar.innerHTML = '<label>' + T.ten + '<select data-f="t"><option value="">' + T.any + '</option><option value="f">' + T.free + '</option><option value="l">' + T.lease + '</option></select></label>' +
+    '<label>' + T.price + '<select data-f="p">' + opt(B, T.any) + '</select></label>' +
     '<label>' + T.land + '<select data-f="l">' + opt(LAL, T.any) + '</select></label>' +
     '<label>' + T.beds + '<select data-f="b">' + opt(["2+", "3+", "4+", "5+"], T.any) + '</select></label>' +
     '<label>' + T.sort + '<select data-f="s"><option value="">' + T.def + '</option><option value="c">' + T.cheap + '</option><option value="e">' + T.exp + '</option><option value="g">' + T.big + '</option></select></label>' +
@@ -252,10 +262,11 @@
 
   var sel = function (k) { return bar.querySelector('[data-f="' + k + '"]').value; };
   function apply() {
-    var p = sel("p"), l = sel("l"), b = sel("b"), s = sel("s"), active = p || l || b;
+    var t = sel("t"), p = sel("p"), l = sel("l"), b = sel("b"), s = sel("s"), active = t || p || l || b;
     var shown = 0;
     cards.forEach(function (c) {
       var ok = true;
+      if (t) ok = ok && c.ten.indexOf(t) >= 0;
       if (p !== "") { var r = PR[+p]; ok = ok && c.price >= r[0] && c.price < r[1]; }
       if (l !== "") { var q = LA[+l]; ok = ok && c.land >= q[0] && c.land < q[1]; }
       if (b !== "") ok = ok && c.beds >= 2 + +b;
@@ -285,7 +296,7 @@
   bar.querySelector(".cf-r").addEventListener("click", function () { [].forEach.call(bar.querySelectorAll("select"), function (x) { x.value = ""; }); apply(); });
   document.addEventListener("click", function (e) { if (e.target.closest(".chip")) setTimeout(function () {
     var visible = cards.filter(function (c) { return !c.el.classList.contains("cf-out") && !c.el.closest("[hidden]"); }).length;
-    var active = sel("p") || sel("l") || sel("b");
+    var active = sel("t") || sel("p") || sel("l") || sel("b");
     bar.querySelector(".cf-n").textContent = active ? visible + " " + T.found : ""; none.classList.toggle("on", !!active && !visible);
   }, 0); });
 
