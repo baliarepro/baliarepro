@@ -101,6 +101,7 @@
     if (!sold && cov && age(cov.d) <= 30) badges.push(["d", "↓ " + T.drop]);
     else if (!sold && cov && age(cov.a) <= 14) badges.push(["n", T.nw]);
     if (c.classList.contains("recommended")) badges.push(["k", "★ " + T.rec]);
+    legalTxt = legalTxt.replace(/(estimasi|potensi|estimated|potential|ожидаем\S*)?\s*(sewa|rental|rent|аренд\S*)\s*(income\s*)?(per|\/)\s*(malam|hari|night|day|сутки|ночь)/gi, " ");
     var lease = /lease|аренд|\bsewa|over ?(kontrak|contract)/i.test(legalTxt), free = /freehold|SHM|HGB|собствен|\bjual\b/i.test(legalTxt);
     if (free && lease) badges.push(["", "Freehold / Leasehold"]); else if (lease) badges.push(["", "Leasehold"]); else if (free) badges.push(["", "Freehold"]);
     var b0 = c.querySelector(".card-top > .badge");
@@ -215,8 +216,13 @@
   // Freehold / Leasehold (permintaan pemilik 20 Des 2026): dari judul, spesifikasi (label + isi) & label baris harga.
   // "Sewa …" (jangka panjang / per tahun) = leasehold, sama seperti versi EN/RU ("lease", "аренда"). Tanpa keterangan sewa = freehold.
   function tenureOf(c) {
-    var t = txt(c.querySelector("h4")) + " " + [].map.call(c.querySelectorAll("dl.specs > div"), txt).join(" ") + " " +
+    var t = txt(c.querySelector("h4")) + " " + [].map.call(c.querySelectorAll("dl.specs > div"), function (d) { return [].map.call(d.children, txt).join(" "); }).join(" ") + " " +
       [].map.call(c.querySelectorAll(".price small"), txt).join(" ");
+    // estimasi pendapatan sewa harian (villa rental) bukan leasehold
+    t = t.replace(/(estimasi|potensi|estimated|potential|ожидаем\S*)?\s*(sewa|rental|rent|аренд\S*)\s*(income\s*)?(per|\/)\s*(malam|hari|night|day|сутки|ночь)/gi, " ").replace(/rental (income|yield)|доход от аренды/gi, " ");
+    // Judul jelas sewa (disewakan / leasehold / over kontrak) tanpa kata jual di judul & label harga → leasehold saja (sertifikat SHM tanahnya tidak dihitung freehold)
+    var head = txt(c.querySelector("h4")) + " " + [].map.call(c.querySelectorAll(".price small"), txt).join(" ");
+    if (/disewakan|leasehold|for lease|lease takeover|over ?(kontrak|contract)|аренд/i.test(txt(c.querySelector("h4"))) && !/freehold|\bjual\b|\bsale\b|продаж/i.test(head)) return "l";
     var lease = /lease|аренд|\bsewa|disewakan|over ?(kontrak|contract)|\brent/i.test(t);
     var free = /freehold|\bSHM\b|\bHGB\b|hak milik|собствен|\bjual\b|\bsale\b|продаж/i.test(t);
     return (free || !lease ? "f" : "") + (lease ? "l" : "");
