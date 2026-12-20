@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-2743-m2-disewakan-di-pantai-pererenan": {
+    id: { t: "Disewakan Tanah Komersial 2.743 m² di Pantai Pererenan Bali", d: "Tanah 27,43 are di jalan utama Pantai Pererenan, lebar depan 27 m, SHM, zona pariwisata. Sewa Rp55 jt/are/tahun, min. 25 tahun. Cocok kafe/hotel. WhatsApp." },
+    en: { t: "Commercial Land for Lease 2,743 m² in Pererenan Beach, Bali", d: "27.43-are land on the main road of Pererenan Beach, 27 m frontage, SHM, tourism zone. Lease IDR 55M/are/year, min. 25 years. For cafe or hotel. WhatsApp." },
+    ru: { t: "Аренда коммерческого участка 2 743 м² у пляжа Перерена, Бали", d: "Участок 27,43 аре на главной дороге пляжа Перерена, фасад 27 м, SHM, туристическая зона. Аренда 55 млн IDR/аре/год, от 25 лет. Кафе, отель. WhatsApp." } },
   "tanah-70-are-pinggir-jalan-di-pemelisan-canggu": {
     id: { t: "Dijual Tanah 70 Are Pinggir Jalan di Pemelisan, Canggu Bali", d: "Lahan 70 are pinggir jalan di Pemelisan, Canggu, bisa beli sebagian: depan Rp2,4 M/are (min. 20 are), belakang Rp2 M/are (min. 10 are). Cocok villa/hotel. WhatsApp." },
     en: { t: "70-Are Roadside Land for Sale in Pemelisan, Canggu, Bali", d: "70-are roadside parcel in Pemelisan, Canggu, partial purchase: front IDR 2.4B/are (min. 20 are), back IDR 2B/are (min. 10 are). For villas or hotels. WhatsApp." },
