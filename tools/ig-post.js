@@ -61,6 +61,7 @@ function tags(l) {
   const area = (AREA_TAG.find((a) => hay.includes(a[0])) || [, /\bkuta\b/.test(hay) ? "#kutabali" : "#bukitbali"])[1];
   return [...new Set([TYPE_TAG[l.type] || "#propertibali", area, "#baliproperty", "#balirealestate", "#propertibali"])].slice(0, 5).join(" ");
 }
+function dealWord(t) { const s = /disewakan|\bsewa\b|for lease|for rent/i.test(t), j = /dijual/i.test(t); return /over kontrak/i.test(t) ? "OVER KONTRAK" : s && j ? "DIJUAL / DISEWAKAN" : s ? "DISEWAKAN" : "DIJUAL"; }
 // Baris pertama (±125 karakter yang tampil di feed sebelum "… selengkapnya"): judul + harga utama + fakta kunci.
 function caption(l, seo, again) {
   const d = parseCard(l.html);
@@ -71,7 +72,7 @@ function caption(l, seo, again) {
     s[0] === "Kamar tidur" ? s[1] + " KT" : s[0] === "Luas bangunan" ? "bangunan " + s[1] : s[0] === "Luas tanah" ? "tanah " + s[1].replace(/ \(.*\)/, "") :
     /^(ITR|Zonasi|ITR \/ Zonasi)$/.test(s[0]) ? "ITR " + s[1] : s[1]);
   const lines = [];
-  lines.push(`${again && l.drop ? "🔻 HARGA TURUN ·" : again ? "✅ MASIH TERSEDIA ·" : /^(over kontrak|disewakan)/i.test(short) ? "🏝️" : "🏝️ DIJUAL"} ${short}${main ? " · " + main.value + (/unit/i.test(main.label) ? "/unit" : /tahun/i.test(main.label) ? "/tahun" : "") : ""}`);
+  lines.push(`${again && l.drop ? "🔻 HARGA TURUN ·" : again ? "✅ MASIH TERSEDIA ·" : "🏝️ " + dealWord(l.title)} ${short}${main ? " · " + main.value + (/unit/i.test(main.label) ? "/unit" : /(\/|per )tahun/i.test(main.label) && !/total/i.test(main.label) ? "/tahun" : /total.*tahun/i.test(main.label) ? ` (${main.label.replace(/\s*\(.*?\)/g, "").toLowerCase()})` : "") : ""}`);
   if (facts.length) lines.push(facts.join(" · "));
   if (again && l.drop && l.drop.from) lines.push(`Sebelumnya ${l.drop.from.replace(/\s+/g, " ")} → sekarang ${l.drop.to.replace(/\s+/g, " ")}`);
   lines.push(`📍 ${l.eyebrow}, Bali`, "");

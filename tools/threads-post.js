@@ -47,13 +47,14 @@ function fit(head, body, tail) {
 // Villa → Bali (pembaca ekspat & gaya hidup); tanah, rumah, komersial → Real Estate; berita & edukasi mingguan → Bali.
 const topicFor = (t) => (t.kind === "weekly" ? "Bali" : t.l && t.l.type === "villa" ? "Bali" : "Real Estate");
 
+function dealWord(t) { const s = /disewakan|\bsewa\b|for lease|for rent/i.test(t), j = /dijual/i.test(t); return /over kontrak/i.test(t) ? "OVER KONTRAK" : s && j ? "DIJUAL / DISEWAKAN" : s ? "DISEWAKAN" : "DIJUAL"; }
 // ---------- Caption ----------
 function listingText(l, drop, again) {
   const d = parseCard(l.html);
   const main = d.prices.find((p) => p.hl) || d.prices[d.prices.length - 1];
   const pick = ["Luas tanah", "Luas bangunan", "Kamar tidur", "Sertifikat", "Legalitas", "ITR", "ITR / Zonasi", "Zona", "Zonasi", "Posisi", "View"];
   const specs = pick.map((k) => d.specs.find((s) => s[0] === k)).filter(Boolean).slice(0, 4);
-  const head = drop ? `🔻 HARGA TURUN · ${l.title}\n📍 ${l.eyebrow}, Bali` : again ? `✅ MASIH TERSEDIA · ${l.title}\n📍 ${l.eyebrow}, Bali` : `🏝️ DIJUAL · ${l.title}\n📍 ${l.eyebrow}, Bali`;
+  const head = drop ? `🔻 HARGA TURUN · ${l.title}\n📍 ${l.eyebrow}, Bali` : again ? `✅ MASIH TERSEDIA · ${l.title}\n📍 ${l.eyebrow}, Bali` : `🏝️ ${dealWord(l.title)} · ${l.title}\n📍 ${l.eyebrow}, Bali`;
   const body = [];
   if (drop && drop.from) body.push(`Sebelumnya ${drop.from.replace(/\s+/g, " ")} → sekarang ${drop.to.replace(/\s+/g, " ")}`);
   if (main) body.push(`💰 ${main.label}: ${main.value}`);

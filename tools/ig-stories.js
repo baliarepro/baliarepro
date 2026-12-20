@@ -16,6 +16,7 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const loadState = () => { const s = fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, "utf8")) : {}; s.posted = s.posted || {}; s.errors = s.errors || {}; return s; };
 
+function dealWord(t) { const s = /disewakan|\bsewa\b|for lease|for rent/i.test(t), j = /dijual/i.test(t); return /over kontrak/i.test(t) ? "OVER KONTRAK" : s && j ? "DIJUAL / DISEWAKAN" : s ? "DISEWAKAN" : "DIJUAL"; }
 function pick(state, all, want) {
   const ig = JSON.parse(fs.readFileSync(path.join(ROOT, "tools/ig-state.json"), "utf8"));
   const live = all.filter((l) => !l.hidden && !l.sold && R.photosOf(l.slug).length >= 1 && (!want || l.slug === want));
@@ -47,7 +48,7 @@ h1{font-size:${l.title.length > 48 ? 58 : 66}px;margin-bottom:22px}
 .cta .web{font:500 30px "JetBrains Mono",monospace;color:#D9A441;letter-spacing:.04em}
 </style></head><body>
 <div class="bg" style="background-image:url('${u}')"></div><div class="ph" style="background-image:url('${u}')"></div>
-<div class="top"><div class="brand">${R.MARK}<span>Bali Are Property</span></div><div class="tag">${drop ? "🔻 Harga turun" : "Dijual"}</div></div>
+<div class="top"><div class="brand">${R.MARK}<span>Bali Are Property</span></div><div class="tag">${drop ? "🔻 Harga turun" : (w => w[0] + w.slice(1).toLowerCase())(dealWord(l.title))}</div></div>
 <div class="panel"><div class="loc">📍 ${R.esc(l.eyebrow)} · Bali</div><h1>${R.esc(l.title)}</h1>
 ${d.main ? `<div class="price"><b>${R.esc(d.main.value)}</b><span>${drop && drop.from ? `Sebelumnya <s>${R.esc(drop.from)}</s> · ` : ""}${R.esc(d.main.label)}</span></div>` : ""}
 ${specs.length ? `<div class="facts">${specs.map((s) => `<span>${R.esc(s)}</span>`).join("")}</div>` : ""}</div>

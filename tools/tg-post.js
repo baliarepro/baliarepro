@@ -45,7 +45,7 @@ function tgText(cap, link, drop) {
   const { fbText } = require("./fb-post.js");
   let lines = fbText(cap, link).split("\n").filter((l) => !/^#/.test(l.trim()));
   if (drop) {
-    lines[0] = lines[0].replace(/^(🏝️ DIJUAL|🏝️|✅ MASIH TERSEDIA ·)\s*/, "🔻 HARGA TURUN · ");
+    lines[0] = lines[0].replace(/^(🏝️ (DIJUAL \/ DISEWAKAN|DIJUAL|DISEWAKAN|OVER KONTRAK)|🏝️|✅ MASIH TERSEDIA ·)\s*/, "🔻 HARGA TURUN · ");
     if (drop.from) lines.splice(1, 0, `Sebelumnya ${drop.from.replace(/\s+/g, " ")} → sekarang ${drop.to.replace(/\s+/g, " ")}`);
   }
   const fit = () => lines.join("\n").replace(/\n{3,}/g, "\n\n").trim();

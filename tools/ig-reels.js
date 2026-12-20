@@ -22,6 +22,7 @@ const photosOf = (slug) => {
   const d = path.join(ROOT, "img/wm", slug);
   return fs.existsSync(d) ? fs.readdirSync(d).filter((f) => /\.jpe?g$/i.test(f)).sort((a, b) => (parseInt(a) || 999) - (parseInt(b) || 999) || a.localeCompare(b)).slice(0, 3).map((f) => path.join(d, f)) : [];
 };
+function dealWord(t) { const s = /disewakan|\bsewa\b|for lease|for rent/i.test(t), j = /dijual/i.test(t); return /over kontrak/i.test(t) ? "OVER KONTRAK" : s && j ? "DIJUAL / DISEWAKAN" : s ? "DISEWAKAN" : "DIJUAL"; }
 function parse(l) {
   const prices = [...l.html.matchAll(/<div(?: class="([^"]*)")?><small>([\s\S]*?)<\/small><b>([\s\S]*?)<\/b><\/div>/g)].map((m) => ({ hl: /\bhl\b/.test(m[1] || ""), label: strip(m[2]), value: strip(m[3]) }));
   const specs = [...l.html.matchAll(/<dt>([\s\S]*?)<\/dt><dd>([\s\S]*?)<\/dd>/g)].map((m) => [strip(m[1]), strip(m[2])]);
@@ -64,7 +65,7 @@ function frames(l, d, photos) {
   const chips = (arr) => `<div class="chips">${arr.map((s) => `<div><small>${esc(s[0])}</small>${esc(s[1])}</div>`).join("")}</div>`;
   const others = d.prices.filter((p) => p !== d.main).slice(0, 2);
   const out = [];
-  out.push(`${ph(photos[0])}${top(l.drop ? "🔻 Harga turun" : "DIJUAL")}<div class="panel"><div class="loc">📍 ${esc(l.eyebrow)} · Bali</div><h1>${esc(l.title)}</h1>${d.main ? `<div class="price"><b>${esc(d.main.value)}</b><span>${l.drop && l.drop.from ? `Sebelumnya <s>${esc(l.drop.from)}</s> · ` : ""}${esc(d.main.label)}</span></div>` : ""}</div>`);
+  out.push(`${ph(photos[0])}${top(l.drop ? "🔻 Harga turun" : dealWord(l.title))}<div class="panel"><div class="loc">📍 ${esc(l.eyebrow)} · Bali</div><h1>${esc(l.title)}</h1>${d.main ? `<div class="price"><b>${esc(d.main.value)}</b><span>${l.drop && l.drop.from ? `Sebelumnya <s>${esc(l.drop.from)}</s> · ` : ""}${esc(d.main.label)}</span></div>` : ""}</div>`);
   const rest = photos.slice(1);
   const groups = [specs.slice(0, 2), specs.slice(2, 4)];
   rest.forEach((p, i) => {
