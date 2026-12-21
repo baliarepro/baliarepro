@@ -5,6 +5,582 @@
 //    pts: [3 fakta ≤70 karakter], arti: 1 kalimat "artinya bagi Anda" ≤110 karakter}. Tanpa ig, slide dibuat otomatis dari judul & isi.
 const NEWS = [
   {
+    "slug": "buva-rights-issue-rampung-alila-villas-uluwatu-tarif-rp12-juta",
+    "date": "2026-12-21",
+    "ig": {
+      "stat": "Rp12,2 jt",
+      "statL": "tarif rata-rata per malam Alila Villas Uluwatu (hingga kuartal III 2026)",
+      "h": "BUVA kantongi Rp1,54 T, tarif villa Uluwatu naik 10%",
+      "pts": [
+        "Okupansi Alila Villas Uluwatu 65,65% hingga kuartal III 2026",
+        "Laba usaha BUVA Rp76,47 miliar, naik 26,53%",
+        "±73% dana rights issue untuk lahan & proyek, termasuk Uluwatu"
+      ],
+      "arti": "Tarif villa mewah di Uluwatu terus naik — sinyal permintaan segmen premium di Bukit masih kuat."
+    },
+    "sources": [
+      {
+        "t": "Suara.com – Usai Right Issue, Emiten BUVA Catat Laba Usaha Naik 26,53% (16 Des 2026)",
+        "u": "https://www.suara.com/bisnis/2026/12/16/191609/usai-right-issue-emiten-buva-catat-laba-usaha-naik-2653"
+      },
+      {
+        "t": "Journal Arta – Fokus Buva Setelah Kantongi Dana Rights Issue Gede Rp1,54 T (18 Des 2026)",
+        "u": "https://journalarta.com/news/2026/12/18/buva-siapkan-ekspansi-setelah-rights-issue-rp154-triliun/"
+      }
+    ],
+    "id": {
+      "tag": "Emiten & Hotel",
+      "title": "BUVA rampungkan rights issue Rp1,54 triliun; tarif rata-rata Alila Villas Uluwatu tembus Rp12,21 juta per malam",
+      "summary": "Dalam paparan publik 16 Desember 2026, PT Bukit Uluwatu Villa Tbk (BUVA) melaporkan dana rights issue sekitar Rp1,54 triliun telah terhimpun, laba usaha naik 26,53%, dan tarif rata-rata Alila Villas Uluwatu naik 10,22%.",
+      "body": [
+        {
+          "p": "PT Bukit Uluwatu Villa Tbk (BUVA), pemilik jaringan resort Alila di Bali, menggelar paparan publik tahunan pada Rabu, 16 Desember 2026. Perusahaan menyatakan penambahan modal dengan HMETD (rights issue) II telah menghimpun sekitar Rp1,54 triliun dari 6.154.263.660 saham baru seharga Rp250 per saham. Aksi ini disetujui RUPSLB 26 Februari 2026 dan mendapat pernyataan efektif OJK pada 5 Oktober 2026."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Sekitar 73% dana untuk ekspansi lahan dan proyek (pengembangan kawasan Uluwatu, renovasi Alila Ubud, kawasan terpadu Lagoi di Bintan), sekitar 27% untuk pelunasan utang, termasuk pelunasan dipercepat seluruh pokok pinjaman Bank Mandiri Rp417,8 miliar pada 20 November 2026.",
+            "Hingga 30 September 2026, pendapatan naik 9,37% menjadi Rp315,75 miliar dan laba usaha naik 26,53% menjadi Rp76,47 miliar; margin EBITDA 35,1% (sebelumnya 32,4%).",
+            "Laba periode berjalan Rp40,90 miliar, turun dari Rp109,07 miliar karena tahun lalu ada bagian laba Rp78,35 miliar dari penjualan aset di Labuan Bajo.",
+            "Alila Villas Uluwatu: okupansi 65,65% dengan tarif rata-rata naik 10,22% menjadi sekitar Rp12,21 juta per malam. Alila Ubud 72,08%, Alila Manggis 46,03%."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer dan investor"
+        },
+        {
+          "p": "Dari sudut pandang Bali Are Property, angka Alila Villas Uluwatu adalah tolok ukur yang jarang dipublikasikan: tarif rata-rata di atas Rp12 juta per malam dan masih naik dua digit. Bersama rencana pengembangan kawasan Uluwatu oleh emiten yang neraca utangnya kini ringan (rasio liabilitas terhadap ekuitas 25,5%), ini menunjukkan modal institusi masih percaya pada segmen mewah di Bukit. Bagi investor villa, angka ini sebaiknya dibaca sebagai batas atas segmen resort bermerek — proyeksi villa pribadi tetap perlu dihitung dengan okupansi dan tarif yang lebih konservatif."
+        },
+        {
+          "note": "Informasi ini bukan rekomendasi membeli atau menjual saham maupun nasihat investasi."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Listed companies & hotels",
+      "title": "BUVA completes Rp1.54 trillion rights issue; Alila Villas Uluwatu average rate tops Rp12.21 million a night",
+      "summary": "At its 16 December 2026 public expose, PT Bukit Uluwatu Villa Tbk (BUVA) reported about Rp1.54 trillion raised in its rights issue, operating profit up 26.53% and the average rate at Alila Villas Uluwatu up 10.22%.",
+      "body": [
+        {
+          "p": "PT Bukit Uluwatu Villa Tbk (BUVA), owner of the Alila resorts in Bali, held its annual public expose on Wednesday, 16 December 2026. The company said its second rights issue raised about Rp1.54 trillion from 6,154,263,660 new shares priced at Rp250 each. The issue was approved by an EGM on 26 February 2026 and declared effective by the OJK on 5 October 2026."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "About 73% of the proceeds go to land and project expansion (Uluwatu area development, the Alila Ubud renovation and the Lagoi integrated area in Bintan) and about 27% to debt repayment, including early repayment of the full Rp417.8 billion Bank Mandiri loan principal on 20 November 2026.",
+            "In the period to 30 September 2026, revenue rose 9.37% to Rp315.75 billion and operating profit rose 26.53% to Rp76.47 billion; EBITDA margin was 35.1% (previously 32.4%).",
+            "Profit for the period was Rp40.90 billion, down from Rp109.07 billion, because last year included a Rp78.35 billion share of gains from an asset sale in Labuan Bajo.",
+            "Alila Villas Uluwatu: 65.65% occupancy, with the average daily rate up 10.22% to about Rp12.21 million a night. Alila Ubud 72.08%, Alila Manggis 46.03%."
+          ]
+        },
+        {
+          "h": "What it means for buyers and investors"
+        },
+        {
+          "p": "From Bali Are Property's perspective, the Alila Villas Uluwatu figures are a rarely published benchmark: an average rate above Rp12 million a night, still rising by double digits. Together with plans to develop the Uluwatu area by a listed company whose debt is now light (liabilities-to-equity ratio of 25.5%), this shows institutional capital still believes in the luxury segment on the Bukit. Villa investors should read these numbers as the ceiling of the branded-resort segment — projections for a private villa should still use more conservative occupancy and rates."
+        },
+        {
+          "note": "This is not a recommendation to buy or sell shares, nor investment advice."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Эмитенты и отели",
+      "title": "BUVA завершила допэмиссию на 1,54 трлн рупий; средний тариф Alila Villas Uluwatu превысил 12,21 млн рупий за ночь",
+      "summary": "На публичной презентации 16 декабря 2026 года PT Bukit Uluwatu Villa Tbk (BUVA) сообщила о привлечении около 1,54 трлн рупий, росте операционной прибыли на 26,53% и среднего тарифа Alila Villas Uluwatu на 10,22%.",
+      "body": [
+        {
+          "p": "PT Bukit Uluwatu Villa Tbk (BUVA), владелец курортов Alila на Бали, провела ежегодную публичную презентацию в среду, 16 декабря 2026 года. Компания сообщила, что вторая допэмиссия с преимущественным правом (rights issue) принесла около 1,54 трлн рупий: 6 154 263 660 новых акций по 250 рупий. Эмиссию одобрило ВОСА 26 февраля 2026 года, OJK признало её эффективной 5 октября 2026 года."
+        },
+        {
+          "h": "Главное"
+        },
+        {
+          "ul": [
+            "Около 73% средств направляется на расширение земельного банка и проекты (развитие территории в Улувату, реновация Alila Ubud, комплекс Lagoi на Бинтане), около 27% — на погашение долга, включая досрочное погашение всей основной суммы кредита Bank Mandiri в 417,8 млрд рупий 20 ноября 2026 года.",
+            "За период до 30 сентября 2026 года выручка выросла на 9,37% до 315,75 млрд рупий, операционная прибыль — на 26,53% до 76,47 млрд рупий; маржа EBITDA 35,1% (ранее 32,4%).",
+            "Прибыль за период — 40,90 млрд рупий против 109,07 млрд, поскольку в прошлом году была доля прибыли 78,35 млрд рупий от продажи актива в Лабуан-Баджо.",
+            "Alila Villas Uluwatu: загрузка 65,65%, средний тариф вырос на 10,22% — примерно до 12,21 млн рупий за ночь. Alila Ubud — 72,08%, Alila Manggis — 46,03%."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей и инвесторов"
+        },
+        {
+          "p": "С точки зрения Bali Are Property, показатели Alila Villas Uluwatu — редко публикуемый ориентир: средний тариф выше 12 млн рупий за ночь и всё ещё растёт двузначными темпами. Вместе с планами развития территории в Улувату со стороны публичной компании с небольшой долговой нагрузкой (отношение обязательств к капиталу 25,5%) это показывает, что институциональный капитал по-прежнему верит в люксовый сегмент на Буките. Инвесторам в виллы стоит воспринимать эти цифры как верхнюю планку сегмента брендовых курортов — прогноз для частной виллы лучше строить на более консервативных загрузке и тарифе."
+        },
+        {
+          "note": "Это не рекомендация покупать или продавать акции и не инвестиционный совет."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "presiden-akan-jual-sebagian-besar-hotel-bumn-new-asia-forum",
+    "date": "2026-12-21",
+    "ig": {
+      "stat": "1.074",
+      "statL": "jumlah BUMN; 400 sudah ditutup, ±70 akan dipertahankan",
+      "h": "Presiden akan jual sebagian besar hotel milik pemerintah",
+      "pts": [
+        "Disampaikan di New Asia Forum, The Mulia Nusa Dua, 3 Des 2026",
+        "\"Perusahaan swasta lebih memahami cara mengelola hotel\"",
+        "Pelabuhan, bandara, dan jalan tol juga dibuka untuk swasta"
+      ],
+      "arti": "Bila terealisasi, aset hotel negara bisa masuk pasar — peluang langka bagi investor besar."
+    },
+    "sources": [
+      {
+        "t": "RMOL.id – Prabowo Bakal Jual Sebagian Besar Hotel Milik BUMN (4 Des 2026)",
+        "u": "https://rmol.id/read/2026/12/04/730688/prabowo-bakal-jual-sebagian-besar-hotel-milik-bumn"
+      },
+      {
+        "t": "ANTARA Bali – New Asia Forum capai lebih 30 MoU dan peluang investasi 194 miliar USD (video, 5 Des 2026)",
+        "u": "https://bali.antaranews.com/video/5900107/new-asia-forum-capai-lebih-30-mou-dan-peluang-investasi-194-miliar-usd"
+      }
+    ],
+    "id": {
+      "tag": "Investasi",
+      "title": "Presiden umumkan rencana menjual sebagian besar hotel milik pemerintah di New Asia Forum Nusa Dua",
+      "summary": "Dalam pidato di New Asia Forum 2026 di The Mulia, Nusa Dua, pada 3 Desember 2026, Presiden Prabowo menyatakan pemerintah akan menjual sebagian besar hotel milik pemerintah karena swasta dinilai lebih memahami pengelolaannya.",
+      "body": [
+        {
+          "p": "Presiden Prabowo Subianto menyampaikan rencana menjual sebagian besar hotel milik pemerintah dalam pidatonya di New Asia Forum (NAF) 2026 di The Mulia, Nusa Dua, Bali, pada Kamis, 3 Desember 2026. \"Kami juga akan menjual sebagian besar hotel milik pemerintah,\" ujarnya, seraya menambahkan bahwa perusahaan swasta dinilai lebih memahami cara mengelola hotel."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Rencana ini bagian dari perampingan BUMN: dari total 1.074 BUMN, 400 sudah ditutup.",
+            "Pemerintah menargetkan penutupan 250 BUMN tambahan hingga 31 Desember 2026; sekitar 70 BUMN yang dinilai strategis dan menguntungkan akan dipertahankan.",
+            "Pemerintah juga akan membuka peluang pengelolaan pelabuhan laut, bandara, dan jalan tol kepada swasta.",
+            "Menurut ANTARA, NAF 2026 menghasilkan lebih dari 30 MoU dengan peluang investasi 194 miliar dolar AS."
+          ]
+        },
+        {
+          "p": "Sumber yang kami baca belum menyebut daftar hotel, mekanisme penjualan, maupun jadwalnya."
+        },
+        {
+          "h": "Artinya bagi investor"
+        },
+        {
+          "p": "Bagi Bali Are Property, ini sinyal yang patut dipantau investor besar. Sejumlah hotel milik negara berada di lokasi pariwisata utama, dan pelepasan aset seperti ini jarang terjadi. Namun selama daftar aset, skema (lelang, penjualan langsung, atau kerja sama) dan jadwalnya belum diumumkan, belum ada yang bisa dihitung. Investor yang tertarik sebaiknya menyiapkan kriteria lokasi dan kemampuan pendanaan lebih dulu, lalu menunggu pengumuman resmi dari pemerintah atau BUMN terkait."
+        },
+        {
+          "note": "Informasi ini bukan nasihat investasi. Rencana pemerintah dapat berubah."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Investment",
+      "title": "President announces plan to sell most government-owned hotels at the New Asia Forum in Nusa Dua",
+      "summary": "In a speech at the New Asia Forum 2026 at The Mulia, Nusa Dua, on 3 December 2026, President Prabowo said the government will sell most of its hotels because private companies understand hotel management better.",
+      "body": [
+        {
+          "p": "President Prabowo Subianto announced a plan to sell most government-owned hotels in his speech at the New Asia Forum (NAF) 2026 at The Mulia, Nusa Dua, Bali, on Thursday, 3 December 2026. \"We will also sell most of the government's hotels,\" he said, adding that private companies understand better how to manage hotels."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "The plan is part of streamlining state-owned enterprises (BUMN): of 1,074 BUMN in total, 400 have already been closed.",
+            "The government targets closing another 250 BUMN by 31 December 2026; around 70 BUMN considered strategic and profitable will be kept.",
+            "The government will also open the operation of seaports, airports and toll roads to the private sector.",
+            "According to ANTARA, NAF 2026 produced more than 30 MoUs with investment opportunities of US$194 billion."
+          ]
+        },
+        {
+          "p": "The sources we read do not yet name the hotels, the sale mechanism or the timetable."
+        },
+        {
+          "h": "What it means for investors"
+        },
+        {
+          "p": "For Bali Are Property, this is a signal large investors should watch. Several state-owned hotels sit in prime tourism locations, and disposals like this are rare. But until the asset list, the scheme (auction, direct sale or partnership) and the timetable are announced, there is nothing to price yet. Interested investors should prepare their location criteria and funding capacity first, then wait for an official announcement from the government or the relevant state-owned company."
+        },
+        {
+          "note": "This is not investment advice. Government plans may change."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Инвестиции",
+      "title": "Президент объявил о планах продать большую часть государственных отелей на New Asia Forum в Нуса-Дуа",
+      "summary": "Выступая на New Asia Forum 2026 в отеле The Mulia в Нуса-Дуа 3 декабря 2026 года, президент Прабово заявил, что правительство продаст большую часть принадлежащих ему отелей, поскольку частные компании лучше умеют ими управлять.",
+      "body": [
+        {
+          "p": "Президент Прабово Субианто объявил о планах продать большую часть государственных отелей в своей речи на New Asia Forum (NAF) 2026 в The Mulia, Нуса-Дуа, Бали, в четверг, 3 декабря 2026 года. «Мы также продадим большую часть отелей, принадлежащих правительству», — сказал он, добавив, что частные компании лучше понимают, как управлять отелями."
+        },
+        {
+          "h": "Главное"
+        },
+        {
+          "ul": [
+            "План — часть сокращения числа госпредприятий (BUMN): из 1074 BUMN 400 уже закрыты.",
+            "Правительство планирует закрыть ещё 250 BUMN до 31 декабря 2026 года; около 70 BUMN, признанных стратегическими и прибыльными, сохранят.",
+            "Правительство также откроет частному сектору управление морскими портами, аэропортами и платными дорогами.",
+            "По данным ANTARA, на NAF 2026 подписано более 30 меморандумов с инвестиционными возможностями на 194 млрд долларов США."
+          ]
+        },
+        {
+          "p": "В прочитанных нами источниках пока не названы ни конкретные отели, ни механизм продажи, ни сроки."
+        },
+        {
+          "h": "Что это значит для инвесторов"
+        },
+        {
+          "p": "Для Bali Are Property это сигнал, за которым стоит следить крупным инвесторам. Ряд государственных отелей расположен в ключевых туристических локациях, и такие продажи бывают редко. Но пока не объявлены список активов, схема (аукцион, прямая продажа или партнёрство) и сроки, оценивать нечего. Заинтересованным инвесторам стоит заранее определить критерии по локации и возможности финансирования, а затем дождаться официального объявления правительства или соответствующего госпредприятия."
+        },
+        {
+          "note": "Это не инвестиционный совет. Планы правительства могут измениться."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "sengketa-proyek-oceaniq-villas-sawangan-gugatan-rp18-miliar",
+    "date": "2026-12-21",
+    "ig": {
+      "stat": "Rp18,29 M",
+      "statL": "nilai gugatan kontraktor terhadap pengembang Oceaniq Villas",
+      "h": "Kontraktor gugat pengembang villa di Sawangan Rp18,29 M",
+      "pts": [
+        "Gugatan wanprestasi didaftarkan di PN Denpasar, April 2026",
+        "Materiil Rp13,3 M + immateriil Rp5 M; retensi & pekerjaan tambahan",
+        "Sidang saksi dan ahli digelar 7 Desember 2026"
+      ],
+      "arti": "Beli villa inden? Cek progres, kontraktor, dan jadwal serah terima sebelum membayar bertahap."
+    },
+    "sources": [
+      {
+        "t": "NusaBali – Sengketa Pembayaran Proyek Oceaniq Villas, Kontraktor Gugat Rp18,29 Miliar (7 Des 2026)",
+        "u": "https://www.nusabali.com/berita/238407/sengketa-pembayaran-proyek-oceaniq-villas-kontraktor-gugat-rp1829-miliar"
+      }
+    ],
+    "id": {
+      "tag": "Kuta Selatan",
+      "title": "Sengketa pembayaran proyek Oceaniq Villas di Sawangan: kontraktor gugat pengembang Rp18,29 miliar",
+      "summary": "CV ASA Group Nusantara menggugat PT Inside Development Group di PN Denpasar sebesar Rp18,29 miliar terkait pembayaran pekerjaan proyek Oceaniq Villas di Sawangan, Kuta Selatan. Sidang saksi dan ahli digelar 7 Desember 2026.",
+      "body": [
+        {
+          "p": "Proyek villa Oceaniq Villas di kawasan Sawangan, Kuta Selatan, Badung, menjadi objek sengketa perdata di Pengadilan Negeri Denpasar. Kontraktor CV ASA Group Nusantara menggugat pengembang PT Inside Development Group (IDG) atas dugaan wanprestasi. Gugatan didaftarkan pada April 2026, dan pada 7 Desember 2026 majelis hakim yang diketuai Suarta memeriksa saksi dan ahli."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Total gugatan Rp18.297.703.441: ganti rugi materiil Rp13.297.703.441 dan immateriil Rp5 miliar.",
+            "Materiil terdiri dari kekurangan pembayaran pekerjaan sekitar Rp10,53 miliar dan biaya tenaga kerja, peralatan, kendaraan, akomodasi, listrik, serta komunikasi sekitar Rp2,76 miliar.",
+            "Penggugat mendalilkan kekurangan berupa retensi, progres pekerjaan, selisih volume, dan pekerjaan tambahan (variation order).",
+            "Seorang saksi menyebut baru vila nomor 1, 2, dan 13 yang diterima pemberi kerja, sementara nomor 4, 5, 7, dan 10 disebut belum diterima.",
+            "Kuasa hukum tergugat tidak berkomentar soal substansi gugatan dan menyatakan menghormati proses hukum."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer"
+        },
+        {
+          "p": "Bali Are Property tidak menilai siapa yang benar; perkara ini masih berjalan. Namun kasus seperti ini mengingatkan pembeli villa inden (off-plan) di Kuta Selatan bahwa sengketa pengembang dan kontraktor bisa memengaruhi progres pembangunan dan serah terima. Sebelum membayar bertahap, cek legalitas lahan dan PBG, siapa kontraktornya, progres fisik di lapangan, jadwal serah terima, serta klausul PPJB bila proyek terlambat. Kaitkan pembayaran dengan progres yang bisa diverifikasi, dan bila perlu cek perkara di SIPP pengadilan."
+        },
+        {
+          "note": "Informasi ini bukan nasihat hukum. Perkara masih dalam proses dan belum ada putusan."
+        }
+      ]
+    },
+    "en": {
+      "tag": "South Kuta",
+      "title": "Payment dispute over Oceaniq Villas in Sawangan: contractor sues developer for Rp18.29 billion",
+      "summary": "CV ASA Group Nusantara is suing PT Inside Development Group at the Denpasar District Court for Rp18.29 billion over payment for work on the Oceaniq Villas project in Sawangan, South Kuta. Witnesses and experts were heard on 7 December 2026.",
+      "body": [
+        {
+          "p": "The Oceaniq Villas project in Sawangan, South Kuta, Badung, is the subject of a civil dispute at the Denpasar District Court. Contractor CV ASA Group Nusantara is suing developer PT Inside Development Group (IDG) for alleged breach of contract. The suit was filed in April 2026, and on 7 December 2026 the panel chaired by Judge Suarta heard witnesses and experts."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "Total claim Rp18,297,703,441: material damages of Rp13,297,703,441 and immaterial damages of Rp5 billion.",
+            "Material damages consist of underpaid work of about Rp10.53 billion and labour, equipment, vehicle, accommodation, electricity and communication costs of about Rp2.76 billion.",
+            "The plaintiff cites shortfalls in retention, work progress, volume differences and additional work (variation orders).",
+            "A witness said only villas no. 1, 2 and 13 had been accepted by the employer, while no. 4, 5, 7 and 10 had reportedly not been accepted.",
+            "The defendant's lawyers did not comment on the substance of the claim and said they respect the legal process."
+          ]
+        },
+        {
+          "h": "What it means for buyers"
+        },
+        {
+          "p": "Bali Are Property takes no view on who is right; the case is ongoing. But cases like this remind off-plan villa buyers in South Kuta that disputes between developers and contractors can affect construction progress and handover. Before paying in instalments, check the land title and PBG, who the contractor is, physical progress on site, the handover schedule and the PPJB clauses on delays. Tie payments to verifiable progress and, if needed, check for cases in the court's SIPP system."
+        },
+        {
+          "note": "This is not legal advice. The case is still in progress and no verdict has been issued."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Южная Кута",
+      "title": "Спор об оплате по проекту Oceaniq Villas в Савангане: подрядчик требует с девелопера 18,29 млрд рупий",
+      "summary": "CV ASA Group Nusantara подала иск к PT Inside Development Group в районный суд Денпасара на 18,29 млрд рупий из-за оплаты работ по проекту Oceaniq Villas в Савангане, Южная Кута. 7 декабря 2026 года были заслушаны свидетели и эксперты.",
+      "body": [
+        {
+          "p": "Проект Oceaniq Villas в районе Саванган, Южная Кута, Бадунг, стал предметом гражданского спора в районном суде Денпасара. Подрядчик CV ASA Group Nusantara обвиняет девелопера PT Inside Development Group (IDG) в неисполнении обязательств. Иск подан в апреле 2026 года; 7 декабря 2026 года коллегия под председательством судьи Суарты заслушала свидетелей и экспертов."
+        },
+        {
+          "h": "Главное"
+        },
+        {
+          "ul": [
+            "Общая сумма иска — 18 297 703 441 рупия: материальный ущерб 13 297 703 441 рупия и моральный вред 5 млрд рупий.",
+            "Материальный ущерб — это недоплата за работы около 10,53 млрд рупий и расходы на рабочую силу, оборудование, транспорт, проживание, электричество и связь около 2,76 млрд рупий.",
+            "Истец указывает на недоплату удержаний (retention), за выполненный объём, разницу в объёмах и дополнительные работы (variation order).",
+            "Свидетель сообщил, что заказчик принял только виллы № 1, 2 и 13, а № 4, 5, 7 и 10, по его словам, ещё не приняты.",
+            "Адвокаты ответчика не стали комментировать суть иска и заявили, что уважают судебный процесс."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей"
+        },
+        {
+          "p": "Bali Are Property не берётся судить, кто прав: дело продолжается. Но такие случаи напоминают покупателям вилл на стадии строительства (off-plan) в Южной Куте, что споры между девелопером и подрядчиком могут повлиять на ход строительства и сдачу объекта. Прежде чем платить по графику, проверьте документы на землю и PBG, кто подрядчик, фактический прогресс на площадке, сроки сдачи и условия PPJB на случай задержки. Привязывайте платежи к проверяемому прогрессу и при необходимости проверьте дела в системе SIPP суда."
+        },
+        {
+          "note": "Это не юридическая консультация. Дело продолжается, решение пока не вынесено."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ubud-tambah-800-900-kamar-2026-kimpton-sudamala-dibuka",
+    "date": "2026-12-21",
+    "ig": {
+      "stat": "800–900",
+      "statL": "kamar baru di Ubud sepanjang 2026 (perkiraan COO Sudamala Resorts)",
+      "h": "Ubud kebanjiran hotel baru: Kimpton & Sudamala dibuka",
+      "pts": [
+        "Kimpton Suntaya Ubud: 101 akomodasi, suite & villa ber-private pool",
+        "Sudamala Resort Ubud resmi dibuka 18 Desember 2026",
+        "Okupansi hotel di Gianyar pekan ini 70–80% (Novotel Ubud)"
+      ],
+      "arti": "Persaingan sewa harian di Ubud makin ketat — hitung okupansi villa investasi secara realistis."
+    },
+    "sources": [
+      {
+        "t": "IHG – Bali, meet Kimpton: Kimpton Suntaya Bali Ubud opens in Indonesia's cultural heart (2 Des 2026)",
+        "u": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/bali-meet-kimpton-kimpton-suntaya-bali-ubud-opens-in-indonesias-cultural-heart"
+      },
+      {
+        "t": "Hospitality Net – Kimpton Suntaya Bali Ubud marks brand's debut in Indonesia (9 Des 2026)",
+        "u": "https://www.hospitalitynet.org/announcement/41015566/kimpton-suntaya-bali-ubud-marks-brands-debut-in-indonesia"
+      },
+      {
+        "t": "Warta Bali Online – Sudamala Resort Ubud Resmi Dibuka (19 Des 2026)",
+        "u": "https://wartabalionline.com/2026/12/19/sudamala-resort-ubud-resmi-dibuka/"
+      },
+      {
+        "t": "NusaBali – Isu Bali Sepi Akhir Tahun, Perlu Cek Baseline Kunjungan (20 Des 2026)",
+        "u": "https://www.nusabali.com/berita/239502/isu-bali-sepi-akhir-tahun-perlu-cek-baseline-kunjungan"
+      }
+    ],
+    "id": {
+      "tag": "Hotel & Pasar",
+      "title": "Ubud bertambah 800–900 kamar sepanjang 2026: Kimpton dan Sudamala Resort Ubud resmi dibuka",
+      "summary": "Kimpton Suntaya Bali Ubud, hotel Kimpton pertama di Indonesia, dibuka awal Desember 2026 dan Sudamala Resort Ubud diresmikan 18 Desember 2026. Pelaku industri memperkirakan sekitar 800–900 kamar baru hadir di Ubud sepanjang tahun ini.",
+      "body": [
+        {
+          "p": "Pasokan hotel di Ubud terus bertambah menjelang akhir 2026. IHG Hotels & Resorts mengumumkan pembukaan Kimpton Suntaya Bali Ubud pada 2 Desember 2026, yang menandai kehadiran merek Kimpton di Indonesia. Dua pekan kemudian, Sudamala Resort Ubud resmi dibuka pada Jumat, 18 Desember 2026."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Kimpton Suntaya Bali Ubud berada di tepi Sungai Wos, Jalan Bisma, dengan 101 akomodasi mulai dari kamar hingga villa dua kamar tidur; setiap suite dan villa memiliki kolam renang pribadi.",
+            "Sudamala Resorts, yang sudah sekitar 15 tahun hadir di Sanur, kini membuka resort di Ubud.",
+            "COO Sudamala Resorts Ricky Putra memperkirakan sekitar 800–900 kamar bertambah di Ubud sepanjang 2026.",
+            "Menurut Ricky, okupansi Sudamala periode Natal 75–80% dan pemesanan Tahun Baru sekitar 70%; jeda waktu pemesanan tamu asing tahun ini lebih pendek dari biasanya.",
+            "Novotel Bali Ubud Resort menyebut okupansi di area Gianyar pekan ini 70–80%."
+          ]
+        },
+        {
+          "h": "Artinya bagi investor dan pemilik lahan"
+        },
+        {
+          "p": "Dari sudut pandang Bali Are Property, masuknya merek global seperti Kimpton menegaskan daya tarik Ubud bagi operator hotel dan tamu premium — kabar baik bagi pemilik lahan strategis di sana. Di sisi lain, tambahan ratusan kamar dalam setahun berarti persaingan lebih ketat bagi villa sewa harian. Calon investor villa di Ubud sebaiknya menghitung proyeksi pendapatan dengan okupansi realistis, memperhatikan musim sepi setelah awal Januari, dan memilih produk yang berbeda dari hotel baru di sekitarnya."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Hotels & market",
+      "title": "Ubud adds 800–900 rooms in 2026: Kimpton and Sudamala Resort Ubud officially open",
+      "summary": "Kimpton Suntaya Bali Ubud, the first Kimpton in Indonesia, opened in early December 2026 and Sudamala Resort Ubud was inaugurated on 18 December 2026. Industry players estimate around 800–900 new rooms arrived in Ubud this year.",
+      "body": [
+        {
+          "p": "Hotel supply in Ubud keeps growing as 2026 draws to a close. IHG Hotels & Resorts announced the opening of Kimpton Suntaya Bali Ubud on 2 December 2026, marking the Kimpton brand's arrival in Indonesia. Two weeks later, Sudamala Resort Ubud officially opened on Friday, 18 December 2026."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "Kimpton Suntaya Bali Ubud sits beside the Wos River on Jalan Bisma, with 101 accommodations ranging from rooms to two-bedroom villas; every suite and villa has a private pool.",
+            "Sudamala Resorts, present in Sanur for about 15 years, has now opened a resort in Ubud.",
+            "Sudamala Resorts COO Ricky Putra estimates around 800–900 rooms were added in Ubud during 2026.",
+            "According to Ricky, Sudamala's Christmas occupancy is 75–80% and New Year bookings around 70%; foreign guests' booking lead time is shorter than usual this year.",
+            "Novotel Bali Ubud Resort put occupancy in the Gianyar area this week at 70–80%."
+          ]
+        },
+        {
+          "h": "What it means for investors and landowners"
+        },
+        {
+          "p": "From Bali Are Property's perspective, the arrival of global brands like Kimpton confirms Ubud's appeal to hotel operators and premium guests — good news for owners of strategic land there. On the other hand, several hundred extra rooms in a year means tougher competition for nightly villa rentals. Prospective villa investors in Ubud should model income with realistic occupancy, account for the quiet season after early January, and choose a product that stands out from the new hotels nearby."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Отели и рынок",
+      "title": "В Убуде за 2026 год прибавилось 800–900 номеров: открылись Kimpton и Sudamala Resort Ubud",
+      "summary": "Kimpton Suntaya Bali Ubud, первый Kimpton в Индонезии, открылся в начале декабря 2026 года, а Sudamala Resort Ubud — 18 декабря 2026 года. По оценке участников рынка, за год в Убуде появилось около 800–900 новых номеров.",
+      "body": [
+        {
+          "p": "Гостиничное предложение в Убуде продолжает расти к концу 2026 года. IHG Hotels & Resorts объявила об открытии Kimpton Suntaya Bali Ubud 2 декабря 2026 года — это приход бренда Kimpton в Индонезию. Через две недели, в пятницу, 18 декабря 2026 года, официально открылся Sudamala Resort Ubud."
+        },
+        {
+          "h": "Главное"
+        },
+        {
+          "ul": [
+            "Kimpton Suntaya Bali Ubud расположен у реки Вос на Jalan Bisma: 101 вариант размещения — от номеров до вилл с двумя спальнями; у каждого люкса и виллы есть собственный бассейн.",
+            "Sudamala Resorts, работающая в Сануре около 15 лет, открыла курорт в Убуде.",
+            "COO Sudamala Resorts Рикки Путра оценивает, что за 2026 год в Убуде добавилось около 800–900 номеров.",
+            "По его словам, загрузка Sudamala на Рождество — 75–80%, бронирования на Новый год — около 70%; иностранные гости в этом году бронируют позже обычного.",
+            "Novotel Bali Ubud Resort оценивает загрузку в районе Гьяньяр на этой неделе в 70–80%."
+          ]
+        },
+        {
+          "h": "Что это значит для инвесторов и владельцев земли"
+        },
+        {
+          "p": "С точки зрения Bali Are Property, приход глобальных брендов вроде Kimpton подтверждает привлекательность Убуда для гостиничных операторов и премиальных гостей — хорошая новость для владельцев стратегических участков. С другой стороны, сотни новых номеров за год означают более жёсткую конкуренцию для посуточной аренды вилл. Потенциальным инвесторам в виллы в Убуде стоит считать доходность при реалистичной загрузке, учитывать низкий сезон после начала января и выбирать продукт, который отличается от новых отелей поблизости."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "bandara-ngurah-rai-nataru-2026-proyeksi-1-38-juta-penumpang",
+    "date": "2026-12-21",
+    "ig": {
+      "stat": "1,38 juta",
+      "statL": "proyeksi penumpang Bandara Ngurah Rai selama Nataru 2026/2027",
+      "h": "Ngurah Rai siapkan 273 extra flight untuk Nataru",
+      "pts": [
+        "Posko 18 Des 2026–5 Jan 2027; naik 1% dari 1,37 juta",
+        "Puncak 28 Desember: 79,7 ribu penumpang dalam sehari",
+        "273 extra flight dari 7 maskapai, 269 di antaranya domestik"
+      ],
+      "arti": "Permintaan liburan tetap tinggi — musim ramai bagi villa sewa harian, tapi jalan ke Bukit padat."
+    },
+    "sources": [
+      {
+        "t": "ANTARA Bali – Bandara Ngurah Rai buka posko Nataru diproyeksi layani 1,38 juta penumpang (18 Des 2026)",
+        "u": "https://bali.antaranews.com/berita/422033/bandara-ngurah-rai-buka-posko-nataru-diproyeksi-layani-138-juta-penumpang"
+      },
+      {
+        "t": "CNN Indonesia – Libur Nataru, Bandara Ngurah Rai Bali Proyeksikan 1,38 Juta Penumpang (19 Des 2026)",
+        "u": "https://www.cnnindonesia.com/ekonomi/20261219091602-92-1440740/libur-nataru-bandara-ngurah-rai-bali-proyeksikan-138-juta-penumpang"
+      }
+    ],
+    "id": {
+      "tag": "Infrastruktur",
+      "title": "Bandara Ngurah Rai proyeksikan 1,38 juta penumpang selama Nataru, siapkan 273 penerbangan tambahan",
+      "summary": "Bandara I Gusti Ngurah Rai membuka posko Natal dan Tahun Baru 18 Desember 2026–5 Januari 2027 dan memproyeksikan 1,38 juta penumpang, naik 1% dari periode sebelumnya, dengan puncak harian 79,7 ribu penumpang pada 28 Desember.",
+      "body": [
+        {
+          "p": "Bandara Internasional I Gusti Ngurah Rai membuka Posko Terpadu Angkutan Udara Natal dan Tahun Baru selama 19 hari, 18 Desember 2026 hingga 5 Januari 2027. General Manager Bandara I Gusti Ngurah Rai Nugroho Jati memproyeksikan 1,38 juta penumpang selama periode itu, naik 1% dibanding Nataru sebelumnya yang melayani 1,37 juta penumpang."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Proyeksi puncak harian: 23 Desember 78,8 ribu, 28 Desember 79,7 ribu (tertinggi), 31 Desember 78,3 ribu, dan 3 Januari 2027 79,5 ribu penumpang.",
+            "Per 18 Desember, tujuh maskapai mengajukan 273 penerbangan tambahan (extra flight): 269 domestik dan 4 internasional.",
+            "Rute domestik tambahan terbanyak: Tangerang (CGK) 124, Labuan Bajo 44, dan Makassar 43; penerbangan internasional tambahan oleh Batik Air Malaysia ke Subang, Selangor.",
+            "Posko lalu lintas disiagakan di pintu masuk bandara dan Simpang Wisti Sabha, termasuk kendaraan derek."
+          ]
+        },
+        {
+          "h": "Artinya bagi pemilik villa dan calon buyer"
+        },
+        {
+          "p": "Menurut Bali Are Property, angka yang stabil (naik tipis 1%) menunjukkan permintaan liburan akhir tahun ke Bali tetap kuat, terutama dari pasar domestik. Bagi pemilik villa sewa harian, ini masa panen — pastikan izin usaha akomodasi dan pembayaran pajak tertib karena pengawasan biasanya meningkat. Bagi calon buyer yang ingin survei lokasi di Kuta Selatan atau Canggu, hindari tanggal puncak bila bisa, karena akses dari bandara ke Bukit dan Badung utara biasanya padat; atur jadwal survei di pagi hari atau setelah 5 Januari."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Infrastructure",
+      "title": "Ngurah Rai Airport projects 1.38 million passengers over the holidays, prepares 273 extra flights",
+      "summary": "I Gusti Ngurah Rai Airport opened its Christmas and New Year command post from 18 December 2026 to 5 January 2027 and projects 1.38 million passengers, up 1% on the previous period, with a daily peak of 79,700 passengers on 28 December.",
+      "body": [
+        {
+          "p": "I Gusti Ngurah Rai International Airport opened its integrated Christmas and New Year air transport command post for 19 days, from 18 December 2026 to 5 January 2027. Airport General Manager Nugroho Jati projects 1.38 million passengers over the period, up 1% on the previous holiday season, which handled 1.37 million passengers."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "Projected daily peaks: 23 December 78,800, 28 December 79,700 (the highest), 31 December 78,300 and 3 January 2027 79,500 passengers.",
+            "As of 18 December, seven airlines had requested 273 extra flights: 269 domestic and 4 international.",
+            "Top extra domestic routes: Tangerang (CGK) 124, Labuan Bajo 44 and Makassar 43; the extra international flights are by Batik Air Malaysia to Subang, Selangor.",
+            "Traffic posts are in place at the airport entrance and the Wisti Sabha intersection, including tow trucks."
+          ]
+        },
+        {
+          "h": "What it means for villa owners and prospective buyers"
+        },
+        {
+          "p": "According to Bali Are Property, the stable figure (a slight 1% rise) shows year-end holiday demand for Bali remains strong, especially from the domestic market. For owners of nightly-rental villas this is harvest time — make sure your accommodation business licence and tax payments are in order, as enforcement usually steps up. Prospective buyers planning site visits in South Kuta or Canggu should avoid the peak dates if possible, as access from the airport to the Bukit and north Badung is usually congested; schedule viewings in the morning or after 5 January."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Инфраструктура",
+      "title": "Аэропорт Нгурах-Рай ожидает 1,38 млн пассажиров в праздники и готовит 273 дополнительных рейса",
+      "summary": "Аэропорт И Густи Нгурах-Рай открыл штаб на период Рождества и Нового года с 18 декабря 2026 по 5 января 2027 года и ожидает 1,38 млн пассажиров — на 1% больше прошлого периода, с суточным пиком 79,7 тыс. пассажиров 28 декабря.",
+      "body": [
+        {
+          "p": "Международный аэропорт И Густи Нгурах-Рай открыл объединённый штаб авиаперевозок на Рождество и Новый год на 19 дней — с 18 декабря 2026 по 5 января 2027 года. Генеральный менеджер аэропорта Нугрохо Джати ожидает 1,38 млн пассажиров за этот период — на 1% больше, чем в прошлый праздничный сезон (1,37 млн)."
+        },
+        {
+          "h": "Главное"
+        },
+        {
+          "ul": [
+            "Прогноз суточных пиков: 23 декабря — 78,8 тыс., 28 декабря — 79,7 тыс. (максимум), 31 декабря — 78,3 тыс., 3 января 2027 года — 79,5 тыс. пассажиров.",
+            "На 18 декабря семь авиакомпаний запросили 273 дополнительных рейса: 269 внутренних и 4 международных.",
+            "Больше всего дополнительных внутренних рейсов в Тангеранг (CGK) — 124, Лабуан-Баджо — 44 и Макассар — 43; дополнительные международные рейсы выполняет Batik Air Malaysia в Субанг (Селангор).",
+            "У въезда в аэропорт и на перекрёстке Wisti Sabha работают посты дорожного контроля, включая эвакуаторы."
+          ]
+        },
+        {
+          "h": "Что это значит для владельцев вилл и покупателей"
+        },
+        {
+          "p": "По мнению Bali Are Property, стабильная цифра (рост на 1%) показывает, что спрос на новогодний отдых на Бали остаётся высоким, особенно со стороны внутреннего рынка. Для владельцев вилл с посуточной арендой это сезон заработка — убедитесь, что лицензия на размещение и уплата налогов в порядке: контроль в такие периоды обычно усиливается. Покупателям, планирующим осмотр объектов в Южной Куте или Чангу, лучше избегать пиковых дат: дорога из аэропорта на Букит и в северный Бадунг обычно загружена; планируйте просмотры на утро или после 5 января."
+        }
+      ]
+    }
+  },
+  {
     "slug": "nusa-dua-sertifikasi-gstc-destinasi-pertama-indonesia",
     "date": "2026-12-14",
     "ig": {
