@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T04:13:39.113Z",
+ "generated": "2026-12-21T05:59:24.073Z",
  "source": "https://baliareproperty.com/",
- "count": 93,
+ "count": 94,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -2809,7 +2809,7 @@
      "Jl. Nuansa Timur, Jimbaran, Kuta Selatan"
     ]
    ],
-   "added": "",
+   "added": "2026-12-21",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -8276,6 +8276,100 @@
     ]
    ],
    "added": "2026-12-05",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "rumah-hook-5-kamar-tidur-di-gatsu-barat-denpasar-utara",
+   "url": "https://baliareproperty.com/listing/rumah-hook-5-kamar-tidur-di-gatsu-barat-denpasar-utara.html",
+   "url_en": "https://baliareproperty.com/en/listing/rumah-hook-5-kamar-tidur-di-gatsu-barat-denpasar-utara.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/rumah-hook-5-kamar-tidur-di-gatsu-barat-denpasar-utara.html",
+   "type": "house",
+   "offer": "sale",
+   "title": "Rumah hook 5 kamar tidur di Gatsu Barat, Denpasar Utara (cocok untuk gudang)",
+   "title_en": "5-bedroom corner house in Gatsu Barat, North Denpasar (suitable as a warehouse)",
+   "description": "Rumah 2 lantai posisi hook di area Gatot Subroto Barat, Denpasar Utara, dekat terminal. Tanah 3 are, bangunan 3,5 are, 5 kamar tidur, 4 kamar mandi, garasi untuk 4 mobil. Jalan depan lebar 8 m (mobil bisa papasan) dan bisa dilalui truk tronton, cocok untuk gudang atau usaha.",
+   "description_en": "Two-storey corner house in the Gatot Subroto Barat area of North Denpasar, near the bus terminal. Land 3 are, building 3.5 are, 5 bedrooms, 4 bathrooms, garage for 4 cars. The 8 m wide road lets two cars pass and takes heavy trucks, making it suitable for a warehouse or business.",
+   "price": 3800000000,
+   "currency": "IDR",
+   "price_text": "Rp3,8 Miliar",
+   "price_label": "Harga",
+   "price_lines": "Harga | Setara per m² tanah",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 300,
+   "building_m2": 350,
+   "bedrooms": 5,
+   "bathrooms": 4,
+   "certificate": "",
+   "zoning": "",
+   "location": {
+    "area": "Gatsu Barat",
+    "district": "Denpasar Utara",
+    "regency": "Denpasar",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Gatsu Barat, Denpasar Utara, Kab. Denpasar, Bali",
+    "maps": ""
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/rumah-hook-5-kamar-tidur-di-gatsu-barat-denpasar-utara/1.jpg?v=2a8acf03",
+    "https://baliareproperty.com/img/wm/rumah-hook-5-kamar-tidur-di-gatsu-barat-denpasar-utara/2.jpg?v=80e482cd",
+    "https://baliareproperty.com/img/wm/rumah-hook-5-kamar-tidur-di-gatsu-barat-denpasar-utara/3.jpg?v=eb7b305d"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "300 m² (3 are)"
+    ],
+    [
+     "Luas bangunan",
+     "350 m² (3,5 are)"
+    ],
+    [
+     "Bangunan",
+     "2 lantai"
+    ],
+    [
+     "Kamar tidur",
+     "5"
+    ],
+    [
+     "Kamar mandi",
+     "4"
+    ],
+    [
+     "Ruang tamu",
+     "2 (bawah & atas)"
+    ],
+    [
+     "Garasi",
+     "4 mobil"
+    ],
+    [
+     "Listrik",
+     "4.500 watt"
+    ],
+    [
+     "Hadap",
+     "Timur & utara"
+    ],
+    [
+     "Akses jalan",
+     "Lebar 8 m, bisa truk tronton"
+    ],
+    [
+     "Lokasi",
+     "Diberikan saat survei"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
