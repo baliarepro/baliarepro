@@ -22,20 +22,29 @@ async function count(slug, pre = "v-") {
   return null; // gagal dibaca
 }
 
+// Ambil banyak kunci sekaligus dengan beberapa pekerja paralel (dulu berurutan → >10 menit, workflow dibatalkan 21 Des 2026).
+async function countAll(jobs, workers = 4) {
+  let i = 0;
+  await Promise.all(Array.from({ length: workers }, async () => {
+    while (i < jobs.length) { const [obj, key, slug, pre] = jobs[i++]; obj[key] = await count(slug, pre); await wait(300); }
+  }));
+}
+
 async function main() {
   const { listings } = require("./ig-post.js");
   const live = listings().filter((l) => !l.hidden && !l.sold);
   const prev = fs.existsSync(FILE) ? JSON.parse(fs.readFileSync(FILE, "utf8")) : {};
   const snaps = prev.snapshots || [];
   const counts = {}, wa = {};
-  for (const l of live) { counts[l.slug] = await count(l.slug); await wait(350); wa[l.slug] = await count(l.slug, "wa-"); await wait(350); }
-  wa.umum = await count("umum", "wa-");
+  const jobs = [];
+  for (const l of live) jobs.push([counts, l.slug, l.slug, "v-"], [wa, l.slug, l.slug, "wa-"]);
+  jobs.push([wa, "umum", "umum", "wa-"]);
   // Klik WA per jenis halaman (app.js "wa-p-<jenis>") & tombol tanya cepat (wa-cta.js "wa-q-<n>") — sejak 9 Des 2026
   const SRC = { beranda: "Beranda", listing: "Halaman listing", katalog: "Katalog", area: "Halaman area", proyek: "Proyek", berita: "Berita", guide: "Guide",
     kalkulator: "Kalkulator", estimasi: "Estimasi harga tanah", "harga-tanah": "Harga tanah", terjual: "Terjual", form: "Form", tentang: "Tentang", faq: "FAQ", lain: "Lainnya" };
   const src = {}, q = {};
-  for (const k of Object.keys(SRC)) { src[k] = await count(k, "wa-p-"); await wait(300); }
-  for (const n of [1, 2, 3, 4]) { q[n] = await count(String(n), "wa-q-"); await wait(300); }
+  for (const k of Object.keys(SRC)) jobs.push([src, k, k, "wa-p-"]);
+  for (const n of [1, 2, 3, 4]) jobs.push([q, n, String(n), "wa-q-"]);
   // Statistik pengunjung anonim dari app.js (st-<grup>-<nilai>) — sejak 12 Des 2026
   const ST = {
     dev: { label: "Perangkat", v: { hp: "HP", desktop: "Desktop", tablet: "Tablet" } },
@@ -46,10 +55,12 @@ async function main() {
     lg: { label: "Bahasa perangkat", v: { id: "Indonesia", en: "Inggris", ru: "Rusia", lain: "Lainnya" } },
     site: { label: "Versi situs dibuka", v: { id: "Indonesia", en: "English", ru: "Русский" } },
   };
-  const st = { total: await count("total", "st-") };
-  for (const g of Object.keys(ST)) for (const v of Object.keys(ST[g].v)) { st[g + "-" + v] = await count(g + "-" + v, "st-"); await wait(250); }
+  const st = {};
+  jobs.push([st, "total", "total", "st-"]);
+  for (const g of Object.keys(ST)) for (const v of Object.keys(ST[g].v)) jobs.push([st, g + "-" + v, g + "-" + v, "st-"]);
   const PJS = require("./proyek-content.js").PROJECTS;
-  for (const pj of PJS) { const k = "proyek-" + pj.slug; counts[k] = await count(k); await wait(350); wa[k] = await count(k, "wa-"); await wait(350); }
+  for (const pj of PJS) { const k = "proyek-" + pj.slug; jobs.push([counts, k, k, "v-"], [wa, k, k, "wa-"]); }
+  await countAll(jobs);
   const ok = Object.values(counts).filter((v) => v !== null).length;
   if (!ok) { console.log("Penghitung tidak bisa dibaca, laporan tidak diperbarui."); return; }
   const today = new Date().toISOString().slice(0, 10);
