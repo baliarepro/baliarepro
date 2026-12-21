@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T01:20:57.671Z",
+ "generated": "2026-12-21T04:13:39.113Z",
  "source": "https://baliareproperty.com/",
- "count": 92,
+ "count": 93,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -2716,6 +2716,100 @@
     ]
    ],
    "added": "2026-12-10",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-1015-m2-2-kavling-di-nuansa-timur-jimbaran",
+   "url": "https://baliareproperty.com/listing/tanah-1015-m2-2-kavling-di-nuansa-timur-jimbaran.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-1015-m2-2-kavling-di-nuansa-timur-jimbaran.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-1015-m2-2-kavling-di-nuansa-timur-jimbaran.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah hook 1.015 m² (2 kavling 4,95 & 5,2 are) di Jl. Nuansa Timur, Jimbaran",
+   "title_en": "1,015 m² corner land (2 plots: 4.95 & 5.2 are) on Jl. Nuansa Timur, Jimbaran",
+   "description": "Tanah hook berbentuk kotak, total 10,15 are, terbagi 2 kavling (4,95 are dan 5,2 are) yang bisa dibeli satu per satu atau sekaligus. SHM, zona kuning (hunian), kontur datar siap bangun, akses dua sisi jalan lebar 8 m, listrik PLN dan air PDAM tersedia, di kawasan hunian Jimbaran yang nyaman dan jauh dari kebisingan.",
+   "description_en": "Rectangular corner land totalling 10.15 are, split into 2 plots (4.95 are and 5.2 are) that can be bought separately or together. SHM, yellow (residential) zone, flat and ready to build, access from two 8 m wide roads, PLN electricity and PDAM water available, in a calm residential area of Jimbaran away from noise.",
+   "price": 8120000000,
+   "currency": "IDR",
+   "price_text": "Rp8,12 Miliar",
+   "price_label": "Total 10,15 are (nego)",
+   "price_lines": "Harga per are (nego) | Kavling 4,95 are | Kavling 5,2 are | Total 10,15 are (nego)",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 1015,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "SHM",
+   "zoning": "Kuning (hunian)",
+   "location": {
+    "area": "Jl. Nuansa Timur",
+    "district": "Jimbaran",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Jl. Nuansa Timur, Jimbaran, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/UAvq7sShJtPAFJEK6"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-1015-m2-2-kavling-di-nuansa-timur-jimbaran/1.jpg?v=2d7a4c6f",
+    "https://baliareproperty.com/img/wm/tanah-1015-m2-2-kavling-di-nuansa-timur-jimbaran/2.jpg?v=7d23d347",
+    "https://baliareproperty.com/img/wm/tanah-1015-m2-2-kavling-di-nuansa-timur-jimbaran/3.jpg?v=54aa5a01",
+    "https://baliareproperty.com/img/wm/tanah-1015-m2-2-kavling-di-nuansa-timur-jimbaran/4.jpg?v=99c787af",
+    "https://baliareproperty.com/img/wm/tanah-1015-m2-2-kavling-di-nuansa-timur-jimbaran/5.jpg?v=f7dcab29",
+    "https://baliareproperty.com/img/wm/tanah-1015-m2-2-kavling-di-nuansa-timur-jimbaran/6.jpg?v=d2466d6d",
+    "https://baliareproperty.com/img/wm/tanah-1015-m2-2-kavling-di-nuansa-timur-jimbaran/7.jpg?v=c96a368a"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "1.015 m² (10,15 are)"
+    ],
+    [
+     "Kavling",
+     "4,95 are & 5,2 are (bisa dibeli terpisah)"
+    ],
+    [
+     "Setara per m²",
+     "Rp8 jt"
+    ],
+    [
+     "Sertifikat",
+     "SHM"
+    ],
+    [
+     "Zona",
+     "Kuning (hunian)"
+    ],
+    [
+     "Bentuk tanah",
+     "Kotak"
+    ],
+    [
+     "Akses jalan",
+     "Dua sisi, lebar 8 m"
+    ],
+    [
+     "Kontur",
+     "Datar, siap bangun"
+    ],
+    [
+     "Utilitas",
+     "Listrik PLN & air PDAM"
+    ],
+    [
+     "Lokasi",
+     "Jl. Nuansa Timur, Jimbaran, Kuta Selatan"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
