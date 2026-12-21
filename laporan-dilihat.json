@@ -1,50 +1,56 @@
 {
-  "updated": "2026-12-14T10:53:01.376Z",
+  "updated": "2026-12-21T12:59:10.622Z",
   "report": {
-    "date": "2026-12-14",
-    "since": "2026-12-07",
-    "totalViews": 2196,
-    "weekViews": 515,
+    "date": "2026-12-21",
+    "since": "2026-12-14",
+    "totalViews": 2355,
+    "weekViews": 439,
     "top": [
-      {
-        "slug": "tanah-hook-300-m2-di-jalan-tulip",
-        "title": "Tanah hook 300 m² di Jalan Tulip",
-        "total": 115,
-        "week": 30
-      },
       {
         "slug": "tanah-6000-m2-dekat-pantai-balangan",
         "title": "Tanah 6.000 m² dekat Pantai Balangan",
-        "total": 131,
-        "week": 28
+        "total": 156,
+        "week": 25
       },
       {
         "slug": "tanah-ocean-view-2-x-650-m2-di-balangan",
         "title": "Tanah ocean view 2 × 650 m² di Balangan",
-        "total": 109,
-        "week": 27
-      },
-      {
-        "slug": "tanah-hook-2450-m2-dekat-hillstone-ungasan",
-        "title": "Tanah hook 2.450 m² dekat Hillstone, Ungasan",
-        "total": 88,
-        "week": 21
+        "total": 134,
+        "week": 25
       },
       {
         "slug": "tanah-15-ha-di-jalan-pura-mesuka",
         "title": "Tanah 1,5 ha di Jalan Pura Mesuka",
-        "total": 79,
-        "week": 18
+        "total": 96,
+        "week": 17
+      },
+      {
+        "slug": "tanah-500-m2-di-jalan-balangan-1-dekat-nirmala-ungasan",
+        "title": "Tanah 500 m² di Jl. Balangan 1, 140 m ke Nirmala & Fitness Plus",
+        "total": 33,
+        "week": 15
+      },
+      {
+        "slug": "tanah-hook-300-m2-di-jalan-tulip",
+        "title": "Tanah hook 300 m² di Jalan Tulip",
+        "total": 129,
+        "week": 14
       }
     ],
-    "waTotal": 4,
+    "waTotal": 5,
     "waUmum": 2,
     "waTop": [
+      {
+        "slug": "tanah-hook-300-m2-di-jalan-tulip",
+        "title": "Tanah hook 300 m² di Jalan Tulip",
+        "wa": 1,
+        "waWeek": 1
+      },
       {
         "slug": "tanah-ocean-view-2-x-650-m2-di-balangan",
         "title": "Tanah ocean view 2 × 650 m² di Balangan",
         "wa": 1,
-        "waWeek": 1
+        "waWeek": 0
       },
       {
         "slug": "tanah-202-m2-di-gatsu-vi-denpasar",
@@ -56,15 +62,21 @@
     "quiet": [],
     "waSrc": [
       {
+        "k": "listing",
+        "label": "Halaman listing",
+        "total": 2,
+        "week": null
+      },
+      {
         "k": "form",
         "label": "Form",
         "total": 1,
-        "week": null
+        "week": 0
       }
     ],
     "visitors": {
-      "total": 31,
-      "week": null,
+      "total": 182,
+      "week": 151,
       "since": "2026-12-14",
       "groups": [
         {
@@ -74,56 +86,20 @@
             {
               "v": "hp",
               "label": "HP",
-              "total": 18,
-              "week": null
+              "total": 111,
+              "week": 93
             },
             {
               "v": "desktop",
               "label": "Desktop",
-              "total": 9,
-              "week": null
+              "total": 73,
+              "week": 64
             },
             {
               "v": "tablet",
               "label": "Tablet",
               "total": 2,
-              "week": null
-            }
-          ]
-        },
-        {
-          "g": "os",
-          "label": "Sistem",
-          "items": [
-            {
-              "v": "android",
-              "label": "Android",
-              "total": 12,
-              "week": null
-            },
-            {
-              "v": "ios",
-              "label": "iPhone/iPad",
-              "total": 6,
-              "week": null
-            },
-            {
-              "v": "windows",
-              "label": "Windows",
-              "total": 3,
-              "week": null
-            },
-            {
-              "v": "mac",
-              "label": "Mac",
-              "total": 3,
-              "week": null
-            },
-            {
-              "v": "linux",
-              "label": "Linux",
-              "total": 3,
-              "week": null
+              "week": 0
             }
           ]
         },
@@ -132,22 +108,46 @@
           "label": "Browser",
           "items": [
             {
-              "v": "chrome",
-              "label": "Chrome",
-              "total": 19,
-              "week": null
-            },
-            {
-              "v": "safari",
-              "label": "Safari",
-              "total": 4,
-              "week": null
-            },
-            {
               "v": "threads-app",
               "label": "Dalam app Threads",
+              "total": 7,
+              "week": 4
+            },
+            {
+              "v": "edge",
+              "label": "Edge",
+              "total": 4,
+              "week": 4
+            },
+            {
+              "v": "samsung",
+              "label": "Samsung",
               "total": 3,
-              "week": null
+              "week": 3
+            },
+            {
+              "v": "firefox",
+              "label": "Firefox",
+              "total": 1,
+              "week": 1
+            },
+            {
+              "v": "opera",
+              "label": "Opera",
+              "total": 1,
+              "week": 1
+            },
+            {
+              "v": "instagram-app",
+              "label": "Dalam app Instagram",
+              "total": 1,
+              "week": 1
+            },
+            {
+              "v": "lain",
+              "label": "Lainnya",
+              "total": 1,
+              "week": 1
             }
           ]
         },
@@ -158,20 +158,32 @@
             {
               "v": "langsung",
               "label": "Langsung / tautan tersimpan",
-              "total": 20,
-              "week": null
-            },
-            {
-              "v": "threads",
-              "label": "Threads",
-              "total": 3,
-              "week": null
+              "total": 131,
+              "week": 111
             },
             {
               "v": "google",
               "label": "Google",
-              "total": 2,
-              "week": null
+              "total": 13,
+              "week": 11
+            },
+            {
+              "v": "facebook",
+              "label": "Facebook",
+              "total": 12,
+              "week": 12
+            },
+            {
+              "v": "threads",
+              "label": "Threads",
+              "total": 10,
+              "week": 7
+            },
+            {
+              "v": "instagram",
+              "label": "Instagram",
+              "total": 1,
+              "week": 1
             }
           ]
         },
@@ -182,74 +194,38 @@
             {
               "v": "indonesia",
               "label": "Indonesia",
-              "total": 18,
-              "week": null
+              "total": 91,
+              "week": 73
+            },
+            {
+              "v": "amerika",
+              "label": "Amerika",
+              "total": 37,
+              "week": 36
             },
             {
               "v": "asia-lain",
               "label": "Asia lain",
-              "total": 3,
-              "week": null
+              "total": 22,
+              "week": 19
+            },
+            {
+              "v": "asia-tenggara",
+              "label": "Asia Tenggara",
+              "total": 4,
+              "week": 4
+            },
+            {
+              "v": "eropa",
+              "label": "Eropa",
+              "total": 2,
+              "week": 2
             },
             {
               "v": "australia",
               "label": "Australia",
               "total": 1,
-              "week": null
-            },
-            {
-              "v": "amerika",
-              "label": "Amerika",
-              "total": 1,
-              "week": null
-            },
-            {
-              "v": "lain",
-              "label": "Lainnya",
-              "total": 1,
-              "week": null
-            }
-          ]
-        },
-        {
-          "g": "lg",
-          "label": "Bahasa perangkat",
-          "items": [
-            {
-              "v": "en",
-              "label": "Inggris",
-              "total": 19,
-              "week": null
-            },
-            {
-              "v": "id",
-              "label": "Indonesia",
-              "total": 4,
-              "week": null
-            }
-          ]
-        },
-        {
-          "g": "site",
-          "label": "Versi situs dibuka",
-          "items": [
-            {
-              "v": "en",
-              "label": "English",
-              "total": 15,
-              "week": null
-            },
-            {
-              "v": "id",
-              "label": "Indonesia",
-              "total": 11,
-              "week": null
-            },
-            {
-              "v": "ru",
-              "label": "Русский",
-              "total": 1,
-              "week": null
+              "week": 0
             }
           ]
         }
@@ -267,8 +243,8 @@
         "slug": "tanah-6000-m2-dekat-pantai-balangan",
         "title": "Tanah 6.000 m² dekat Pantai Balangan",
         "eyebrow": "Balangan · Jimbaran",
-        "total": 131,
-        "week": 28,
+        "total": 156,
+        "week": 25,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -277,27 +253,57 @@
         "slug": "tanah-ocean-view-2-x-650-m2-di-balangan",
         "title": "Tanah ocean view 2 × 650 m² di Balangan",
         "eyebrow": "Balangan · Jimbaran",
-        "total": 109,
-        "week": 27,
+        "total": 134,
+        "week": 25,
         "isNew": false,
         "wa": 1,
-        "waWeek": 1
+        "waWeek": 0
       },
       {
         "slug": "tanah-500-m2-di-jalan-balangan-1-dekat-nirmala-ungasan",
         "title": "Tanah 500 m² di Jl. Balangan 1, 140 m ke Nirmala & Fitness Plus",
         "eyebrow": "Jl. Balangan 1 · Jimbaran",
-        "total": 18,
+        "total": 33,
+        "week": 15,
+        "isNew": false,
+        "wa": 0,
+        "waWeek": 0
+      },
+      {
+        "slug": "tanah-766-m2-di-jalan-puri-dukuh-balangan-jimbaran",
+        "title": "Tanah 766 m² melebar ke jalan di Jl. Puri Dukuh, Balangan, cocok untuk kavling",
+        "eyebrow": "Jl. Puri Dukuh · Balangan",
+        "total": 30,
+        "week": 12,
+        "isNew": false,
+        "wa": 0,
+        "waWeek": 0
+      },
+      {
+        "slug": "tanah-1-hektar-ocean-view-di-puri-gading-jimbaran",
+        "title": "Tanah 1 hektar ocean view di Puri Gading Atas, Jimbaran",
+        "eyebrow": "Puri Gading Atas · Jimbaran",
+        "total": 12,
         "week": null,
         "isNew": true,
         "wa": 0,
         "waWeek": null
       },
       {
-        "slug": "tanah-766-m2-di-jalan-puri-dukuh-balangan-jimbaran",
-        "title": "Tanah 766 m² melebar ke jalan di Jl. Puri Dukuh, Balangan, cocok untuk kavling",
-        "eyebrow": "Jl. Puri Dukuh · Balangan",
-        "total": 18,
+        "slug": "tanah-5066-m2-di-puri-gading-jimbaran",
+        "title": "Tanah 5.066 m² di Puri Gading Atas, Jimbaran, cocok untuk kavling",
+        "eyebrow": "Puri Gading Atas · Jimbaran",
+        "total": 12,
+        "week": null,
+        "isNew": true,
+        "wa": 0,
+        "waWeek": null
+      },
+      {
+        "slug": "tanah-hook-1371-m2-ocean-view-di-tundun-penyu-jimbaran",
+        "title": "Tanah hook 1.371 m² full ocean view di Tundun Penyu, Jimbaran",
+        "eyebrow": "Tundun Penyu · Jimbaran",
+        "total": 11,
         "week": null,
         "isNew": true,
         "wa": 0,
@@ -307,18 +313,18 @@
         "slug": "tanah-hook-300-m2-di-jalan-tulip",
         "title": "Tanah hook 300 m² di Jalan Tulip",
         "eyebrow": "Jl. Tulip · Ungasan",
-        "total": 115,
-        "week": 30,
+        "total": 129,
+        "week": 14,
         "isNew": false,
-        "wa": 0,
-        "waWeek": 0
+        "wa": 1,
+        "waWeek": 1
       },
       {
         "slug": "tanah-hook-2450-m2-dekat-hillstone-ungasan",
         "title": "Tanah hook 2.450 m² dekat Hillstone, Ungasan",
         "eyebrow": "Dekat Hillstone · Ungasan",
-        "total": 88,
-        "week": 21,
+        "total": 101,
+        "week": 13,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -327,8 +333,8 @@
         "slug": "tanah-15-ha-di-jalan-pura-mesuka",
         "title": "Tanah 1,5 ha di Jalan Pura Mesuka",
         "eyebrow": "Jl. Pura Mesuka · Ungasan",
-        "total": 79,
-        "week": 18,
+        "total": 96,
+        "week": 17,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -337,8 +343,8 @@
         "slug": "tanah-7000-m2-di-kawasan-villa-toyaning-ungasan",
         "title": "Tanah 7.000 m² di kawasan villa Toyaning, Ungasan",
         "eyebrow": "Toyaning · Ungasan",
-        "total": 57,
-        "week": 15,
+        "total": 65,
+        "week": 8,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -347,8 +353,8 @@
         "slug": "tanah-650-m2-di-kawasan-villa-toyaning-ungasan",
         "title": "Tanah 650 m² di kawasan villa Toyaning, Ungasan",
         "eyebrow": "Toyaning · Ungasan",
-        "total": 56,
-        "week": 18,
+        "total": 63,
+        "week": 7,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -357,8 +363,8 @@
         "slug": "tanah-400-m2-di-kawasan-bali-cliff",
         "title": "Tanah 400 m² di kawasan Bali Cliff",
         "eyebrow": "Bali Cliff · Ungasan",
-        "total": 68,
-        "week": 14,
+        "total": 77,
+        "week": 9,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -367,18 +373,18 @@
         "slug": "tanah-300-m2-siap-bangun-di-perum-bali-cliff-ungasan",
         "title": "Tanah 300 m² siap bangun di Perum Bali Cliff, Ungasan",
         "eyebrow": "Perum Bali Cliff · Ungasan",
-        "total": 10,
-        "week": null,
-        "isNew": true,
+        "total": 18,
+        "week": 8,
+        "isNew": false,
         "wa": 0,
-        "waWeek": null
+        "waWeek": 0
       },
       {
         "slug": "tanah-830-m2-siap-bangun-di-central-ungasan",
         "title": "Tanah 830 m² siap bangun di Central Ungasan",
         "eyebrow": "Central Ungasan · Ungasan",
-        "total": 63,
-        "week": 13,
+        "total": 72,
+        "week": 9,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -387,31 +393,31 @@
         "slug": "tanah-1000-m2-di-kawasan-pantai-melasti",
         "title": "Tanah 1.000 m² di kawasan Pantai Melasti",
         "eyebrow": "Pantai Melasti · Ungasan",
-        "total": 54,
-        "week": 15,
+        "total": null,
+        "week": null,
         "isNew": false,
-        "wa": 0,
-        "waWeek": 0
+        "wa": null,
+        "waWeek": null
       },
       {
         "slug": "tanah-1990-m2-dekat-pantai-melasti-di-jalan-karma-kandara",
         "title": "Tanah 1.990 m² dekat Pantai Melasti di Jalan Karma Kandara",
         "eyebrow": "Jl. Karma Kandara · Ungasan",
-        "total": 55,
-        "week": 11,
+        "total": null,
+        "week": null,
         "isNew": false,
-        "wa": 0,
-        "waWeek": 0
+        "wa": null,
+        "waWeek": null
       },
       {
         "slug": "tanah-5300-m2-zona-pariwisata-dekat-pantai-pandawa",
         "title": "Tanah 5.300 m² zona pariwisata dekat Pantai Pandawa",
         "eyebrow": "Pandawa · Kutuh",
-        "total": 46,
-        "week": 13,
+        "total": null,
+        "week": null,
         "isNew": false,
-        "wa": 0,
-        "waWeek": 0
+        "wa": null,
+        "waWeek": null
       },
       {
         "slug": "tanah-550-m2-dekat-pantai-tanah-barak-pandawa",
@@ -420,15 +426,15 @@
         "total": null,
         "week": null,
         "isNew": false,
-        "wa": 0,
-        "waWeek": 0
+        "wa": null,
+        "waWeek": null
       },
       {
         "slug": "tanah-ocean-view-2000-m2-di-bypass-pandawa",
         "title": "Tanah ocean view 2.000 m² di By Pass Pandawa",
         "eyebrow": "By Pass Pandawa · Kuta Selatan",
-        "total": 24,
-        "week": 11,
+        "total": 32,
+        "week": 8,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -437,8 +443,8 @@
         "slug": "tanah-395-m2-gandeng-di-labuan-sait",
         "title": "Tanah 395 m² gandeng di Labuan Sait",
         "eyebrow": "Labuan Sait · Pecatu",
-        "total": 50,
-        "week": 12,
+        "total": 55,
+        "week": 5,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -447,8 +453,8 @@
         "slug": "tanah-9025-m2-di-kawasan-villa-mewah-labuan-sait",
         "title": "Tanah 9.025 m² di kawasan villa mewah Labuan Sait",
         "eyebrow": "Labuan Sait · Pecatu",
-        "total": 50,
-        "week": null,
+        "total": 56,
+        "week": 6,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -457,8 +463,8 @@
         "slug": "tanah-6000-m2-zona-pariwisata-dekat-bulgari-pecatu",
         "title": "Tanah 6.000 m² zona pariwisata dekat Bulgari Resort, Pecatu",
         "eyebrow": "Dekat Bulgari · Pecatu",
-        "total": 32,
-        "week": 9,
+        "total": 40,
+        "week": 8,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -467,8 +473,8 @@
         "slug": "tanah-tebing-5000-m2-sebelah-savaya-pecatu",
         "title": "Tanah tebing 50 are di sebelah Savaya, Pecatu",
         "eyebrow": "Sebelah Savaya · Pecatu",
-        "total": 24,
-        "week": 11,
+        "total": 29,
+        "week": 5,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -477,8 +483,8 @@
         "slug": "tanah-tebing-14000-m2-sebelah-savaya-pecatu",
         "title": "Tanah tebing 1,4 ha di sebelah Savaya, Pecatu",
         "eyebrow": "Sebelah Savaya · Pecatu",
-        "total": 24,
-        "week": 12,
+        "total": 30,
+        "week": 6,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -487,8 +493,8 @@
         "slug": "tanah-215-m2-di-kompleks-villa-labuan-sait",
         "title": "Tanah 215 m² di kompleks villa Labuan Sait",
         "eyebrow": "Labuan Sait · Pecatu",
-        "total": 39,
-        "week": 9,
+        "total": 43,
+        "week": 4,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -497,8 +503,8 @@
         "slug": "tanah-ocean-view-805-m2-di-cluster-villa-blimbingsari-pecatu",
         "title": "Tanah ocean view 805 m² di cluster villa elite Blimbingsari, Pecatu",
         "eyebrow": "Jl. Blimbingsari · Pecatu",
-        "total": 31,
-        "week": 10,
+        "total": 36,
+        "week": 5,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -507,8 +513,8 @@
         "slug": "tanah-ocean-view-775-m2-di-cluster-villa-blimbingsari-pecatu",
         "title": "Tanah ocean view 775 m² di cluster villa elite Blimbingsari, Pecatu",
         "eyebrow": "Jl. Blimbingsari · Pecatu",
-        "total": 29,
-        "week": 10,
+        "total": 34,
+        "week": 5,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -517,8 +523,8 @@
         "slug": "tanah-ocean-view-456-m2-new-kuta-golf",
         "title": "Tanah ocean view 456 m² depan New Kuta Golf, Pecatu",
         "eyebrow": "New Kuta Golf · Pecatu",
-        "total": 27,
-        "week": 7,
+        "total": 32,
+        "week": 5,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -527,8 +533,8 @@
         "slug": "tanah-1310-m2-jalan-utama-dharmawangsa-nusa-dua",
         "title": "Tanah 1.310 m² di jalan utama Dharmawangsa dekat Poltekpar Nusa Dua",
         "eyebrow": "Jl. Dharmawangsa · Nusa Dua",
-        "total": 17,
-        "week": 9,
+        "total": 22,
+        "week": 5,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -537,9 +543,9 @@
         "slug": "kavling-tanah-mulai-130-m2-dekat-pantai-gunung-payung-nusa-dua",
         "title": "Kavling tanah mulai 130 m² zona pariwisata, 700 m ke Pantai Gunung Payung, Nusa Dua",
         "eyebrow": "Gunung Payung · Nusa Dua",
-        "total": 11,
-        "week": null,
-        "isNew": true,
+        "total": 16,
+        "week": 5,
+        "isNew": false,
         "wa": null,
         "waWeek": null
       },
@@ -547,17 +553,27 @@
         "slug": "tanah-1325m2-di-jimbaran",
         "title": "Tanah 1.325 m² siap bangun di Jl. Pura Kayu Sugih, Jimbaran",
         "eyebrow": "Jl. Pura Kayu Sugih · Jimbaran",
-        "total": 16,
-        "week": null,
-        "isNew": true,
+        "total": 23,
+        "week": 7,
+        "isNew": false,
         "wa": 0,
-        "waWeek": null
+        "waWeek": 0
       },
       {
         "slug": "tanah-hook-1000-m2-di-jalan-nuansa-timur-jimbaran",
         "title": "Tanah hook 1.000 m² di Jl. Nuansa Timur, Jimbaran",
         "eyebrow": "Jl. Nuansa Timur · Jimbaran",
-        "total": 13,
+        "total": 20,
+        "week": 7,
+        "isNew": false,
+        "wa": 0,
+        "waWeek": 0
+      },
+      {
+        "slug": "tanah-1015-m2-2-kavling-di-nuansa-timur-jimbaran",
+        "title": "Tanah hook 1.015 m² (2 kavling 4,95 & 5,2 are) di Jl. Nuansa Timur, Jimbaran",
+        "eyebrow": "Jl. Nuansa Timur · Jimbaran",
+        "total": 3,
         "week": null,
         "isNew": true,
         "wa": 0,
@@ -567,48 +583,68 @@
         "slug": "tanah-1620-m2-di-jalan-dewi-sri-area-nakula",
         "title": "Tanah 1.620 m² di Jalan Dewi Sri, area Nakula",
         "eyebrow": "Jl. Dewi Sri · Kuta",
-        "total": 30,
-        "week": 8,
+        "total": null,
+        "week": null,
         "isNew": false,
-        "wa": 0,
-        "waWeek": 0
+        "wa": null,
+        "waWeek": null
       },
       {
         "slug": "tanah-1600-m2-bonus-rumah-layak-huni-di-kuta",
         "title": "Tanah 1.600 m² bonus rumah layak huni di Kuta",
         "eyebrow": "±10 menit ke bandara · Kuta",
-        "total": 13,
+        "total": null,
         "week": null,
-        "isNew": true,
-        "wa": 0,
+        "isNew": false,
+        "wa": null,
         "waWeek": null
       },
       {
         "slug": "tanah-350-m2-di-gang-taman-sri-pererenan",
         "title": "Tanah 350 m² di Gang Taman Sri, Pererenan",
         "eyebrow": "Gg. Taman Sri · Pererenan",
-        "total": 11,
-        "week": 5,
+        "total": null,
+        "week": null,
         "isNew": false,
-        "wa": 0,
-        "waWeek": 0
+        "wa": null,
+        "waWeek": null
       },
       {
         "slug": "tanah-350-m2-di-jalan-utama-canggu",
         "title": "Tanah 350 m² di jalan utama Canggu",
         "eyebrow": "Jl. Umah Buluh · Canggu",
-        "total": 22,
-        "week": 4,
+        "total": null,
+        "week": null,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
       },
       {
+        "slug": "tanah-70-are-pinggir-jalan-di-pemelisan-canggu",
+        "title": "Tanah 70 are pinggir jalan di Pemelisan, Canggu (bisa beli sebagian)",
+        "eyebrow": "Pemelisan · Canggu",
+        "total": 6,
+        "week": null,
+        "isNew": true,
+        "wa": 0,
+        "waWeek": null
+      },
+      {
+        "slug": "tanah-2743-m2-disewakan-di-pantai-pererenan",
+        "title": "Tanah komersial 2.743 m² disewakan di jalan utama Pantai Pererenan",
+        "eyebrow": "Pantai Pererenan · Canggu",
+        "total": 5,
+        "week": null,
+        "isNew": true,
+        "wa": 0,
+        "waWeek": null
+      },
+      {
         "slug": "tanah-1300-m2-zona-pink-dekat-pantai-seseh",
         "title": "Tanah 1.300 m² zona pink dekat Pantai Seseh",
         "eyebrow": "Pantai Seseh · Mengwi",
-        "total": 10,
-        "week": 4,
+        "total": 13,
+        "week": 3,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -617,8 +653,8 @@
         "slug": "tanah-2802-m2-view-sawah-di-singakerta",
         "title": "Tanah 2.802 m² view sawah di Singakerta",
         "eyebrow": "Singakerta · Ubud",
-        "total": 20,
-        "week": 4,
+        "total": 23,
+        "week": 3,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -627,7 +663,7 @@
         "slug": "tanah-tebing-1236-m2-view-sungai-dan-hutan-di-lod-tunduh",
         "title": "Tanah tebing 1.236 m² view sungai dan hutan di Lod Tunduh",
         "eyebrow": "Lod Tunduh · Ubud",
-        "total": 17,
+        "total": 20,
         "week": 3,
         "isNew": false,
         "wa": 0,
@@ -637,18 +673,18 @@
         "slug": "tanah-di-banjar-kulu-tampaksiring",
         "title": "Tanah 369 m² (2 kavling) di Banjar Kulu, Tampaksiring",
         "eyebrow": "Banjar Kulu · Tampaksiring · Ubud",
-        "total": 9,
+        "total": 12,
         "week": 3,
         "isNew": false,
         "wa": 0,
-        "waWeek": null
+        "waWeek": 0
       },
       {
         "slug": "tanah-450-m2-di-lingkungan-villa-kaba-kaba",
         "title": "Tanah 450 m² di lingkungan villa Kaba-Kaba",
         "eyebrow": "Kaba-Kaba · Kediri",
-        "total": 23,
-        "week": 5,
+        "total": 26,
+        "week": 3,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -657,18 +693,18 @@
         "slug": "tanah-720-m2-disewakan-30-tahun-di-kedungu",
         "title": "Tanah 720 m² disewakan 30 tahun di Kedungu",
         "eyebrow": "Kedungu · Kediri",
-        "total": 17,
-        "week": null,
-        "isNew": true,
+        "total": 21,
+        "week": 4,
+        "isNew": false,
         "wa": 0,
-        "waWeek": null
+        "waWeek": 0
       },
       {
         "slug": "tanah-202-m2-di-gatsu-vi-denpasar",
         "title": "Tanah 202 m² di Gatsu VI, Denpasar",
         "eyebrow": "Gatsu VI · Denpasar",
-        "total": 23,
-        "week": 8,
+        "total": 27,
+        "week": 4,
         "isNew": false,
         "wa": 1,
         "waWeek": 0
@@ -677,8 +713,8 @@
         "slug": "tanah-1350-m2-strategis-di-gatot-subroto-barat-denpasar",
         "title": "Tanah strategis 1.350 m² di Gatot Subroto Barat, Denpasar",
         "eyebrow": "Gatsu Barat · Denpasar",
-        "total": 21,
-        "week": 6,
+        "total": 26,
+        "week": 5,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -687,38 +723,38 @@
         "slug": "tanah-200-m2-di-jalan-pemuda-iv-renon-denpasar",
         "title": "Tanah 200 m² SHM di Jl. Pemuda IV, Renon, Denpasar",
         "eyebrow": "Jl. Pemuda IV · Renon",
-        "total": 8,
-        "week": null,
-        "isNew": true,
+        "total": 12,
+        "week": 4,
+        "isNew": false,
         "wa": 0,
-        "waWeek": null
+        "waWeek": 0
       },
       {
         "slug": "tanah-kavling-150-m2-di-jalan-pengiyasan-iii-sanur",
         "title": "Tanah kavling 150 m² di Jl. Pengiyasan III, Sanur (sisa 2 kavling)",
         "eyebrow": "Jl. Pengiyasan III · Sanur",
-        "total": 9,
-        "week": null,
-        "isNew": true,
+        "total": 12,
+        "week": 3,
+        "isNew": false,
         "wa": 0,
-        "waWeek": null
+        "waWeek": 0
       },
       {
         "slug": "tanah-beachfront-8700-m2-disewakan-40-tahun-di-pantai-pasut",
         "title": "Tanah beachfront 8.700 m² disewakan 40 tahun di Pantai Pasut",
         "eyebrow": "Pantai Pasut · Kerambitan",
-        "total": null,
+        "total": 15,
         "week": null,
-        "isNew": true,
-        "wa": null,
+        "isNew": false,
+        "wa": 0,
         "waWeek": null
       },
       {
         "slug": "villa-joglo-4-kamar-private-pool-di-kutuh-pandawa",
         "title": "Villa joglo 4 kamar private pool di Kutuh, Pandawa",
         "eyebrow": "Kutuh · Pandawa",
-        "total": 14,
-        "week": 4,
+        "total": 20,
+        "week": 6,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -727,48 +763,48 @@
         "slug": "villa-mewah-4-kamar-tidur-di-jalan-goa-gong",
         "title": "Villa mewah 4 kamar tidur di Jalan Goa Gong",
         "eyebrow": "Jl. Goa Gong · Jimbaran",
-        "total": 32,
+        "total": 37,
         "week": 5,
         "isNew": false,
-        "wa": 0,
-        "waWeek": 0
+        "wa": null,
+        "waWeek": null
       },
       {
         "slug": "villa-5-kamar-tidur-ocean-view-dengan-rooftop-di-jimbaran",
         "title": "Villa 5 kamar tidur ocean view dengan rooftop di Jimbaran",
         "eyebrow": "Jimbaran · Kuta Selatan",
-        "total": 22,
-        "week": 5,
+        "total": null,
+        "week": null,
         "isNew": false,
-        "wa": 0,
-        "waWeek": 0
+        "wa": null,
+        "waWeek": null
       },
       {
         "slug": "villa-2-lantai-3-kamar-tidur-di-jimbaran",
         "title": "Villa 2 lantai 3 kamar tidur dengan private pool di Jimbaran",
         "eyebrow": "Jimbaran · Kuta Selatan",
-        "total": 16,
-        "week": 6,
+        "total": null,
+        "week": null,
         "isNew": false,
-        "wa": 0,
-        "waWeek": 0
+        "wa": null,
+        "waWeek": null
       },
       {
         "slug": "estate-3-villa-ocean-view-di-bukit-labuan-sait",
         "title": "Estate 3 villa ocean view di bukit Labuan Sait",
         "eyebrow": "Labuan Sait · Pecatu",
-        "total": 22,
-        "week": 4,
+        "total": null,
+        "week": null,
         "isNew": false,
-        "wa": 0,
-        "waWeek": 0
+        "wa": null,
+        "waWeek": null
       },
       {
         "slug": "villa-modern-3-kamar-tidur-dekat-gwk-type-1",
         "title": "Villa modern 3 kamar tidur dekat GWK (Type 1)",
         "eyebrow": "GWK · Ungasan",
-        "total": 19,
-        "week": 4,
+        "total": null,
+        "week": null,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -777,8 +813,8 @@
         "slug": "villa-modern-3-kamar-tidur-dekat-gwk-type-2",
         "title": "Villa modern 3 kamar tidur dekat GWK (Type 2)",
         "eyebrow": "GWK · Ungasan",
-        "total": 21,
-        "week": 7,
+        "total": 26,
+        "week": 5,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -787,7 +823,7 @@
         "slug": "villa-3-kamar-tidur-dengan-rooftop-view-laut-di-ungasan",
         "title": "Villa 3 kamar tidur dengan rooftop view laut di Ungasan",
         "eyebrow": "Dekat Pantai Melasti · Ungasan",
-        "total": 19,
+        "total": 26,
         "week": 7,
         "isNew": false,
         "wa": 0,
@@ -797,7 +833,7 @@
         "slug": "villa-3-lantai-dengan-pool-dan-jacuzzi-di-ungasan",
         "title": "Villa 3 lantai dengan pool dan jacuzzi di Ungasan",
         "eyebrow": "Perumahan kecil · Ungasan",
-        "total": 17,
+        "total": 23,
         "week": 6,
         "isNew": false,
         "wa": 0,
@@ -807,8 +843,8 @@
         "slug": "villa-2-kamar-tidur-dengan-private-pool-dan-rooftop-di-ungasan",
         "title": "Villa 2 kamar tidur dengan private pool dan rooftop di Ungasan",
         "eyebrow": "Ungasan · Kuta Selatan",
-        "total": 20,
-        "week": 5,
+        "total": 28,
+        "week": 8,
         "isNew": false,
         "wa": null,
         "waWeek": null
@@ -817,8 +853,8 @@
         "slug": "villa-3-kamar-tidur-fully-furnished-di-grand-ungasan",
         "title": "Villa 3 kamar tidur fully furnished di Grand Ungasan",
         "eyebrow": "Grand Ungasan · Ungasan",
-        "total": 10,
-        "week": 5,
+        "total": 17,
+        "week": 7,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -827,28 +863,28 @@
         "slug": "villa-4-kamar-tidur-rooftop-360-ocean-view-ungasan",
         "title": "Villa mewah 4 kamar tidur dengan rooftop 360° ocean view di Ungasan",
         "eyebrow": "Ungasan · Kuta Selatan",
-        "total": 10,
-        "week": null,
-        "isNew": true,
+        "total": 18,
+        "week": 8,
+        "isNew": false,
         "wa": 0,
-        "waWeek": null
+        "waWeek": 0
       },
       {
         "slug": "villa-2-kamar-tidur-dengan-indoor-heated-pool-di-dewi-sri",
         "title": "Villa 2 kamar tidur dengan indoor heated pool di Dewi Sri",
         "eyebrow": "Dewi Sri · Kuta",
-        "total": 14,
-        "week": null,
+        "total": 21,
+        "week": 7,
         "isNew": false,
         "wa": 0,
-        "waWeek": null
+        "waWeek": 0
       },
       {
         "slug": "villa-2-kamar-private-pool-leasehold-di-pererenan",
         "title": "Villa 2 kamar private pool leasehold di Pererenan",
         "eyebrow": "Pererenan · Kuta Utara",
-        "total": 15,
-        "week": 4,
+        "total": 21,
+        "week": 6,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -857,18 +893,18 @@
         "slug": "villa-5-kamar-tidur-dengan-private-pool-di-kerobokan",
         "title": "Villa 5 kamar tidur dengan private pool di Kerobokan",
         "eyebrow": "Banjar Semer · Kerobokan",
-        "total": null,
+        "total": 19,
         "week": null,
         "isNew": false,
-        "wa": null,
+        "wa": 0,
         "waWeek": null
       },
       {
         "slug": "villa-4-kamar-tidur-di-kayu-tulang-kuta-utara",
         "title": "Villa 4 kamar tidur dengan private pool di Kayu Tulang",
         "eyebrow": "Kayu Tulang · Kuta Utara",
-        "total": 16,
-        "week": 6,
+        "total": 20,
+        "week": 4,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -877,8 +913,8 @@
         "slug": "villa-modern-3-kamar-tidur-di-berawa",
         "title": "Villa modern 3 kamar tidur di Berawa",
         "eyebrow": "Berawa · Tibubeneng",
-        "total": 24,
-        "week": 4,
+        "total": 29,
+        "week": 5,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -897,8 +933,8 @@
         "slug": "villa-3-kamar-tidur-dengan-pool-dan-rooftop-di-pererenan",
         "title": "Villa 3 kamar tidur dengan pool dan rooftop di Pererenan",
         "eyebrow": "Pererenan · Kuta Utara",
-        "total": 12,
-        "week": 3,
+        "total": 18,
+        "week": 6,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -907,38 +943,38 @@
         "slug": "villa-2-kamar-private-pool-300-m-ke-pantai-berawa",
         "title": "Villa 2 kamar private pool 300 m ke Pantai Berawa",
         "eyebrow": "Berawa · Canggu",
-        "total": 14,
-        "week": 3,
+        "total": 19,
+        "week": 5,
         "isNew": false,
-        "wa": 0,
-        "waWeek": 0
+        "wa": null,
+        "waWeek": null
       },
       {
         "slug": "villa-mewah-5-kamar-tidur-view-sawah-di-pererenan",
         "title": "Villa mewah 5 kamar tidur view sawah di Pererenan",
         "eyebrow": "Pererenan · Kuta Utara",
-        "total": 12,
-        "week": 4,
+        "total": null,
+        "week": null,
         "isNew": false,
-        "wa": 0,
-        "waWeek": 0
+        "wa": null,
+        "waWeek": null
       },
       {
         "slug": "villa-6-kamar-tanah-509-m2-leasehold-di-kerobokan",
         "title": "Villa 6 kamar tanah 509 m² leasehold di Kerobokan",
         "eyebrow": "Kerobokan · Kuta Utara",
-        "total": 14,
-        "week": 2,
+        "total": null,
+        "week": null,
         "isNew": false,
-        "wa": 0,
-        "waWeek": 0
+        "wa": null,
+        "waWeek": null
       },
       {
         "slug": "villa-6-kamar-tanah-545-m2-leasehold-di-kerobokan",
         "title": "Villa 6 kamar tanah 545 m² leasehold di Kerobokan",
         "eyebrow": "Kerobokan · Kuta Utara",
-        "total": 15,
-        "week": 4,
+        "total": 20,
+        "week": 5,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -947,8 +983,8 @@
         "slug": "villa-3-kamar-private-pool-leasehold-di-kerobokan",
         "title": "Villa 3 kamar private pool leasehold di Kerobokan",
         "eyebrow": "Kerobokan · Kuta Utara",
-        "total": 9,
-        "week": 2,
+        "total": 14,
+        "week": 5,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -957,8 +993,8 @@
         "slug": "villa-2-kamar-tanah-229-m2-leasehold-di-kerobokan",
         "title": "Villa 2 kamar view sawah leasehold di Kerobokan (229 m²)",
         "eyebrow": "Kerobokan · Kuta Utara",
-        "total": 9,
-        "week": 2,
+        "total": 14,
+        "week": 5,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -967,8 +1003,8 @@
         "slug": "villa-2-kamar-tanah-216-m2-leasehold-di-kerobokan",
         "title": "Villa 2 kamar private pool leasehold di Kerobokan (216 m²)",
         "eyebrow": "Kerobokan · Kuta Utara",
-        "total": 11,
-        "week": 3,
+        "total": 19,
+        "week": 8,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -977,18 +1013,18 @@
         "slug": "villa-6-kamar-tanah-1747-m2-leasehold-di-kerobokan",
         "title": "Villa mewah 6 kamar tanah 1.747 m² leasehold di Kerobokan",
         "eyebrow": "Kerobokan · Kuta Utara",
-        "total": 9,
-        "week": null,
+        "total": 13,
+        "week": 4,
         "isNew": false,
         "wa": 0,
-        "waWeek": null
+        "waWeek": 0
       },
       {
         "slug": "villa-1-kamar-private-pool-leasehold-di-tumbak-bayuh",
         "title": "Villa 1 kamar private pool leasehold di Tumbak Bayuh",
         "eyebrow": "Tumbak Bayuh · Mengwi",
-        "total": 13,
-        "week": 3,
+        "total": 18,
+        "week": 5,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -997,18 +1033,18 @@
         "slug": "villa-baru-2-lantai-3-kamar-private-pool-di-munggu",
         "title": "Villa baru 2 lantai 3 kamar dengan private pool di Munggu",
         "eyebrow": "Munggu · Mengwi",
-        "total": null,
+        "total": 18,
         "week": null,
         "isNew": false,
-        "wa": null,
+        "wa": 0,
         "waWeek": null
       },
       {
         "slug": "villa-3-kamar-tidur-view-sawah-dengan-infinity-pool-dekat-ubud",
         "title": "Villa 3 kamar tidur view sawah dengan infinity pool dekat Ubud",
         "eyebrow": "Blahkiuh, Abiansemal · dekat Ubud",
-        "total": 17,
-        "week": 3,
+        "total": 27,
+        "week": 10,
         "isNew": false,
         "wa": null,
         "waWeek": null
@@ -1017,8 +1053,8 @@
         "slug": "villa-baru-3-lantai-ocean-view-nusa-penida-di-ketewel",
         "title": "Villa baru 3 lantai ocean view Nusa Penida di Ketewel",
         "eyebrow": "Pantai Pabean · Ketewel",
-        "total": 12,
-        "week": 3,
+        "total": 16,
+        "week": 4,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -1027,7 +1063,7 @@
         "slug": "villa-9-kamar-tanah-3470-m2-leasehold-di-bedulu",
         "title": "Villa 9 kamar di tepi lembah tanah 3.470 m² leasehold di Bedulu",
         "eyebrow": "Bedulu · Blahbatuh",
-        "total": 13,
+        "total": 17,
         "week": 4,
         "isNew": false,
         "wa": 0,
@@ -1037,8 +1073,8 @@
         "slug": "over-kontrak-gedung-ex-karaoke-24-room-di-kedonganan-jimbaran",
         "title": "Over kontrak gedung ex karaoke 24 room di Kedonganan, Jimbaran",
         "eyebrow": "Bypass Kedonganan · Jimbaran",
-        "total": 11,
-        "week": 5,
+        "total": 15,
+        "week": 4,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -1047,8 +1083,8 @@
         "slug": "villa-resort-30-unit-di-pererenan-canggu",
         "title": "Villa & resort 30 unit di Pererenan, Canggu",
         "eyebrow": "Pererenan · Canggu",
-        "total": 17,
-        "week": 4,
+        "total": 22,
+        "week": 5,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -1057,8 +1093,8 @@
         "slug": "properti-hospitality-20-are-dengan-18-kamar-di-tibubeneng",
         "title": "Properti hospitality 20 are dengan 18 kamar di Tibubeneng",
         "eyebrow": "Tibubeneng · Canggu",
-        "total": 20,
-        "week": 3,
+        "total": 24,
+        "week": 4,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -1067,8 +1103,8 @@
         "slug": "gudang-baru-924-m2-posisi-hook-disewakan-di-pidada-denpasar",
         "title": "Gudang baru 924 m² posisi hook disewakan di Pidada, Denpasar",
         "eyebrow": "Pidada · Denpasar",
-        "total": 12,
-        "week": 3,
+        "total": 16,
+        "week": 4,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
@@ -1077,47 +1113,47 @@
         "slug": "rumah-modern-3-lantai-4-kamar-tidur-di-nusa-dua",
         "title": "Rumah modern 3 lantai 4+1 kamar tidur di Nusa Dua",
         "eyebrow": "Nusa Dua · Kuta Selatan",
-        "total": 18,
-        "week": 5,
+        "total": 21,
+        "week": 3,
         "isNew": false,
-        "wa": 0,
-        "waWeek": 0
+        "wa": null,
+        "waWeek": null
       },
       {
         "slug": "rumah-semi-villa-2-kamar-tidur-perumahan-2-gate-kuta-selatan",
         "title": "Rumah semi villa 2 kamar tidur di perumahan 2 gate, Kuta Selatan",
         "eyebrow": "Perumahan 2 gate · Kuta Selatan",
-        "total": 12,
+        "total": null,
         "week": null,
-        "isNew": true,
-        "wa": 0,
+        "isNew": false,
+        "wa": null,
         "waWeek": null
       },
       {
         "slug": "rumah-5-kamar-tidur-dekat-bandara-ngurah-rai",
         "title": "Rumah 5 kamar tidur dekat Bandara Ngurah Rai",
         "eyebrow": "Dekat Bandara Ngurah Rai · Kuta",
-        "total": 11,
-        "week": 2,
+        "total": null,
+        "week": null,
         "isNew": false,
-        "wa": 0,
-        "waWeek": 0
+        "wa": null,
+        "waWeek": null
       },
       {
         "slug": "rumah-modern-victorian-2-lantai-di-dalung-tegal-jaya",
         "title": "Rumah modern Victorian 2 lantai di Dalung Tegal Jaya",
         "eyebrow": "Dalung Tegal Jaya · Kuta Utara",
-        "total": 26,
-        "week": 3,
+        "total": null,
+        "week": null,
         "isNew": false,
-        "wa": 0,
-        "waWeek": 0
+        "wa": null,
+        "waWeek": null
       },
       {
         "slug": "rumah-2-kamar-tidur-di-perumahan-one-gate-pering",
         "title": "Rumah 2 kamar tidur di perumahan one gate Pering",
         "eyebrow": "Pering · Blahbatuh",
-        "total": 17,
+        "total": 20,
         "week": 3,
         "isNew": false,
         "wa": 0,
@@ -1127,18 +1163,28 @@
         "slug": "rumah-semi-villa-4-kamar-tidur-di-sidakarya",
         "title": "Rumah semi villa 4 kamar tidur di Sidakarya",
         "eyebrow": "Sidakarya · Denpasar Selatan",
-        "total": 14,
-        "week": 6,
+        "total": 17,
+        "week": 3,
         "isNew": false,
         "wa": 0,
         "waWeek": 0
+      },
+      {
+        "slug": "rumah-hook-5-kamar-tidur-di-gatsu-barat-denpasar-utara",
+        "title": "Rumah hook 5 kamar tidur di Gatsu Barat, Denpasar Utara (cocok untuk gudang)",
+        "eyebrow": "Gatsu Barat · Denpasar Utara",
+        "total": 4,
+        "week": null,
+        "isNew": true,
+        "wa": 0,
+        "waWeek": null
       }
     ],
     "projects": [
       {
         "slug": "the-ease",
         "name": "The Ease",
-        "total": 24,
+        "total": 28,
         "week": 4,
         "wa": 0,
         "waWeek": 0
@@ -1146,23 +1192,23 @@
       {
         "slug": "suvela",
         "name": "Suvela",
-        "total": 9,
-        "week": 1,
+        "total": 12,
+        "week": 3,
         "wa": 0,
         "waWeek": 0
       },
       {
         "slug": "avara",
         "name": "Avara Wellness Residences",
-        "total": 12,
-        "week": 1,
+        "total": 18,
+        "week": 6,
         "wa": 1,
         "waWeek": 0
       },
       {
         "slug": "kami-phase-6",
         "name": "KAMI Phase VI",
-        "total": 12,
+        "total": 14,
         "week": 2,
         "wa": 1,
         "waWeek": 0
@@ -1170,42 +1216,50 @@
       {
         "slug": "kai-jimbaran",
         "name": "KAI Jimbaran",
-        "total": 13,
-        "week": 2,
+        "total": 16,
+        "week": 3,
         "wa": 0,
         "waWeek": 0
       },
       {
         "slug": "v-residence",
         "name": "V Residence",
-        "total": 14,
-        "week": 2,
+        "total": 18,
+        "week": 4,
         "wa": 0,
         "waWeek": 0
       },
       {
         "slug": "damara-estate",
         "name": "Damara Estate Jimbaran Hijau",
-        "total": 11,
-        "week": 1,
+        "total": 13,
+        "week": 2,
         "wa": 0,
         "waWeek": 0
       },
       {
         "slug": "shankara-villa-jimbaran",
         "name": "Shankara Villa Jimbaran",
-        "total": 12,
-        "week": 4,
+        "total": 15,
+        "week": 3,
         "wa": 0,
         "waWeek": 0
       },
       {
         "slug": "royal-villas-bali-sanur",
         "name": "Royal Villas Bali",
-        "total": 13,
-        "week": 4,
+        "total": 16,
+        "week": 3,
         "wa": 0,
         "waWeek": 0
+      },
+      {
+        "slug": "horizon-uluwatu-villas",
+        "name": "Horizon Uluwatu Villas",
+        "total": 13,
+        "week": null,
+        "wa": 0,
+        "waWeek": null
       }
     ]
   },
@@ -2014,6 +2068,297 @@
         "site-id": 11,
         "site-en": 15,
         "site-ru": 1
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "counts": {
+        "tanah-6000-m2-dekat-pantai-balangan": 156,
+        "tanah-ocean-view-2-x-650-m2-di-balangan": 134,
+        "tanah-500-m2-di-jalan-balangan-1-dekat-nirmala-ungasan": 33,
+        "tanah-766-m2-di-jalan-puri-dukuh-balangan-jimbaran": 30,
+        "tanah-5066-m2-di-puri-gading-jimbaran": 12,
+        "tanah-1-hektar-ocean-view-di-puri-gading-jimbaran": 12,
+        "tanah-hook-1371-m2-ocean-view-di-tundun-penyu-jimbaran": 11,
+        "tanah-hook-300-m2-di-jalan-tulip": 129,
+        "tanah-hook-2450-m2-dekat-hillstone-ungasan": 101,
+        "tanah-15-ha-di-jalan-pura-mesuka": 96,
+        "tanah-7000-m2-di-kawasan-villa-toyaning-ungasan": 65,
+        "tanah-650-m2-di-kawasan-villa-toyaning-ungasan": 63,
+        "tanah-400-m2-di-kawasan-bali-cliff": 77,
+        "tanah-300-m2-siap-bangun-di-perum-bali-cliff-ungasan": 18,
+        "tanah-830-m2-siap-bangun-di-central-ungasan": 72,
+        "tanah-1000-m2-di-kawasan-pantai-melasti": null,
+        "tanah-1990-m2-dekat-pantai-melasti-di-jalan-karma-kandara": null,
+        "tanah-5300-m2-zona-pariwisata-dekat-pantai-pandawa": null,
+        "tanah-550-m2-dekat-pantai-tanah-barak-pandawa": null,
+        "tanah-ocean-view-2000-m2-di-bypass-pandawa": 32,
+        "tanah-395-m2-gandeng-di-labuan-sait": 55,
+        "tanah-9025-m2-di-kawasan-villa-mewah-labuan-sait": 56,
+        "tanah-6000-m2-zona-pariwisata-dekat-bulgari-pecatu": 40,
+        "tanah-tebing-5000-m2-sebelah-savaya-pecatu": 29,
+        "tanah-tebing-14000-m2-sebelah-savaya-pecatu": 30,
+        "tanah-215-m2-di-kompleks-villa-labuan-sait": 43,
+        "tanah-ocean-view-805-m2-di-cluster-villa-blimbingsari-pecatu": 36,
+        "tanah-ocean-view-775-m2-di-cluster-villa-blimbingsari-pecatu": 34,
+        "tanah-ocean-view-456-m2-new-kuta-golf": 32,
+        "tanah-1310-m2-jalan-utama-dharmawangsa-nusa-dua": 22,
+        "kavling-tanah-mulai-130-m2-dekat-pantai-gunung-payung-nusa-dua": 16,
+        "tanah-1325m2-di-jimbaran": 23,
+        "tanah-hook-1000-m2-di-jalan-nuansa-timur-jimbaran": 20,
+        "tanah-1015-m2-2-kavling-di-nuansa-timur-jimbaran": 3,
+        "tanah-1620-m2-di-jalan-dewi-sri-area-nakula": null,
+        "tanah-1600-m2-bonus-rumah-layak-huni-di-kuta": null,
+        "tanah-350-m2-di-gang-taman-sri-pererenan": null,
+        "tanah-350-m2-di-jalan-utama-canggu": null,
+        "tanah-70-are-pinggir-jalan-di-pemelisan-canggu": 6,
+        "tanah-2743-m2-disewakan-di-pantai-pererenan": 5,
+        "tanah-1300-m2-zona-pink-dekat-pantai-seseh": 13,
+        "tanah-2802-m2-view-sawah-di-singakerta": 23,
+        "tanah-tebing-1236-m2-view-sungai-dan-hutan-di-lod-tunduh": 20,
+        "tanah-di-banjar-kulu-tampaksiring": 12,
+        "tanah-450-m2-di-lingkungan-villa-kaba-kaba": 26,
+        "tanah-720-m2-disewakan-30-tahun-di-kedungu": 21,
+        "tanah-202-m2-di-gatsu-vi-denpasar": 27,
+        "tanah-1350-m2-strategis-di-gatot-subroto-barat-denpasar": 26,
+        "tanah-200-m2-di-jalan-pemuda-iv-renon-denpasar": 12,
+        "tanah-kavling-150-m2-di-jalan-pengiyasan-iii-sanur": 12,
+        "tanah-beachfront-8700-m2-disewakan-40-tahun-di-pantai-pasut": 15,
+        "villa-joglo-4-kamar-private-pool-di-kutuh-pandawa": 20,
+        "villa-mewah-4-kamar-tidur-di-jalan-goa-gong": 37,
+        "villa-5-kamar-tidur-ocean-view-dengan-rooftop-di-jimbaran": null,
+        "villa-2-lantai-3-kamar-tidur-di-jimbaran": null,
+        "estate-3-villa-ocean-view-di-bukit-labuan-sait": null,
+        "villa-modern-3-kamar-tidur-dekat-gwk-type-1": null,
+        "villa-modern-3-kamar-tidur-dekat-gwk-type-2": 26,
+        "villa-3-kamar-tidur-dengan-rooftop-view-laut-di-ungasan": 26,
+        "villa-3-lantai-dengan-pool-dan-jacuzzi-di-ungasan": 23,
+        "villa-2-kamar-tidur-dengan-private-pool-dan-rooftop-di-ungasan": 28,
+        "villa-3-kamar-tidur-fully-furnished-di-grand-ungasan": 17,
+        "villa-4-kamar-tidur-rooftop-360-ocean-view-ungasan": 18,
+        "villa-2-kamar-tidur-dengan-indoor-heated-pool-di-dewi-sri": 21,
+        "villa-2-kamar-private-pool-leasehold-di-pererenan": 21,
+        "villa-5-kamar-tidur-dengan-private-pool-di-kerobokan": 19,
+        "villa-4-kamar-tidur-di-kayu-tulang-kuta-utara": 20,
+        "villa-modern-3-kamar-tidur-di-berawa": 29,
+        "villa-3-kamar-tidur-dengan-pool-dan-rooftop-di-pererenan": 18,
+        "villa-2-kamar-private-pool-300-m-ke-pantai-berawa": 19,
+        "villa-4-plus-1-kamar-tidur-dengan-private-pool-di-berawa-canggu": null,
+        "villa-mewah-5-kamar-tidur-view-sawah-di-pererenan": null,
+        "villa-6-kamar-tanah-509-m2-leasehold-di-kerobokan": null,
+        "villa-6-kamar-tanah-545-m2-leasehold-di-kerobokan": 20,
+        "villa-3-kamar-private-pool-leasehold-di-kerobokan": 14,
+        "villa-2-kamar-tanah-229-m2-leasehold-di-kerobokan": 14,
+        "villa-2-kamar-tanah-216-m2-leasehold-di-kerobokan": 19,
+        "villa-6-kamar-tanah-1747-m2-leasehold-di-kerobokan": 13,
+        "villa-1-kamar-private-pool-leasehold-di-tumbak-bayuh": 18,
+        "villa-baru-2-lantai-3-kamar-private-pool-di-munggu": 18,
+        "villa-3-kamar-tidur-view-sawah-dengan-infinity-pool-dekat-ubud": 27,
+        "villa-baru-3-lantai-ocean-view-nusa-penida-di-ketewel": 16,
+        "villa-9-kamar-tanah-3470-m2-leasehold-di-bedulu": 17,
+        "over-kontrak-gedung-ex-karaoke-24-room-di-kedonganan-jimbaran": 15,
+        "villa-resort-30-unit-di-pererenan-canggu": 22,
+        "properti-hospitality-20-are-dengan-18-kamar-di-tibubeneng": 24,
+        "gudang-baru-924-m2-posisi-hook-disewakan-di-pidada-denpasar": 16,
+        "rumah-modern-3-lantai-4-kamar-tidur-di-nusa-dua": 21,
+        "rumah-semi-villa-2-kamar-tidur-perumahan-2-gate-kuta-selatan": null,
+        "rumah-5-kamar-tidur-dekat-bandara-ngurah-rai": null,
+        "rumah-modern-victorian-2-lantai-di-dalung-tegal-jaya": null,
+        "rumah-2-kamar-tidur-di-perumahan-one-gate-pering": 20,
+        "rumah-semi-villa-4-kamar-tidur-di-sidakarya": 17,
+        "rumah-hook-5-kamar-tidur-di-gatsu-barat-denpasar-utara": 4,
+        "proyek-the-ease": 28,
+        "proyek-suvela": 12,
+        "proyek-avara": 18,
+        "proyek-kami-phase-6": 14,
+        "proyek-kai-jimbaran": 16,
+        "proyek-v-residence": 18,
+        "proyek-damara-estate": 13,
+        "proyek-shankara-villa-jimbaran": 15,
+        "proyek-royal-villas-bali-sanur": 16,
+        "proyek-horizon-uluwatu-villas": 13
+      },
+      "wa": {
+        "tanah-6000-m2-dekat-pantai-balangan": 0,
+        "tanah-ocean-view-2-x-650-m2-di-balangan": 1,
+        "tanah-500-m2-di-jalan-balangan-1-dekat-nirmala-ungasan": 0,
+        "tanah-766-m2-di-jalan-puri-dukuh-balangan-jimbaran": 0,
+        "tanah-1-hektar-ocean-view-di-puri-gading-jimbaran": 0,
+        "tanah-5066-m2-di-puri-gading-jimbaran": 0,
+        "tanah-hook-1371-m2-ocean-view-di-tundun-penyu-jimbaran": 0,
+        "tanah-hook-300-m2-di-jalan-tulip": 1,
+        "tanah-hook-2450-m2-dekat-hillstone-ungasan": 0,
+        "tanah-15-ha-di-jalan-pura-mesuka": 0,
+        "tanah-7000-m2-di-kawasan-villa-toyaning-ungasan": 0,
+        "tanah-650-m2-di-kawasan-villa-toyaning-ungasan": 0,
+        "tanah-400-m2-di-kawasan-bali-cliff": 0,
+        "tanah-300-m2-siap-bangun-di-perum-bali-cliff-ungasan": 0,
+        "tanah-830-m2-siap-bangun-di-central-ungasan": 0,
+        "tanah-1000-m2-di-kawasan-pantai-melasti": null,
+        "tanah-1990-m2-dekat-pantai-melasti-di-jalan-karma-kandara": null,
+        "tanah-5300-m2-zona-pariwisata-dekat-pantai-pandawa": null,
+        "tanah-550-m2-dekat-pantai-tanah-barak-pandawa": null,
+        "tanah-ocean-view-2000-m2-di-bypass-pandawa": 0,
+        "tanah-395-m2-gandeng-di-labuan-sait": 0,
+        "tanah-9025-m2-di-kawasan-villa-mewah-labuan-sait": 0,
+        "tanah-6000-m2-zona-pariwisata-dekat-bulgari-pecatu": 0,
+        "tanah-tebing-5000-m2-sebelah-savaya-pecatu": 0,
+        "tanah-tebing-14000-m2-sebelah-savaya-pecatu": 0,
+        "tanah-215-m2-di-kompleks-villa-labuan-sait": 0,
+        "tanah-ocean-view-805-m2-di-cluster-villa-blimbingsari-pecatu": 0,
+        "tanah-ocean-view-775-m2-di-cluster-villa-blimbingsari-pecatu": 0,
+        "tanah-ocean-view-456-m2-new-kuta-golf": 0,
+        "tanah-1310-m2-jalan-utama-dharmawangsa-nusa-dua": 0,
+        "tanah-1325m2-di-jimbaran": 0,
+        "tanah-hook-1000-m2-di-jalan-nuansa-timur-jimbaran": 0,
+        "tanah-1015-m2-2-kavling-di-nuansa-timur-jimbaran": 0,
+        "kavling-tanah-mulai-130-m2-dekat-pantai-gunung-payung-nusa-dua": null,
+        "tanah-1620-m2-di-jalan-dewi-sri-area-nakula": null,
+        "tanah-1600-m2-bonus-rumah-layak-huni-di-kuta": null,
+        "tanah-350-m2-di-gang-taman-sri-pererenan": null,
+        "tanah-70-are-pinggir-jalan-di-pemelisan-canggu": 0,
+        "tanah-2743-m2-disewakan-di-pantai-pererenan": 0,
+        "tanah-350-m2-di-jalan-utama-canggu": 0,
+        "tanah-1300-m2-zona-pink-dekat-pantai-seseh": 0,
+        "tanah-2802-m2-view-sawah-di-singakerta": 0,
+        "tanah-tebing-1236-m2-view-sungai-dan-hutan-di-lod-tunduh": 0,
+        "tanah-di-banjar-kulu-tampaksiring": 0,
+        "tanah-450-m2-di-lingkungan-villa-kaba-kaba": 0,
+        "tanah-720-m2-disewakan-30-tahun-di-kedungu": 0,
+        "tanah-202-m2-di-gatsu-vi-denpasar": 1,
+        "tanah-1350-m2-strategis-di-gatot-subroto-barat-denpasar": 0,
+        "tanah-200-m2-di-jalan-pemuda-iv-renon-denpasar": 0,
+        "tanah-kavling-150-m2-di-jalan-pengiyasan-iii-sanur": 0,
+        "tanah-beachfront-8700-m2-disewakan-40-tahun-di-pantai-pasut": 0,
+        "villa-joglo-4-kamar-private-pool-di-kutuh-pandawa": 0,
+        "villa-mewah-4-kamar-tidur-di-jalan-goa-gong": null,
+        "villa-5-kamar-tidur-ocean-view-dengan-rooftop-di-jimbaran": null,
+        "villa-2-lantai-3-kamar-tidur-di-jimbaran": null,
+        "estate-3-villa-ocean-view-di-bukit-labuan-sait": null,
+        "villa-modern-3-kamar-tidur-dekat-gwk-type-1": 0,
+        "villa-modern-3-kamar-tidur-dekat-gwk-type-2": 0,
+        "villa-3-kamar-tidur-dengan-rooftop-view-laut-di-ungasan": 0,
+        "villa-3-lantai-dengan-pool-dan-jacuzzi-di-ungasan": 0,
+        "villa-3-kamar-tidur-fully-furnished-di-grand-ungasan": 0,
+        "villa-4-kamar-tidur-rooftop-360-ocean-view-ungasan": 0,
+        "villa-2-kamar-tidur-dengan-indoor-heated-pool-di-dewi-sri": 0,
+        "villa-2-kamar-private-pool-leasehold-di-pererenan": 0,
+        "villa-5-kamar-tidur-dengan-private-pool-di-kerobokan": 0,
+        "villa-4-kamar-tidur-di-kayu-tulang-kuta-utara": 0,
+        "villa-modern-3-kamar-tidur-di-berawa": 0,
+        "villa-3-kamar-tidur-dengan-pool-dan-rooftop-di-pererenan": 0,
+        "villa-2-kamar-tidur-dengan-private-pool-dan-rooftop-di-ungasan": null,
+        "villa-4-plus-1-kamar-tidur-dengan-private-pool-di-berawa-canggu": null,
+        "villa-2-kamar-private-pool-300-m-ke-pantai-berawa": null,
+        "villa-mewah-5-kamar-tidur-view-sawah-di-pererenan": null,
+        "villa-6-kamar-tanah-509-m2-leasehold-di-kerobokan": null,
+        "villa-3-kamar-private-pool-leasehold-di-kerobokan": 0,
+        "villa-6-kamar-tanah-545-m2-leasehold-di-kerobokan": 0,
+        "villa-2-kamar-tanah-229-m2-leasehold-di-kerobokan": 0,
+        "villa-2-kamar-tanah-216-m2-leasehold-di-kerobokan": 0,
+        "villa-6-kamar-tanah-1747-m2-leasehold-di-kerobokan": 0,
+        "villa-1-kamar-private-pool-leasehold-di-tumbak-bayuh": 0,
+        "villa-baru-2-lantai-3-kamar-private-pool-di-munggu": 0,
+        "villa-baru-3-lantai-ocean-view-nusa-penida-di-ketewel": 0,
+        "villa-9-kamar-tanah-3470-m2-leasehold-di-bedulu": 0,
+        "over-kontrak-gedung-ex-karaoke-24-room-di-kedonganan-jimbaran": 0,
+        "villa-resort-30-unit-di-pererenan-canggu": 0,
+        "properti-hospitality-20-are-dengan-18-kamar-di-tibubeneng": 0,
+        "gudang-baru-924-m2-posisi-hook-disewakan-di-pidada-denpasar": 0,
+        "villa-3-kamar-tidur-view-sawah-dengan-infinity-pool-dekat-ubud": null,
+        "rumah-modern-3-lantai-4-kamar-tidur-di-nusa-dua": null,
+        "rumah-semi-villa-2-kamar-tidur-perumahan-2-gate-kuta-selatan": null,
+        "rumah-5-kamar-tidur-dekat-bandara-ngurah-rai": null,
+        "rumah-modern-victorian-2-lantai-di-dalung-tegal-jaya": null,
+        "rumah-2-kamar-tidur-di-perumahan-one-gate-pering": 0,
+        "rumah-semi-villa-4-kamar-tidur-di-sidakarya": 0,
+        "rumah-hook-5-kamar-tidur-di-gatsu-barat-denpasar-utara": 0,
+        "umum": 2,
+        "proyek-the-ease": 0,
+        "proyek-suvela": 0,
+        "proyek-avara": 1,
+        "proyek-kami-phase-6": 1,
+        "proyek-kai-jimbaran": 0,
+        "proyek-v-residence": 0,
+        "proyek-damara-estate": 0,
+        "proyek-shankara-villa-jimbaran": 0,
+        "proyek-royal-villas-bali-sanur": 0,
+        "proyek-horizon-uluwatu-villas": 0
+      },
+      "src": {
+        "beranda": 0,
+        "listing": 2,
+        "katalog": 0,
+        "area": 0,
+        "proyek": 0,
+        "berita": 0,
+        "guide": 0,
+        "kalkulator": 0,
+        "estimasi": 0,
+        "harga-tanah": 0,
+        "terjual": 0,
+        "form": 1,
+        "tentang": 0,
+        "faq": 0,
+        "lain": 0
+      },
+      "q": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "st": {
+        "total": 182,
+        "dev-hp": 111,
+        "dev-desktop": 73,
+        "dev-tablet": 2,
+        "os-android": null,
+        "os-ios": null,
+        "os-windows": null,
+        "os-mac": null,
+        "os-linux": null,
+        "os-lain": null,
+        "br-chrome": null,
+        "br-safari": null,
+        "br-samsung": 3,
+        "br-edge": 4,
+        "br-firefox": 1,
+        "br-opera": 1,
+        "br-instagram-app": 1,
+        "br-facebook-app": 0,
+        "br-threads-app": 7,
+        "br-tiktok-app": 0,
+        "br-telegram-app": 0,
+        "br-whatsapp-app": 0,
+        "br-lain": 1,
+        "src-google": 13,
+        "src-instagram": 1,
+        "src-facebook": 12,
+        "src-threads": 10,
+        "src-tiktok": 0,
+        "src-telegram": 0,
+        "src-whatsapp": 0,
+        "src-ai": 0,
+        "src-mesin-cari-lain": 0,
+        "src-situs-lain": 0,
+        "src-langsung": 131,
+        "reg-indonesia": 91,
+        "reg-australia": 1,
+        "reg-rusia": 0,
+        "reg-eropa": 2,
+        "reg-amerika": 37,
+        "reg-asia-tenggara": 4,
+        "reg-timur-tengah": 0,
+        "reg-asia-lain": 22,
+        "reg-lain": null,
+        "lg-id": null,
+        "lg-en": null,
+        "lg-ru": null,
+        "lg-lain": null,
+        "site-id": null,
+        "site-en": null,
+        "site-ru": null
       }
     }
   ]
