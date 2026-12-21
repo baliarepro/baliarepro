@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-1015-m2-2-kavling-di-nuansa-timur-jimbaran": {
+    id: { t: "Dijual Tanah Hook 1.015 m² (2 Kavling) di Nuansa Timur, Jimbaran Bali", d: "Tanah hook kotak 10,15 are, bisa per kavling 4,95 / 5,2 are, SHM zona kuning, akses 2 sisi jalan 8 m. Rp800 jt/are nego, total Rp8,12 M. WhatsApp." },
+    en: { t: "1,015 m² Corner Land for Sale (2 Plots) in Jimbaran, Bali", d: "Rectangular corner land 10.15 are, sold per plot (4.95 / 5.2 are) or together, SHM, yellow zone, two 8 m roads. IDR 800M/are negotiable. WhatsApp." },
+    ru: { t: "Продажа углового участка 1 015 м² (2 участка) в Джимбаране, Бали", d: "Угловой участок 10,15 аре, можно по частям (4,95 / 5,2 аре), SHM, жёлтая зона, подъезд с двух дорог 8 м. 800 млн IDR/аре, торг. WhatsApp." } },
   "tanah-2743-m2-disewakan-di-pantai-pererenan": {
     id: { t: "Disewakan Tanah Komersial 2.743 m² di Pantai Pererenan Bali", d: "Tanah 27,43 are di jalan utama Pantai Pererenan, lebar depan 27 m, SHM, zona pariwisata. Sewa Rp55 jt/are/tahun, min. 25 tahun. Cocok kafe/hotel. WhatsApp." },
     en: { t: "Commercial Land for Lease 2,743 m² in Pererenan Beach, Bali", d: "27.43-are land on the main road of Pererenan Beach, 27 m frontage, SHM, tourism zone. Lease IDR 55M/are/year, min. 25 years. For cafe or hotel. WhatsApp." },
