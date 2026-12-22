@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-22T05:14:37.856Z",
+ "generated": "2026-12-22T05:34:36.682Z",
  "source": "https://baliareproperty.com/",
- "count": 94,
+ "count": 95,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -3600,6 +3600,103 @@
     ]
    ],
    "added": "2026-11-24",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-7725-m2-dan-rumah-2-kamar-tidur-di-kelusa-ubud",
+   "url": "https://baliareproperty.com/listing/tanah-7725-m2-dan-rumah-2-kamar-tidur-di-kelusa-ubud.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-7725-m2-dan-rumah-2-kamar-tidur-di-kelusa-ubud.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-7725-m2-dan-rumah-2-kamar-tidur-di-kelusa-ubud.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 7.725 m² dengan rumah 2 kamar tidur, view jurang & sungai di Kelusa, utara Ubud",
+   "title_en": "7,725 m² land with a 2-bedroom house, ravine & river view in Kelusa, north of Ubud",
+   "description": "Lahan freehold 77,25 are yang tenang dan tersembunyi di Kelusa, dikelilingi hamparan sawah dan menghadap jurang dengan sungai, minimal 4 mata air alami, dan kolam renang kecil dari batu alam yang diisi air mata air. Sudah ada rumah 2 kamar tidur (termasuk dalam harga), jalan akses dan parkir sendiri. Zona kuning, boleh dibangun hingga 40% luas lahan. ±25–30 menit ke pusat Ubud. \"Bali seperti 30 tahun lalu.\"",
+   "description_en": "A quiet, secluded 77.25-are freehold parcel in Kelusa, surrounded by rice fields and overlooking a ravine with a river, at least 4 natural springs and a small spring-fed swimming pool cut from natural rock. Includes a 2-bedroom house, its own access road and parking. Yellow zone, up to 40% of the land may be built on. About 25–30 minutes to central Ubud. \"The magic of Bali as it was 30 years ago.\"",
+   "price": 24050000000,
+   "currency": "IDR",
+   "price_text": "Rp24,05 Miliar",
+   "price_label": "Total 7.725 m² + rumah",
+   "price_lines": "Harga per m² | Harga per are | Total 7.725 m² + rumah | Total dalam USD",
+   "price_usd": 311169,
+   "lease_years": null,
+   "land_m2": 7725,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "6 sertifikat (3 lahan utama, 3 jalan akses & parkir)",
+   "zoning": "Kuning (hunian/pariwisata)",
+   "location": {
+    "area": "Kelusa",
+    "district": "Payangan, utara Ubud",
+    "regency": "Gianyar",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Kelusa, Payangan, utara Ubud, Kab. Gianyar, Bali",
+    "maps": ""
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-7725-m2-dan-rumah-2-kamar-tidur-di-kelusa-ubud/1.jpg?v=9cbee30f",
+    "https://baliareproperty.com/img/wm/tanah-7725-m2-dan-rumah-2-kamar-tidur-di-kelusa-ubud/2.jpg?v=56fdfb9f",
+    "https://baliareproperty.com/img/wm/tanah-7725-m2-dan-rumah-2-kamar-tidur-di-kelusa-ubud/3.jpg?v=14abceb2",
+    "https://baliareproperty.com/img/wm/tanah-7725-m2-dan-rumah-2-kamar-tidur-di-kelusa-ubud/4.jpg?v=e68a70a2",
+    "https://baliareproperty.com/img/wm/tanah-7725-m2-dan-rumah-2-kamar-tidur-di-kelusa-ubud/5.jpg?v=cbcbf629",
+    "https://baliareproperty.com/img/wm/tanah-7725-m2-dan-rumah-2-kamar-tidur-di-kelusa-ubud/6.jpg?v=8c8989a5",
+    "https://baliareproperty.com/img/wm/tanah-7725-m2-dan-rumah-2-kamar-tidur-di-kelusa-ubud/7.jpg?v=26915ab3",
+    "https://baliareproperty.com/img/wm/tanah-7725-m2-dan-rumah-2-kamar-tidur-di-kelusa-ubud/8.jpg?v=0b5cb859",
+    "https://baliareproperty.com/img/wm/tanah-7725-m2-dan-rumah-2-kamar-tidur-di-kelusa-ubud/9.jpg?v=82c67b6a",
+    "https://baliareproperty.com/img/wm/tanah-7725-m2-dan-rumah-2-kamar-tidur-di-kelusa-ubud/10.jpg?v=1881a27c"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "7.725 m² (77,25 are)"
+    ],
+    [
+     "Status",
+     "Freehold"
+    ],
+    [
+     "Sertifikat",
+     "6 sertifikat (3 lahan utama, 3 jalan akses & parkir)"
+    ],
+    [
+     "Zona",
+     "Kuning (hunian/pariwisata)"
+    ],
+    [
+     "Boleh dibangun",
+     "Hingga 40% luas lahan"
+    ],
+    [
+     "Bangunan",
+     "Rumah 2 kamar tidur, 3 level"
+    ],
+    [
+     "Air",
+     "Sungai & min. 4 mata air alami"
+    ],
+    [
+     "Akses",
+     "Jalan akses & parkir sendiri"
+    ],
+    [
+     "Ke pusat Ubud",
+     "±25–30 menit berkendara"
+    ],
+    [
+     "Lokasi",
+     "Kelusa, Payangan, Gianyar"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
