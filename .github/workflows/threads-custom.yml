@@ -18,6 +18,7 @@ on:
       - "img/posting/**/caption.txt"
       - "img/posting/**/poll.json"
       - "img/posting/**/topic.txt"
+      - "img/posting/**/ig-caption.txt"
       - ".github/workflows/threads-custom.yml"
 
 permissions:
@@ -53,12 +54,25 @@ jobs:
               node tools/threads-custom.js "$d" "$t" || true
             done
           fi
+      - name: Posting ke Instagram (folder dengan ig-caption.txt)
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            [ -f "${{ inputs.folder }}/ig-caption.txt" ] && node tools/ig-custom.js "${{ inputs.folder }}" || true
+          else
+            for d in img/posting/*/; do
+              d="${d%/}"; [ -f "$d/ig-caption.txt" ] || continue
+              node tools/ig-custom.js "$d" || true
+            done
+          fi
       - name: Simpan status
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tools/threads-custom-state.json || true
+          git add tools/threads-custom-state.json tools/ig-custom-state.json || true
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Threads posting khusus: perbarui status"
           for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
