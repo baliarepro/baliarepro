@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-7725-m2-dan-rumah-2-kamar-tidur-di-kelusa-ubud": {
+    id: { t: "Dijual Tanah 7.725 m² + Rumah 2 KT di Kelusa, Utara Ubud Bali", d: "Lahan freehold 77,25 are view jurang, sungai & mata air, rumah 2 KT, zona kuning, bangun 40%. Rp24,05 M (US$1,3 jt). Cocok eco retreat. WhatsApp." },
+    en: { t: "7,725 m² Land with 2-Bed House for Sale in Kelusa, North Ubud, Bali", d: "Freehold 77.25 are overlooking a ravine, river & springs, 2-bed house, yellow zone, 40% buildable. US$1,305,525. Ideal eco retreat. WhatsApp." },
+    ru: { t: "Продажа участка 7 725 м² с домом в Келусе, к северу от Убуда", d: "Фрихолд 77,25 аре с видом на ущелье, реку и источники, дом на 2 спальни, жёлтая зона, застройка 40%. 1 305 525 $. Под эко-ретрит. WhatsApp." } },
   "rumah-hook-5-kamar-tidur-di-gatsu-barat-denpasar-utara": {
     id: { t: "Dijual Rumah Hook 5 Kamar Tidur di Gatsu Barat, Denpasar Bali", d: "Rumah hook 2 lantai, tanah 3 are, bangunan 3,5 are, 5 KT 4 KM, garasi 4 mobil, jalan 8 m akses truk, cocok gudang. Harga Rp3,8 M. WhatsApp." },
     en: { t: "5-Bedroom Corner House for Sale in Gatsu Barat, Denpasar, Bali", d: "2-storey corner house, land 3 are, building 3.5 are, 5 bed 4 bath, 4-car garage, 8 m road with truck access, warehouse-ready. IDR 3.8B. WhatsApp." },
