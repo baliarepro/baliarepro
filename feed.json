@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T10:08:40.593Z",
+ "generated": "2026-12-23T10:23:00.942Z",
  "source": "https://baliareproperty.com/",
- "count": 100,
+ "count": 101,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -1624,7 +1624,7 @@
      "Korji Teras, Ungasan, Kuta Selatan"
     ]
    ],
-   "added": "",
+   "added": "2026-12-23",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -3188,6 +3188,81 @@
     ]
    ],
    "added": "2026-12-21",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-169-m2-di-taman-griya-jimbaran",
+   "url": "https://baliareproperty.com/listing/tanah-169-m2-di-taman-griya-jimbaran.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-169-m2-di-taman-griya-jimbaran.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-169-m2-di-taman-griya-jimbaran.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 169 m² siap bangun di Taman Griya, Jimbaran",
+   "title_en": "169 m² ready-to-build land in Taman Griya, Jimbaran",
+   "description": "Tanah 169 m² berukuran 9 × 19 m di kawasan perumahan Taman Griya, Jimbaran, yang tenang dan tertata. Kontur datar, zona perumahan, jalan aspal lebar 5 m. Cocok untuk rumah tinggal pribadi atau kos-kosan.",
+   "description_en": "169 m² plot measuring 9 × 19 m in the quiet, well-planned Taman Griya residential estate, Jimbaran. Flat, residential zone, 5 m asphalt road. Suitable for a private home or boarding house.",
+   "price": 1521000000,
+   "currency": "IDR",
+   "price_text": "Rp1,521 Miliar",
+   "price_label": "Total 169 m²",
+   "price_lines": "Harga per m² | Total 169 m²",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 169,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "",
+   "zoning": "Perumahan (ITR)",
+   "location": {
+    "area": "Taman Griya",
+    "district": "Jimbaran",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Taman Griya, Jimbaran, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/fPfX8YfWhcaL1Kv7A"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-169-m2-di-taman-griya-jimbaran/1.jpg?v=97fa6700",
+    "https://baliareproperty.com/img/wm/tanah-169-m2-di-taman-griya-jimbaran/2.jpg?v=56cf0f5f",
+    "https://baliareproperty.com/img/wm/tanah-169-m2-di-taman-griya-jimbaran/3.jpg?v=cc9262cc",
+    "https://baliareproperty.com/img/wm/tanah-169-m2-di-taman-griya-jimbaran/4.jpg?v=40e2b57d"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "169 m² (1,69 are)"
+    ],
+    [
+     "Dimensi",
+     "9 × 19 m"
+    ],
+    [
+     "Kontur",
+     "Datar"
+    ],
+    [
+     "Zona",
+     "Perumahan (ITR)"
+    ],
+    [
+     "Akses jalan",
+     "Aspal, lebar 5 m"
+    ],
+    [
+     "Lokasi",
+     "Taman Griya, Jimbaran, Kuta Selatan"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
