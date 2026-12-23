@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-150-m2-di-jalan-poh-gading-jimbaran": {
+    id: { t: "Dijual Tanah 150 m² di Jl. Poh Gading, Jimbaran Dekat Kampus Unud", d: "Sisa 2 kavling 150 m² (8 × 19 m), SHM siap balik nama, zona kuning, jalan 6 m, 3 menit ke Unud. Rp775 jt/are nego, ±Rp1,16 M per kavling. WhatsApp." },
+    en: { t: "150 m² Land Plots for Sale near Udayana University, Jimbaran, Bali", d: "2 plots left of 150 m² (8 × 19 m), SHM, yellow zone, 6 m road, 3 min to Udayana campus. IDR 775M/are negotiable, ±IDR 1.16B per plot. WhatsApp." },
+    ru: { t: "Продажа участков 150 м² у университета Удаяна, Джимбаран, Бали", d: "Осталось 2 участка по 150 м² (8 × 19 м), SHM, жёлтая зона, дорога 6 м, 3 мин до Удаяны. 775 млн IDR/аре, торг, ±1,16 млрд за участок. WhatsApp." } },
   "kavling-tanah-2-are-di-gapura-vista-kutuh": {
     id: { t: "Dijual Kavling Tanah ±2 Are di Gapura Vista, Kutuh, Kuta Selatan Bali", d: "Promo kavling baru ±2 are Rp450 jt/are di Kutuh, lahan datar, zona kuning, samping lapangan padel, 5 menit ke Pantai Pandawa. Mulai ±Rp900 jt. WhatsApp." },
     en: { t: "±2-Are Land Plots for Sale on Gapura Vista, Kutuh, Bali", d: "Promo: new ±2-are plots at IDR 450M/are in Kutuh, flat, yellow zone, next to padel courts, 5 min to Pandawa Beach. From ±IDR 900M. WhatsApp." },
