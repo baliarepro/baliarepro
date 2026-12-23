@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-22T05:34:36.682Z",
+ "generated": "2026-12-23T09:08:26.367Z",
  "source": "https://baliareproperty.com/",
- "count": 95,
+ "count": 96,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -332,6 +332,81 @@
     ]
    ],
    "added": "2026-12-10",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-hook-1231-m2-di-jalan-pantai-balangan",
+   "url": "https://baliareproperty.com/listing/tanah-hook-1231-m2-di-jalan-pantai-balangan.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-hook-1231-m2-di-jalan-pantai-balangan.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-hook-1231-m2-di-jalan-pantai-balangan.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah hook 1.231 m² (2 SHM, bisa beli per SHM) di Jl. Pantai Balangan",
+   "title_en": "1,231 m² corner land (2 SHM titles, sold per title) on Jl. Pantai Balangan",
+   "description": "Tanah posisi hook seluas 1.231 m² di kawasan Pantai Balangan, terdiri dari 2 SHM (461 m² dan 770 m²) yang bisa dibeli per SHM atau sekaligus. Akses jalan aspal 6 m, zona perumahan, cocok untuk villa pribadi, komersial, atau usaha lainnya.",
+   "description_en": "1,231 m² corner land in the Balangan Beach area, made up of 2 SHM titles (461 m² and 770 m²) that can be bought separately or together. 6 m asphalt road access, residential zone, suitable for a private villa, commercial use or other business.",
+   "price": 8002000000,
+   "currency": "IDR",
+   "price_text": "Rp8,002 Miliar",
+   "price_label": "Total 1.231 m²",
+   "price_lines": "Harga per m² | SHM 461 m² | SHM 770 m² | Total 1.231 m²",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 1231,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "2 SHM (461 m² & 770 m²)",
+   "zoning": "Perumahan (ITR)",
+   "location": {
+    "area": "Jl. Pantai Balangan",
+    "district": "Kuta Selatan",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Jl. Pantai Balangan, Kuta Selatan, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/Xff2nE7mDo1JciPf6"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-hook-1231-m2-di-jalan-pantai-balangan/1.jpg?v=d6df3b31",
+    "https://baliareproperty.com/img/wm/tanah-hook-1231-m2-di-jalan-pantai-balangan/2.jpg?v=eb4bc79c",
+    "https://baliareproperty.com/img/wm/tanah-hook-1231-m2-di-jalan-pantai-balangan/3.jpg?v=16da6812",
+    "https://baliareproperty.com/img/wm/tanah-hook-1231-m2-di-jalan-pantai-balangan/4.jpg?v=3bfd3394"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "1.231 m² (12,31 are)"
+    ],
+    [
+     "Sertifikat",
+     "2 SHM (461 m² & 770 m²)"
+    ],
+    [
+     "Zona",
+     "Perumahan (ITR)"
+    ],
+    [
+     "Akses jalan",
+     "Aspal, lebar 6 m"
+    ],
+    [
+     "Posisi",
+     "Hook"
+    ],
+    [
+     "Lokasi",
+     "Jl. Pantai Balangan, Jimbaran, Kuta Selatan"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -3696,7 +3771,7 @@
      "Kelusa, Payangan, Gianyar"
     ]
    ],
-   "added": "",
+   "added": "2026-12-22",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
