@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-300-m2-di-kutuh-pandawa": {
+    id: { t: "Dijual Tanah 300 m² di Kutuh, Pandawa, Kuta Selatan Bali", d: "Tanah 300 m² (19 × 16 m) datar siap bangun, zona perumahan, jalan paving 5 m. Rp5 jt/m², total Rp1,5 M. Cocok villa pribadi atau komersial. WhatsApp." },
+    en: { t: "300 m² Land for Sale in Kutuh, Pandawa, South Kuta, Bali", d: "Flat 300 m² plot (19 × 16 m), residential zone, 5 m paved road. IDR 5M/m², total IDR 1.5B. Ideal for a private or commercial villa. WhatsApp." },
+    ru: { t: "Продажа участка 300 м² в Кутух, Пандава, Южная Кута, Бали", d: "Ровный участок 300 м² (19 × 16 м), жилая зона, мощёная дорога 5 м. 5 млн IDR/м², итого 1,5 млрд IDR. Под частную или коммерческую виллу. WhatsApp." } },
   "tanah-hook-1231-m2-di-jalan-pantai-balangan": {
     id: { t: "Dijual Tanah Hook 1.231 m² di Jl. Pantai Balangan, Kuta Selatan Bali", d: "Tanah hook 1.231 m², 2 SHM (461 & 770 m²) bisa beli per SHM, jalan aspal 6 m, zona perumahan. Rp6,5 jt/m², total ±Rp8 M. Cocok villa. WhatsApp." },
     en: { t: "1,231 m² Corner Land for Sale on Jl. Pantai Balangan, Bali", d: "Corner land 1,231 m², 2 SHM titles (461 & 770 m²) sold separately, 6 m asphalt road, residential zone. IDR 6.5M/m², total ±IDR 8B. WhatsApp." },
