@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T23:24:52.163Z",
+ "generated": "2026-12-23T23:33:37.040Z",
  "source": "https://baliareproperty.com/",
- "count": 103,
+ "count": 104,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -2318,6 +2318,99 @@
     ]
    ],
    "added": "2026-12-23",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "kavling-tanah-2-are-di-gapura-vista-kutuh",
+   "url": "https://baliareproperty.com/listing/kavling-tanah-2-are-di-gapura-vista-kutuh.html",
+   "url_en": "https://baliareproperty.com/en/listing/kavling-tanah-2-are-di-gapura-vista-kutuh.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/kavling-tanah-2-are-di-gapura-vista-kutuh.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Promo kavling baru ±2 are di Jl. Gapura Vista, Kutuh (dekat Pantai Pandawa)",
+   "title_en": "Promo: new ±2-are plots on Jl. Gapura Vista, Kutuh (near Pandawa Beach)",
+   "description": "Kavling tanah baru dengan luas rata-rata ±2 are di Jl. Gapura Vista (Jl. Gunung Payung), Kutuh, Kuta Selatan, dengan harga promo Rp450 jt/are. Lahan datar, zona kuning (perumahan), kavling hadap barat dan timur, bersebelahan dengan lapangan padel, jalan paving. 3 menit ke Pantai Gunung Payung dan 5 menit ke Pantai Pandawa. Cocok untuk villa, rumah tinggal, kos-kosan, atau investasi.",
+   "description_en": "New land plots averaging ±2 are on Jl. Gapura Vista (Jl. Gunung Payung), Kutuh, South Kuta, at a promo price of IDR 450M/are. Flat, yellow (residential) zone, west- and east-facing plots, next to padel courts, paved road. 3 minutes to Gunung Payung Beach and 5 minutes to Pandawa Beach. Suitable for a villa, family home, boarding house or investment.",
+   "price": 900000000,
+   "currency": "IDR",
+   "price_text": "±Rp900 jt",
+   "price_label": "Kavling ±2 are, mulai",
+   "price_lines": "Harga promo per are | Setara per m² | Kavling ±2 are, mulai",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 200,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "",
+   "zoning": "Kuning (perumahan)",
+   "location": {
+    "area": "Jl. Gapura Vista",
+    "district": "Kutuh",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Jl. Gapura Vista, Kutuh, Kab. Badung, Bali",
+    "maps": "https://goo.gl/maps/4W5MNx3LTWukQatR9"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/kavling-tanah-2-are-di-gapura-vista-kutuh/1.jpg?v=dbecd212",
+    "https://baliareproperty.com/img/wm/kavling-tanah-2-are-di-gapura-vista-kutuh/2.jpg?v=65a926b0",
+    "https://baliareproperty.com/img/wm/kavling-tanah-2-are-di-gapura-vista-kutuh/3.jpg?v=dc9ad3c6",
+    "https://baliareproperty.com/img/wm/kavling-tanah-2-are-di-gapura-vista-kutuh/4.jpg?v=bd6b6ba9",
+    "https://baliareproperty.com/img/wm/kavling-tanah-2-are-di-gapura-vista-kutuh/5.jpg?v=5205b25a",
+    "https://baliareproperty.com/img/wm/kavling-tanah-2-are-di-gapura-vista-kutuh/6.jpg?v=b8e23997",
+    "https://baliareproperty.com/img/wm/kavling-tanah-2-are-di-gapura-vista-kutuh/7.jpg?v=0687eff8",
+    "https://baliareproperty.com/img/wm/kavling-tanah-2-are-di-gapura-vista-kutuh/8.jpg?v=037f85ff"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/kavling-tanah-2-are-di-gapura-vista-kutuh/1.jpg",
+    "https://baliareproperty.com/img/listing/kavling-tanah-2-are-di-gapura-vista-kutuh/2.jpg",
+    "https://baliareproperty.com/img/listing/kavling-tanah-2-are-di-gapura-vista-kutuh/3.jpg",
+    "https://baliareproperty.com/img/listing/kavling-tanah-2-are-di-gapura-vista-kutuh/4.jpg",
+    "https://baliareproperty.com/img/listing/kavling-tanah-2-are-di-gapura-vista-kutuh/5.jpg",
+    "https://baliareproperty.com/img/listing/kavling-tanah-2-are-di-gapura-vista-kutuh/6.jpg",
+    "https://baliareproperty.com/img/listing/kavling-tanah-2-are-di-gapura-vista-kutuh/7.jpg",
+    "https://baliareproperty.com/img/listing/kavling-tanah-2-are-di-gapura-vista-kutuh/8.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "Rata-rata ±200 m² (±2 are) per kavling"
+    ],
+    [
+     "Kontur",
+     "Datar"
+    ],
+    [
+     "Zona",
+     "Kuning (perumahan)"
+    ],
+    [
+     "Hadap",
+     "Barat & timur"
+    ],
+    [
+     "Akses jalan",
+     "Jalan paving"
+    ],
+    [
+     "Ke pantai",
+     "3 menit ke Gunung Payung, 5 menit ke Pandawa"
+    ],
+    [
+     "Lokasi",
+     "Jl. Gapura Vista, Kutuh, Kuta Selatan"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
