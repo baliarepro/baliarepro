@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T09:37:13.797Z",
+ "generated": "2026-12-23T09:54:35.377Z",
  "source": "https://baliareproperty.com/",
- "count": 98,
+ "count": 99,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -1552,7 +1552,7 @@
      "Korji Teras, Ungasan, Kuta Selatan"
     ]
    ],
-   "added": "",
+   "added": "2026-12-23",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -1863,6 +1863,87 @@
     ]
    ],
    "added": "2026-12-23",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-300-m2-di-gang-arjuna-pandawa",
+   "url": "https://baliareproperty.com/listing/tanah-300-m2-di-gang-arjuna-pandawa.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-300-m2-di-gang-arjuna-pandawa.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-300-m2-di-gang-arjuna-pandawa.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 300 m² di lingkungan villa, Gg. Arjuna, Pandawa",
+   "title_en": "300 m² land in a villa neighbourhood, Gg. Arjuna, Pandawa",
+   "description": "Tanah 300 m² berkontur datar dengan lebar depan 11 m di Gg. Arjuna, Pandawa, Kuta Selatan. Bentuk ngantong (melebar ke belakang), zona kuning (perumahan), jalan lebar 4,5 m, di lingkungan villa. Cocok untuk villa pribadi, villa komersial, atau investasi.",
+   "description_en": "Flat 300 m² plot with an 11 m frontage on Gg. Arjuna, Pandawa, South Kuta. Wider at the back, yellow (residential) zone, 4.5 m road, in a villa neighbourhood. Suitable for a private or commercial villa, or as an investment.",
+   "price": 1800000000,
+   "currency": "IDR",
+   "price_text": "Rp1,8 Miliar",
+   "price_label": "Total 300 m²",
+   "price_lines": "Harga per m² | Total 300 m²",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 300,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "",
+   "zoning": "Kuning (perumahan)",
+   "location": {
+    "area": "Gg. Arjuna",
+    "district": "Pandawa",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Gg. Arjuna, Pandawa, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/HCxTB9WLb45GgspK9"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-300-m2-di-gang-arjuna-pandawa/1.jpg?v=2b1c4a2d",
+    "https://baliareproperty.com/img/wm/tanah-300-m2-di-gang-arjuna-pandawa/2.jpg?v=2d81a4fe",
+    "https://baliareproperty.com/img/wm/tanah-300-m2-di-gang-arjuna-pandawa/3.jpg?v=dd40dcdd",
+    "https://baliareproperty.com/img/wm/tanah-300-m2-di-gang-arjuna-pandawa/4.jpg?v=6751e7cd",
+    "https://baliareproperty.com/img/wm/tanah-300-m2-di-gang-arjuna-pandawa/5.jpg?v=ca49d281",
+    "https://baliareproperty.com/img/wm/tanah-300-m2-di-gang-arjuna-pandawa/6.jpg?v=f1a022f2"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "300 m² (3 are)"
+    ],
+    [
+     "Lebar depan",
+     "11 m"
+    ],
+    [
+     "Bentuk tanah",
+     "Ngantong (melebar ke belakang)"
+    ],
+    [
+     "Kontur",
+     "Datar"
+    ],
+    [
+     "Zona",
+     "Kuning (perumahan)"
+    ],
+    [
+     "Akses jalan",
+     "Lebar 4,5 m"
+    ],
+    [
+     "Lokasi",
+     "Gg. Arjuna, Pandawa, Kuta Selatan"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
