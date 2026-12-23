@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T09:08:26.367Z",
+ "generated": "2026-12-23T09:22:55.549Z",
  "source": "https://baliareproperty.com/",
- "count": 96,
+ "count": 97,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -406,7 +406,7 @@
      "Jl. Pantai Balangan, Jimbaran, Kuta Selatan"
     ]
    ],
-   "added": "",
+   "added": "2026-12-23",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -1713,6 +1713,81 @@
     ]
    ],
    "added": "2026-11-24",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-300-m2-di-kutuh-pandawa",
+   "url": "https://baliareproperty.com/listing/tanah-300-m2-di-kutuh-pandawa.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-300-m2-di-kutuh-pandawa.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-300-m2-di-kutuh-pandawa.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 300 m² siap bangun di Kutuh, Pandawa",
+   "title_en": "300 m² ready-to-build land in Kutuh, Pandawa",
+   "description": "Tanah 300 m² berukuran 19 × 16 m dengan kontur datar di kawasan Kutuh – Pandawa, Kuta Selatan. Zona perumahan, akses jalan paving lebar 5 m di jalan buntu, dikelilingi villa. Cocok dibangun villa pribadi atau villa komersial.",
+   "description_en": "300 m² flat plot measuring 19 × 16 m in the Kutuh – Pandawa area of South Kuta. Residential zone, 5 m paved access on a dead-end road, surrounded by villas. Suitable for a private or commercial villa.",
+   "price": 1500000000,
+   "currency": "IDR",
+   "price_text": "Rp1,5 Miliar",
+   "price_label": "Total 300 m²",
+   "price_lines": "Harga per m² | Total 300 m²",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 300,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "",
+   "zoning": "Perumahan (ITR)",
+   "location": {
+    "area": "Kutuh",
+    "district": "Pandawa",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Kutuh, Pandawa, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/3Ls2WuBriitydm1K6"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-300-m2-di-kutuh-pandawa/1.jpg?v=a30ad018",
+    "https://baliareproperty.com/img/wm/tanah-300-m2-di-kutuh-pandawa/2.jpg?v=e6b73441",
+    "https://baliareproperty.com/img/wm/tanah-300-m2-di-kutuh-pandawa/3.jpg?v=ebbbd570",
+    "https://baliareproperty.com/img/wm/tanah-300-m2-di-kutuh-pandawa/4.jpg?v=cfef391e"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "300 m² (3 are)"
+    ],
+    [
+     "Dimensi",
+     "19 × 16 m"
+    ],
+    [
+     "Kontur",
+     "Datar"
+    ],
+    [
+     "Zona",
+     "Perumahan (ITR)"
+    ],
+    [
+     "Akses jalan",
+     "Paving 5 m, jalan buntu"
+    ],
+    [
+     "Lokasi",
+     "Kutuh, Pandawa, Kuta Selatan"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
