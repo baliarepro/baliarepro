@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-360-dan-460-m2-di-korji-teras-ungasan": {
+    id: { t: "Dijual Tanah 360 & 460 m² di Kompleks Korji Teras, Ungasan Bali", d: "2 kavling SHM 360 m² & 460 m², bisa beli terpisah, kompleks one gate, zona perumahan, jalan 6 m, dekat Pandawa & Melasti. Rp6 jt/m². WhatsApp." },
+    en: { t: "360 & 460 m² Land for Sale in Korji Teras Complex, Ungasan, Bali", d: "Two SHM plots of 360 m² & 460 m², sold separately, one-gate complex, residential zone, 6 m road, near Pandawa & Melasti. IDR 6M/m². WhatsApp." },
+    ru: { t: "Продажа участков 360 и 460 м² в Korji Teras, Унгасан, Бали", d: "Два участка SHM 360 м² и 460 м², можно по отдельности, закрытый комплекс, жилая зона, дорога 6 м, рядом Пандава и Меласти. 6 млн IDR/м². WhatsApp." } },
   "tanah-300-m2-di-gang-arjuna-pandawa": {
     id: { t: "Dijual Tanah 300 m² di Gg. Arjuna, Pandawa, Kuta Selatan Bali", d: "Tanah 300 m² datar, lebar depan 11 m, zona kuning, jalan 4,5 m, di lingkungan villa. Rp6 jt/m², total Rp1,8 M. Cocok villa pribadi atau komersial. WhatsApp." },
     en: { t: "300 m² Land for Sale on Gg. Arjuna, Pandawa, South Kuta, Bali", d: "Flat 300 m² plot, 11 m frontage, yellow zone, 4.5 m road, villa neighbourhood. IDR 6M/m², total IDR 1.8B. Ideal for a private or rental villa. WhatsApp." },
