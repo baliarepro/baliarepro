@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T09:22:55.549Z",
+ "generated": "2026-12-23T09:37:13.797Z",
  "source": "https://baliareproperty.com/",
- "count": 97,
+ "count": 98,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -1488,6 +1488,81 @@
    }
   },
   {
+   "id": "tanah-275-m2-di-korji-teras-ungasan",
+   "url": "https://baliareproperty.com/listing/tanah-275-m2-di-korji-teras-ungasan.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-275-m2-di-korji-teras-ungasan.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-275-m2-di-korji-teras-ungasan.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 275 m² lebar depan 22 m di kompleks one gate Korji Teras, Ungasan",
+   "title_en": "275 m² land with 22 m frontage in the one-gate Korji Teras complex, Ungasan",
+   "description": "Tanah 275 m² SHM dengan lebar depan 22 m di kompleks Korji Teras, Ungasan, dengan akses masuk one gate system. Zona perumahan, jalan 6 m. Dekat Pantai Pandawa, Pantai Green Bowl, dan Pantai Melasti. Cocok dibangun villa pribadi atau villa komersial.",
+   "description_en": "275 m² SHM land with a 22 m frontage in the Korji Teras complex, Ungasan, with one-gate access. Residential zone, 6 m road. Close to Pandawa, Green Bowl and Melasti beaches. Suitable for a private or commercial villa.",
+   "price": 1650000000,
+   "currency": "IDR",
+   "price_text": "Rp1,65 Miliar",
+   "price_label": "Total 275 m²",
+   "price_lines": "Harga per m² | Total 275 m²",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 275,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "SHM",
+   "zoning": "Perumahan (ITR)",
+   "location": {
+    "area": "Korji Teras",
+    "district": "Ungasan",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Korji Teras, Ungasan, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/4c5ccMaLL6ewaME48"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-275-m2-di-korji-teras-ungasan/1.jpg?v=824cb9b3",
+    "https://baliareproperty.com/img/wm/tanah-275-m2-di-korji-teras-ungasan/2.jpg?v=08fb0b03",
+    "https://baliareproperty.com/img/wm/tanah-275-m2-di-korji-teras-ungasan/3.jpg?v=70af5929",
+    "https://baliareproperty.com/img/wm/tanah-275-m2-di-korji-teras-ungasan/4.jpg?v=4dd8f127"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "275 m² (2,75 are)"
+    ],
+    [
+     "Lebar depan",
+     "22 m"
+    ],
+    [
+     "Sertifikat",
+     "SHM"
+    ],
+    [
+     "Zona",
+     "Perumahan (ITR)"
+    ],
+    [
+     "Akses jalan",
+     "Lebar 6 m, one gate system"
+    ],
+    [
+     "Lokasi",
+     "Korji Teras, Ungasan, Kuta Selatan"
+    ]
+   ],
+   "added": "",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
    "id": "tanah-5300-m2-zona-pariwisata-dekat-pantai-pandawa",
    "url": "https://baliareproperty.com/listing/tanah-5300-m2-zona-pariwisata-dekat-pantai-pandawa.html",
    "url_en": "https://baliareproperty.com/en/listing/tanah-5300-m2-zona-pariwisata-dekat-pantai-pandawa.html",
@@ -1787,7 +1862,7 @@
      "Kutuh, Pandawa, Kuta Selatan"
     ]
    ],
-   "added": "",
+   "added": "2026-12-23",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
