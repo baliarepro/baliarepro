@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T10:23:00.942Z",
+ "generated": "2026-12-23T10:37:29.646Z",
  "source": "https://baliareproperty.com/",
- "count": 101,
+ "count": 102,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -3260,6 +3260,96 @@
     [
      "Lokasi",
      "Taman Griya, Jimbaran, Kuta Selatan"
+    ]
+   ],
+   "added": "2026-12-23",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-1000-m2-view-laut-di-goa-gong-jimbaran",
+   "url": "https://baliareproperty.com/listing/tanah-1000-m2-view-laut-di-goa-gong-jimbaran.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-1000-m2-view-laut-di-goa-gong-jimbaran.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-1000-m2-view-laut-di-goa-gong-jimbaran.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 1.000 m² view laut & GWK dengan IMB dan desain villa di Goa Gong, Jimbaran",
+   "title_en": "1,000 m² sea & GWK view land with building permit and villa design in Goa Gong, Jimbaran",
+   "description": "Tanah langka 1.000 m² SHM di Binginsari, Goa Gong, Jimbaran, bersebelahan dengan villa mewah, dengan view langsung ke patung GWK, laut, dan bandara. IMB sudah ada, desain villa dari arsitek ternama Jakarta sudah siap (termasuk area untuk acara pernikahan), pondasi beton untuk bangunan bertingkat sudah terpasang. Listrik 5.600 VA, sumur bor 130 m dengan 3 tandon air. Akses aspal dari Jl. Raya Uluwatu, jalan muat 2 mobil.",
+   "description_en": "Rare 1,000 m² SHM land in Binginsari, Goa Gong, Jimbaran, next to a luxury villa, with direct views of the GWK statue, the sea and the airport. Building permit (IMB) in place, villa design by a renowned Jakarta architect ready (including a wedding venue area), concrete foundations for a multi-storey building already laid. 5,600 VA electricity, 130 m bore well with 3 water tanks. Asphalt access from Jl. Raya Uluwatu, road fits 2 cars.",
+   "price": 7500000000,
+   "currency": "IDR",
+   "price_text": "Rp7,5 Miliar",
+   "price_label": "Total 1.000 m²",
+   "price_lines": "Harga per m² | Total 1.000 m²",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 1000,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "SHM",
+   "zoning": "",
+   "location": {
+    "area": "Binginsari, Goa Gong",
+    "district": "Jimbaran",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Binginsari, Goa Gong, Jimbaran, Kab. Badung, Bali",
+    "maps": "https://goo.gl/maps/XF7mKPuyfvWLsgDx5"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-1000-m2-view-laut-di-goa-gong-jimbaran/1.jpg?v=11a71758",
+    "https://baliareproperty.com/img/wm/tanah-1000-m2-view-laut-di-goa-gong-jimbaran/2.jpg?v=518c09b6",
+    "https://baliareproperty.com/img/wm/tanah-1000-m2-view-laut-di-goa-gong-jimbaran/3.jpg?v=2a05be8a",
+    "https://baliareproperty.com/img/wm/tanah-1000-m2-view-laut-di-goa-gong-jimbaran/4.jpg?v=a44e4bc7",
+    "https://baliareproperty.com/img/wm/tanah-1000-m2-view-laut-di-goa-gong-jimbaran/5.jpg?v=531019aa",
+    "https://baliareproperty.com/img/wm/tanah-1000-m2-view-laut-di-goa-gong-jimbaran/6.jpg?v=f13b05c8",
+    "https://baliareproperty.com/img/wm/tanah-1000-m2-view-laut-di-goa-gong-jimbaran/7.jpg?v=8cc274d1"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "1.000 m² (10 are)"
+    ],
+    [
+     "Sertifikat",
+     "SHM"
+    ],
+    [
+     "Izin",
+     "IMB sudah ada"
+    ],
+    [
+     "View",
+     "Patung GWK, laut & bandara"
+    ],
+    [
+     "Listrik",
+     "5.600 VA"
+    ],
+    [
+     "Air",
+     "Sumur bor 130 m, 3 tandon"
+    ],
+    [
+     "Kondisi",
+     "Pondasi beton untuk bangunan bertingkat sudah ada"
+    ],
+    [
+     "Akses jalan",
+     "Aspal dari Jl. Raya Uluwatu, muat 2 mobil"
+    ],
+    [
+     "Lokasi",
+     "Binginsari, Goa Gong, Jimbaran, Kuta Selatan"
     ]
    ],
    "added": "",
