@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T10:37:29.646Z",
+ "generated": "2026-12-23T10:51:04.635Z",
  "source": "https://baliareproperty.com/",
- "count": 102,
+ "count": 103,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -1625,6 +1625,91 @@
     ]
    ],
    "added": "2026-12-23",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-330-dan-400-m2-disewakan-di-raya-uluwatu-ungasan",
+   "url": "https://baliareproperty.com/listing/tanah-330-dan-400-m2-disewakan-di-raya-uluwatu-ungasan.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-330-dan-400-m2-disewakan-di-raya-uluwatu-ungasan.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-330-dan-400-m2-disewakan-di-raya-uluwatu-ungasan.html",
+   "type": "land",
+   "offer": "rent",
+   "title": "Tanah 330 m² & 400 m² disewakan, zona pariwisata di Raya Uluwatu, Ungasan",
+   "title_en": "330 m² & 400 m² land for lease, tourism zone on Raya Uluwatu, Ungasan",
+   "description": "Dua kavling tanah SHM, 330 m² (3,3 are) dan 400 m² (4 are), disewakan di kawasan Jl. Raya Uluwatu, Ungasan, dengan zona pariwisata dan akses mudah. Bisa disewa terpisah atau sekaligus. Hadap barat, dekat lapangan padel, supermarket Pepito, SPBU, dan berbagai fasilitas komersial. Cocok untuk usaha, bangunan komersial, atau investasi.",
+   "description_en": "Two SHM plots of 330 m² (3.3 are) and 400 m² (4 are) for lease in the Jl. Raya Uluwatu area of Ungasan, with tourism zoning and easy access. Lease one or both. West-facing, close to padel courts, Pepito supermarket, a petrol station and other commercial amenities. Suitable for business premises, commercial development or investment.",
+   "price": 175200000,
+   "currency": "IDR",
+   "price_text": "Rp175,2 jt",
+   "price_label": "Sewa 7,3 are per tahun",
+   "price_lines": "Sewa per are/tahun | Kavling 3,3 are/tahun | Kavling 4 are/tahun | Sewa 7,3 are per tahun",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 330,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "SHM",
+   "zoning": "Pariwisata (ITR)",
+   "location": {
+    "area": "Raya Uluwatu",
+    "district": "Ungasan",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Raya Uluwatu, Ungasan, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/Jn82nraJVBtkFN4PA"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-330-dan-400-m2-disewakan-di-raya-uluwatu-ungasan/1.jpg?v=aabb675a",
+    "https://baliareproperty.com/img/wm/tanah-330-dan-400-m2-disewakan-di-raya-uluwatu-ungasan/2.jpg?v=be3de42a",
+    "https://baliareproperty.com/img/wm/tanah-330-dan-400-m2-disewakan-di-raya-uluwatu-ungasan/3.jpg?v=30041555",
+    "https://baliareproperty.com/img/wm/tanah-330-dan-400-m2-disewakan-di-raya-uluwatu-ungasan/4.jpg?v=6be52571",
+    "https://baliareproperty.com/img/wm/tanah-330-dan-400-m2-disewakan-di-raya-uluwatu-ungasan/5.jpg?v=11c41c66",
+    "https://baliareproperty.com/img/wm/tanah-330-dan-400-m2-disewakan-di-raya-uluwatu-ungasan/6.jpg?v=561f5843",
+    "https://baliareproperty.com/img/wm/tanah-330-dan-400-m2-disewakan-di-raya-uluwatu-ungasan/7.jpg?v=57edd494",
+    "https://baliareproperty.com/img/wm/tanah-330-dan-400-m2-disewakan-di-raya-uluwatu-ungasan/8.jpg?v=52291d87",
+    "https://baliareproperty.com/img/wm/tanah-330-dan-400-m2-disewakan-di-raya-uluwatu-ungasan/9.jpg?v=ce6f234a",
+    "https://baliareproperty.com/img/wm/tanah-330-dan-400-m2-disewakan-di-raya-uluwatu-ungasan/10.jpg?v=1cbec47a"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "330 m² & 400 m² (total 730 m²)"
+    ],
+    [
+     "Status",
+     "Leasehold (disewakan)"
+    ],
+    [
+     "Kavling",
+     "2, bisa disewa terpisah"
+    ],
+    [
+     "Sertifikat",
+     "SHM"
+    ],
+    [
+     "Zona",
+     "Pariwisata (ITR)"
+    ],
+    [
+     "Hadap",
+     "Barat"
+    ],
+    [
+     "Lokasi",
+     "Jl. Raya Uluwatu, Ungasan, Kuta Selatan"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -3352,7 +3437,7 @@
      "Binginsari, Goa Gong, Jimbaran, Kuta Selatan"
     ]
    ],
-   "added": "",
+   "added": "2026-12-23",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
