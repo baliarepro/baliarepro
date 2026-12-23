@@ -224,13 +224,13 @@
     var y = d.getUTCFullYear(), ny = d.getUTCMonth() === 11 ? y + 1 : y;
     var FEST = [
       { id: "natal-" + y, on: md >= 1224 && md <= 1226, ic: "🎄", bg: "#1f5c4d,#123F36",
-        t: { id: ["Selamat <em>Hari Natal</em> " + y, "Damai & sukacita untuk Anda dan keluarga — Bagoes & tim Bali Are Property"],
-             en: ["<em>Merry Christmas</em> " + y, "Peace & joy to you and your family — Bagoes & the Bali Are Property team"],
-             ru: ["<em>С Рождеством</em> " + y, "Мира и радости вам и вашей семье — Багус и команда Bali Are Property"] } },
+        t: { id: ["Selamat <em>Hari Natal</em> " + y, "Damai & sukacita untuk Anda dan keluarga — Bagoes & Bali Are Property"],
+             en: ["<em>Merry Christmas</em> " + y, "Peace & joy to you and your family — Bagoes & Bali Are Property"],
+             ru: ["<em>С Рождеством</em> " + y, "Мира и радости вам и вашей семье — Багус и Bali Are Property"] } },
       { id: "tahunbaru-" + ny, on: md >= 1227 || md <= 106, ic: "🎆", bg: "#2a2c4a,#141632",
-        t: { id: ["Selamat <em>Tahun Baru " + ny + "</em>", "Terima kasih atas kepercayaan Anda di " + (ny - 1) + " — Bagoes & tim Bali Are Property"],
-             en: ["<em>Happy New Year " + ny + "</em>", "Thank you for your trust in " + (ny - 1) + " — Bagoes & the Bali Are Property team"],
-             ru: ["<em>С Новым " + ny + " годом</em>", "Спасибо за доверие в " + (ny - 1) + " году — Багус и команда Bali Are Property"] } }
+        t: { id: ["Selamat <em>Tahun Baru " + ny + "</em>", "Terima kasih atas kepercayaan Anda di " + (ny - 1) + " — Bagoes & Bali Are Property"],
+             en: ["<em>Happy New Year " + ny + "</em>", "Thank you for your trust in " + (ny - 1) + " — Bagoes & Bali Are Property"],
+             ru: ["<em>С Новым " + ny + " годом</em>", "Спасибо за доверие в " + (ny - 1) + " году — Багус и Bali Are Property"] } }
     ];
     var f = FEST.filter(function (x) { return x.on; })[0]; if (!f) return;
     try { if (localStorage.getItem("bap-fest-" + f.id)) return; } catch (e) {}
