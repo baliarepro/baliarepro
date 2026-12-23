@@ -40,7 +40,7 @@ async function postText(uid, token, text, topic, options, replyTo) {
     if (!st.posted[parent]) { console.log("Menunggu posting induk tayang dulu:", parent); return; }
     replyTo = st.posted[parent].id;
   }
-  const files = poll ? [] : fs.readdirSync(path.join(ROOT, folder)).filter((f) => /\.(jpe?g|png)$/i.test(f)).sort();
+  const files = poll ? [] : fs.readdirSync(path.join(ROOT, folder)).filter((f) => /\.(jpe?g|png)$/i.test(f) && !/^story/i.test(f)).sort();
   const text = require("./threads-post.js").utm(fs.readFileSync(path.join(ROOT, folder, "caption.txt"), "utf8").trim());
   if (Buffer.byteLength(text) > 500) throw new Error("Caption > 500 byte");
   const v = Date.now().toString(36), urls = files.map((f) => BASE + folder + "/" + f + "?v=" + v);

@@ -12,6 +12,8 @@ on:
         description: "Topik Threads"
         required: false
         default: "Bali"
+  schedule:
+    - cron: "*/15 * * * *"   # cek folder ber-jadwal.txt yang sudah waktunya (GitHub bisa terlambat beberapa menit)
   push:
     branches: [main]
     paths:
@@ -19,6 +21,7 @@ on:
       - "img/posting/**/poll.json"
       - "img/posting/**/topic.txt"
       - "img/posting/**/ig-caption.txt"
+      - "img/posting/**/jadwal.txt"
       - ".github/workflows/threads-custom.yml"
 
 permissions:
@@ -50,14 +53,19 @@ jobs:
             # push: posting setiap folder img/posting/* yang belum tayang (topik dari topic.txt, default Bali)
             for d in img/posting/*/; do
               d="${d%/}"; [ -f "$d/caption.txt" ] || continue
+              node tools/ig-custom.js "$d" due || { echo "Belum waktunya: $d"; continue; }
               t="Bali"; [ -f "$d/topic.txt" ] && t="$(cat "$d/topic.txt")"
               node tools/threads-custom.js "$d" "$t" || true
             done
           fi
-      - name: Posting ke Instagram (folder dengan ig-caption.txt)
+      - name: Posting ke Instagram / Facebook / Telegram / Story (folder dengan ig-caption.txt)
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             [ -f "${{ inputs.folder }}/ig-caption.txt" ] && node tools/ig-custom.js "${{ inputs.folder }}" || true
