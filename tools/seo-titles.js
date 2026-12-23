@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-hook-1231-m2-di-jalan-pantai-balangan": {
+    id: { t: "Dijual Tanah Hook 1.231 m² di Jl. Pantai Balangan, Kuta Selatan Bali", d: "Tanah hook 1.231 m², 2 SHM (461 & 770 m²) bisa beli per SHM, jalan aspal 6 m, zona perumahan. Rp6,5 jt/m², total ±Rp8 M. Cocok villa. WhatsApp." },
+    en: { t: "1,231 m² Corner Land for Sale on Jl. Pantai Balangan, Bali", d: "Corner land 1,231 m², 2 SHM titles (461 & 770 m²) sold separately, 6 m asphalt road, residential zone. IDR 6.5M/m², total ±IDR 8B. WhatsApp." },
+    ru: { t: "Продажа углового участка 1 231 м² у пляжа Баланган, Бали", d: "Угловой участок 1 231 м², 2 SHM (461 и 770 м²), можно по отдельности, асфальт 6 м, жилая зона. 6,5 млн IDR/м², итого ±8 млрд IDR. WhatsApp." } },
   "tanah-7725-m2-dan-rumah-2-kamar-tidur-di-kelusa-ubud": {
     id: { t: "Dijual Tanah 7.725 m² + Rumah 2 KT di Kelusa, Utara Ubud Bali", d: "Lahan freehold 77,25 are view jurang, sungai & mata air, rumah 2 KT, zona kuning, bangun 40%. Rp24,05 M (US$1,3 jt). Cocok eco retreat. WhatsApp." },
     en: { t: "7,725 m² Land with 2-Bed House for Sale in Kelusa, North Ubud, Bali", d: "Freehold 77.25 are overlooking a ravine, river & springs, 2-bed house, yellow zone, 40% buildable. US$1,305,525. Ideal eco retreat. WhatsApp." },
