@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-330-dan-400-m2-disewakan-di-raya-uluwatu-ungasan": {
+    id: { t: "Disewakan Tanah 330 & 400 m² Zona Pariwisata di Raya Uluwatu, Ungasan", d: "2 kavling SHM 330 m² & 400 m² zona pariwisata, bisa sewa terpisah, hadap barat, dekat padel, Pepito & SPBU. Sewa Rp24 jt/are/tahun. WhatsApp." },
+    en: { t: "330 & 400 m² Tourism-Zone Land for Lease on Raya Uluwatu, Bali", d: "Two SHM plots of 330 m² & 400 m², tourism zone, lease separately, west-facing, near padel, Pepito & petrol station. IDR 24M/are/year. WhatsApp." },
+    ru: { t: "Аренда участков 330 и 400 м² на Райя Улувату, Унгасан, Бали", d: "Два участка SHM 330 и 400 м², туристическая зона, можно по отдельности, на запад, рядом падел, Pepito и АЗС. 24 млн IDR/аре/год. WhatsApp." } },
   "tanah-1000-m2-view-laut-di-goa-gong-jimbaran": {
     id: { t: "Dijual Tanah 1.000 m² View Laut & GWK di Goa Gong, Jimbaran Bali", d: "Tanah 1.000 m² SHM view GWK, laut & bandara, IMB + desain villa siap, pondasi beton, listrik 5.600 VA, sumur bor. Rp7,5 jt/m², total Rp7,5 M. WhatsApp." },
     en: { t: "1,000 m² Sea & GWK View Land for Sale in Goa Gong, Jimbaran, Bali", d: "1,000 m² SHM land with GWK, sea & airport views, building permit + villa design, foundations laid, 5,600 VA power, bore well. IDR 7.5B. WhatsApp." },
