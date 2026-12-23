@@ -192,7 +192,11 @@ function parseRp(t) {
         certificate: spec(c, /Sertifikat|Legalitas/i) || (/SHM/.test(status) ? "SHM" : ""), zoning: spec(c, /^Zona/i),
         location: { area: eb[0] || "", district: eb[1] || c.areaTitle.replace(/^Area\s+/i, ""), regency: kab.trim(), province: "Bali", country: "ID",
           address: [eb.join(", "), kab ? "Kab. " + kab.trim() : "", "Bali"].filter(Boolean).join(", "), maps },
-        images: photosOf(c.slug).map((p) => BASE + p), specs: c.specs, added: (meta[c.slug] || {}).added || "", price_drop: (meta[c.slug] || {}).drop ? meta[c.slug].drop.at : "",
+        images: photosOf(c.slug).map((p) => BASE + p),
+        // Foto asli TANPA watermark (permintaan pemilik 23 Des 2026: Rumah123 tidak boleh watermark; Lamudi boleh → pakai `images`)
+        images_clean: photosOf(c.slug).map((p) => { const b = path.basename(p.split("?")[0]).replace(/\.[^.]+$/, ""), d = path.join(ROOT, "img/listing", c.slug);
+          const f = fs.existsSync(d) && fs.readdirSync(d).find((n) => n.replace(/\.[^.]+$/, "") === b); return f ? BASE + "img/listing/" + c.slug + "/" + f : null; }).filter(Boolean),
+        specs: c.specs, added: (meta[c.slug] || {}).added || "", price_drop: (meta[c.slug] || {}).drop ? meta[c.slug].drop.at : "",
         agent: { name: "Bagoes – Bali Are Property", phone: "+62812868080", whatsapp: "https://wa.me/62812868080", email: "", office: "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237" } };
     });
     const gen = new Date().toISOString();
@@ -205,6 +209,7 @@ function parseRp(t) {
       `${tag("land_m2", x.land_m2)}${tag("building_m2", x.building_m2)}${tag("bedrooms", x.bedrooms)}${tag("bathrooms", x.bathrooms)}${tag("certificate", x.certificate)}${tag("zoning", x.zoning)}` +
       `<location>${tag("area", x.location.area)}${tag("district", x.location.district)}${tag("regency", x.location.regency)}${tag("province", "Bali")}${tag("country", "ID")}${tag("address", x.location.address)}${tag("maps", x.location.maps)}</location>` +
       `<images>${x.images.map((u) => `<image>${xe(u)}</image>`).join("")}</images>` +
+      `<images_clean>${x.images_clean.map((u) => `<image>${xe(u)}</image>`).join("")}</images_clean>` +
       `<specs>${x.specs.map(([n, v]) => `<spec name="${xe(n)}">${xe(v)}</spec>`).join("")}</specs>${tag("added", x.added)}${tag("price_drop", x.price_drop)}` +
       `<agent>${tag("name", x.agent.name)}${tag("phone", x.agent.phone)}${tag("whatsapp", x.agent.whatsapp)}${tag("office", x.agent.office)}</agent></listing>`).join("\n") + "\n</listings>\n";
     fs.writeFileSync(path.join(ROOT, "feed.xml"), xml);
