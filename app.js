@@ -215,4 +215,36 @@
   });
   window.addEventListener("appinstalled", function () { var b = document.getElementById("bap-install"); if (b) b.remove(); });
 
+
+  // Banner ucapan hari raya di beranda (permintaan pemilik 24 Des 2026): tanggal WITA, bisa ditutup (localStorage per ucapan).
+  // Natal 24–26 Des, Tahun Baru 27 Des–6 Jan. Tambah ucapan lain: tambah entri di FEST.
+  (function () {
+    var hero = document.querySelector(".hero"); if (!hero) return;
+    var L = (document.documentElement.lang || "id").slice(0, 2), d = new Date(Date.now() + 8 * 36e5), md = (d.getUTCMonth() + 1) * 100 + d.getUTCDate();
+    var y = d.getUTCFullYear(), ny = d.getUTCMonth() === 11 ? y + 1 : y;
+    var FEST = [
+      { id: "natal-" + y, on: md >= 1224 && md <= 1226, ic: "🎄", bg: "#1f5c4d,#123F36",
+        t: { id: ["Selamat <em>Hari Natal</em> " + y, "Damai & sukacita untuk Anda dan keluarga — Bagoes & tim Bali Are Property"],
+             en: ["<em>Merry Christmas</em> " + y, "Peace & joy to you and your family — Bagoes & the Bali Are Property team"],
+             ru: ["<em>С Рождеством</em> " + y, "Мира и радости вам и вашей семье — Багус и команда Bali Are Property"] } },
+      { id: "tahunbaru-" + ny, on: md >= 1227 || md <= 106, ic: "🎆", bg: "#2a2c4a,#141632",
+        t: { id: ["Selamat <em>Tahun Baru " + ny + "</em>", "Terima kasih atas kepercayaan Anda di " + (ny - 1) + " — Bagoes & tim Bali Are Property"],
+             en: ["<em>Happy New Year " + ny + "</em>", "Thank you for your trust in " + (ny - 1) + " — Bagoes & the Bali Are Property team"],
+             ru: ["<em>С Новым " + ny + " годом</em>", "Спасибо за доверие в " + (ny - 1) + " году — Багус и команда Bali Are Property"] } }
+    ];
+    var f = FEST.filter(function (x) { return x.on; })[0]; if (!f) return;
+    try { if (localStorage.getItem("bap-fest-" + f.id)) return; } catch (e) {}
+    var t = f.t[L] || f.t.id, st = document.createElement("style");
+    st.textContent = "#bap-fest{position:relative;z-index:5;margin:12px auto 0;max-width:720px;padding:0 16px}" +
+      "#bap-fest .in{position:relative;display:flex;align-items:center;gap:14px;padding:16px 48px 16px 16px;border-radius:20px;color:#F6F2EA;background:radial-gradient(420px 200px at 20% 0," + f.bg + ");border:1px solid rgba(217,164,65,.45);box-shadow:0 10px 30px rgba(0,0,0,.3)}" +
+      "#bap-fest .ic{flex:none;width:52px;height:52px;border-radius:14px;background:rgba(217,164,65,.15);display:flex;align-items:center;justify-content:center;font-size:30px}" +
+      "#bap-fest b{display:block;font-size:18px;letter-spacing:-.01em}#bap-fest b em{font-style:normal;color:#D9A441}#bap-fest span{display:block;font-size:13.5px;opacity:.82;margin-top:3px;line-height:1.35}" +
+      "#bap-fest button{position:absolute;top:10px;right:12px;width:30px;height:30px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:17px;cursor:pointer}@media print{#bap-fest{display:none}}";
+    document.head.appendChild(st);
+    var el = document.createElement("div"); el.id = "bap-fest"; el.setAttribute("data-noi18n", "");
+    el.innerHTML = '<div class="in"><div class="ic" aria-hidden="true">' + f.ic + '</div><div><b>' + t[0] + '</b><span>' + t[1] + '</span></div><button type="button" aria-label="Tutup">×</button></div>';
+    el.querySelector("button").onclick = function () { el.remove(); try { localStorage.setItem("bap-fest-" + f.id, "1"); } catch (e) {} };
+    hero.parentNode.insertBefore(el, hero);
+  })();
+
 })();
