@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-1000-m2-view-laut-di-goa-gong-jimbaran": {
+    id: { t: "Dijual Tanah 1.000 m² View Laut & GWK di Goa Gong, Jimbaran Bali", d: "Tanah 1.000 m² SHM view GWK, laut & bandara, IMB + desain villa siap, pondasi beton, listrik 5.600 VA, sumur bor. Rp7,5 jt/m², total Rp7,5 M. WhatsApp." },
+    en: { t: "1,000 m² Sea & GWK View Land for Sale in Goa Gong, Jimbaran, Bali", d: "1,000 m² SHM land with GWK, sea & airport views, building permit + villa design, foundations laid, 5,600 VA power, bore well. IDR 7.5B. WhatsApp." },
+    ru: { t: "Продажа участка 1 000 м² с видом на море и GWK в Джимбаране", d: "Участок 1 000 м² SHM с видом на GWK, море и аэропорт, есть IMB и проект виллы, фундамент, 5 600 ВА, скважина. 7,5 млн IDR/м², итого 7,5 млрд. WhatsApp." } },
   "tanah-169-m2-di-taman-griya-jimbaran": {
     id: { t: "Dijual Tanah 169 m² di Taman Griya, Jimbaran, Kuta Selatan Bali", d: "Tanah 169 m² (9 × 19 m) datar di perumahan Taman Griya, zona perumahan, jalan aspal 5 m. Rp9 jt/m², total Rp1,521 M. Cocok rumah atau kos. WhatsApp." },
     en: { t: "169 m² Land for Sale in Taman Griya, Jimbaran, Bali", d: "Flat 169 m² plot (9 × 19 m) in the Taman Griya estate, residential zone, 5 m asphalt road. IDR 9M/m², total IDR 1.521B. For a home or kos. WhatsApp." },
