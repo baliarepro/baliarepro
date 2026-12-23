@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T23:33:37.040Z",
+ "generated": "2026-12-23T23:49:23.968Z",
  "source": "https://baliareproperty.com/",
- "count": 104,
+ "count": 105,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -2410,7 +2410,7 @@
      "Jl. Gapura Vista, Kutuh, Kuta Selatan"
     ]
    ],
-   "added": "",
+   "added": "2026-12-24",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -3794,6 +3794,103 @@
     ]
    ],
    "added": "2026-12-23",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-150-m2-di-jalan-poh-gading-jimbaran",
+   "url": "https://baliareproperty.com/listing/tanah-150-m2-di-jalan-poh-gading-jimbaran.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-150-m2-di-jalan-poh-gading-jimbaran.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-150-m2-di-jalan-poh-gading-jimbaran.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 150 m² per kavling (sisa 2 kavling) di Jl. Poh Gading, Jimbaran dekat kampus Unud",
+   "title_en": "150 m² land per plot (2 plots left) on Jl. Poh Gading, Jimbaran near Udayana University",
+   "description": "Tanah plot kecil di Jimbaran bawah, tersisa 2 kavling masing-masing 150 m² (8 × 19 m). SHM siap balik nama, zona kuning, lahan datar hadap selatan, jaringan PLN dan PDAM tinggal sambung, akses jalan 6 m. Hanya 3 menit ke kampus Unud, RS Bali Jimbaran, serta KFC, McD, dan Mie Gacoan. Cocok untuk kos-kosan atau rumah tinggal.",
+   "description_en": "Small plots in lower Jimbaran, 2 plots left of 150 m² each (8 × 19 m). SHM ready for transfer, yellow zone, flat and south-facing, PLN electricity and PDAM water ready to connect, 6 m road access. Just 3 minutes to Udayana University campus, Bali Jimbaran Hospital, KFC, McDonald's and Mie Gacoan. Ideal for a boarding house (kos) or family home.",
+   "price": 1162500000,
+   "currency": "IDR",
+   "price_text": "Rp1,1625 Miliar",
+   "price_label": "Per kavling 150 m² (nego)",
+   "price_lines": "Harga per are (nego) | Setara per m² | Per kavling 150 m² (nego)",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 150,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "SHM, siap balik nama",
+   "zoning": "Kuning (perumahan)",
+   "location": {
+    "area": "Jl. Poh Gading",
+    "district": "Jimbaran",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Jl. Poh Gading, Jimbaran, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/5fUiRHGaAM7XUmzJ9"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-150-m2-di-jalan-poh-gading-jimbaran/1.jpg?v=7c326ecc",
+    "https://baliareproperty.com/img/wm/tanah-150-m2-di-jalan-poh-gading-jimbaran/2.jpg?v=63f189ee",
+    "https://baliareproperty.com/img/wm/tanah-150-m2-di-jalan-poh-gading-jimbaran/3.jpg?v=cbff1a36",
+    "https://baliareproperty.com/img/wm/tanah-150-m2-di-jalan-poh-gading-jimbaran/4.jpg?v=86111d1c",
+    "https://baliareproperty.com/img/wm/tanah-150-m2-di-jalan-poh-gading-jimbaran/5.jpg?v=d3749aaa",
+    "https://baliareproperty.com/img/wm/tanah-150-m2-di-jalan-poh-gading-jimbaran/6.jpg?v=36a00811"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/tanah-150-m2-di-jalan-poh-gading-jimbaran/1.jpg",
+    "https://baliareproperty.com/img/listing/tanah-150-m2-di-jalan-poh-gading-jimbaran/2.jpg",
+    "https://baliareproperty.com/img/listing/tanah-150-m2-di-jalan-poh-gading-jimbaran/3.jpg",
+    "https://baliareproperty.com/img/listing/tanah-150-m2-di-jalan-poh-gading-jimbaran/4.jpg",
+    "https://baliareproperty.com/img/listing/tanah-150-m2-di-jalan-poh-gading-jimbaran/5.jpg",
+    "https://baliareproperty.com/img/listing/tanah-150-m2-di-jalan-poh-gading-jimbaran/6.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "150 m² per kavling (sisa 2 kavling)"
+    ],
+    [
+     "Dimensi",
+     "8 × 19 m"
+    ],
+    [
+     "Sertifikat",
+     "SHM, siap balik nama"
+    ],
+    [
+     "Zona",
+     "Kuning (perumahan)"
+    ],
+    [
+     "Kontur",
+     "Datar"
+    ],
+    [
+     "Hadap",
+     "Selatan"
+    ],
+    [
+     "Utilitas",
+     "PLN & PDAM tinggal sambung"
+    ],
+    [
+     "Akses jalan",
+     "Lebar 6 m"
+    ],
+    [
+     "Lokasi",
+     "Jl. Poh Gading, Jimbaran, Kuta Selatan"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
