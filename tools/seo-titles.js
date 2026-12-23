@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-169-m2-di-taman-griya-jimbaran": {
+    id: { t: "Dijual Tanah 169 m² di Taman Griya, Jimbaran, Kuta Selatan Bali", d: "Tanah 169 m² (9 × 19 m) datar di perumahan Taman Griya, zona perumahan, jalan aspal 5 m. Rp9 jt/m², total Rp1,521 M. Cocok rumah atau kos. WhatsApp." },
+    en: { t: "169 m² Land for Sale in Taman Griya, Jimbaran, Bali", d: "Flat 169 m² plot (9 × 19 m) in the Taman Griya estate, residential zone, 5 m asphalt road. IDR 9M/m², total IDR 1.521B. For a home or kos. WhatsApp." },
+    ru: { t: "Продажа участка 169 м² в Таман Грия, Джимбаран, Бали", d: "Ровный участок 169 м² (9 × 19 м) в районе Таман Грия, жилая зона, асфальт 5 м. 9 млн IDR/м², итого 1,521 млрд IDR. Под дом или кос. WhatsApp." } },
   "tanah-360-dan-460-m2-di-korji-teras-ungasan": {
     id: { t: "Dijual Tanah 360 & 460 m² di Kompleks Korji Teras, Ungasan Bali", d: "2 kavling SHM 360 m² & 460 m², bisa beli terpisah, kompleks one gate, zona perumahan, jalan 6 m, dekat Pandawa & Melasti. Rp6 jt/m². WhatsApp." },
     en: { t: "360 & 460 m² Land for Sale in Korji Teras Complex, Ungasan, Bali", d: "Two SHM plots of 360 m² & 460 m², sold separately, one-gate complex, residential zone, 6 m road, near Pandawa & Melasti. IDR 6M/m². WhatsApp." },
