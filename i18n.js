@@ -140,6 +140,7 @@
     ["Sebelah proyek hotel", "Next to a hotel project", "Рядом с проектом отеля"],
     ["Status", "Status", "Статус"],
     ["Terjual", "Sold", "Продано"],
+    ["Lihat rekam jejak properti yang sudah kami jual.", "See our track record of properties we have sold.", "Посмотрите объекты, которые мы уже продали."],
     ["Transaksi", "Deal", "Сделка"],
     ["Jual atau sewa", "Sale or lease", "Продажа или аренда"],
     ["Jual / Sewa", "Sale / Lease", "Продажа / аренда"],
