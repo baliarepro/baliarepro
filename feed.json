@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T23:49:23.968Z",
+ "generated": "2026-12-24T03:21:44.937Z",
  "source": "https://baliareproperty.com/",
- "count": 105,
+ "count": 106,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -3890,7 +3890,7 @@
      "Jl. Poh Gading, Jimbaran, Kuta Selatan"
     ]
    ],
-   "added": "",
+   "added": "2026-12-24",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -8449,6 +8449,115 @@
     ]
    ],
    "added": "2026-12-04",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "villa-3-kamar-tidur-modern-di-berawa-canggu",
+   "url": "https://baliareproperty.com/listing/villa-3-kamar-tidur-modern-di-berawa-canggu.html",
+   "url_en": "https://baliareproperty.com/en/listing/villa-3-kamar-tidur-modern-di-berawa-canggu.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/villa-3-kamar-tidur-modern-di-berawa-canggu.html",
+   "type": "villa",
+   "offer": "sale",
+   "title": "Villa modern mewah 3 kamar tidur dengan private pool di Berawa, Canggu (baru selesai)",
+   "title_en": "Luxury modern 3-bedroom villa with private pool in Berawa, Canggu (newly completed)",
+   "description": "Villa modern 2 lantai yang baru selesai dibangun (Desember 2026) di Berawa, Canggu, dengan nuansa warna alami, finishing kayu, dan interior kontemporer yang hangat. Tanah 200 m², bangunan 370 m², 3 kamar tidur ensuite dengan lemari built-in, kolam renang pribadi 4 × 7 m, dapur modern, full furnished, kamar ART, dan ruang laundry. Pintu dan jendela UPVC kaca ganda, lahan ±160 cm lebih tinggi dari jalan. ±1,5 km ke pantai. Cocok untuk hunian pribadi, rumah liburan, atau villa sewa.",
+   "description_en": "Newly completed (December 2026) two-storey modern villa in Berawa, Canggu, with earthy tones, natural wood finishes and warm contemporary interiors. Land 200 m², building 370 m², 3 ensuite bedrooms with built-in wardrobes, 4 × 7 m private pool, modern kitchen, fully furnished, maid's quarter and laundry room. Double-glazed UPVC doors and windows, land raised ±160 cm above the road. ±1.5 km to the beach. Ideal as a private residence, holiday home or rental villa.",
+   "price": 7800000000,
+   "currency": "IDR",
+   "price_text": "Rp7,8 Miliar",
+   "price_label": "Harga freehold (SHM, nego)",
+   "price_lines": "Harga freehold (SHM, nego) | Leasehold 25 tahun",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 200,
+   "building_m2": 370,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "certificate": "SHM (freehold)",
+   "zoning": "",
+   "location": {
+    "area": "Berawa",
+    "district": "Canggu",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Berawa, Canggu, Kab. Badung, Bali",
+    "maps": ""
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-modern-di-berawa-canggu/1.jpg?v=b16bf62a",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-modern-di-berawa-canggu/2.jpg?v=75579b9e",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-modern-di-berawa-canggu/3.jpg?v=7f735428",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-modern-di-berawa-canggu/4.jpg?v=f3a4d750",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-modern-di-berawa-canggu/5.jpg?v=7d0eace5",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-modern-di-berawa-canggu/6.jpg?v=51fc5854",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-modern-di-berawa-canggu/7.jpg?v=0656ccfb",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-modern-di-berawa-canggu/8.jpg?v=450eda07",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-modern-di-berawa-canggu/9.jpg?v=5f09296a",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-modern-di-berawa-canggu/10.jpg?v=551e645d"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-modern-di-berawa-canggu/1.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-modern-di-berawa-canggu/2.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-modern-di-berawa-canggu/3.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-modern-di-berawa-canggu/4.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-modern-di-berawa-canggu/5.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-modern-di-berawa-canggu/6.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-modern-di-berawa-canggu/7.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-modern-di-berawa-canggu/8.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-modern-di-berawa-canggu/9.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-modern-di-berawa-canggu/10.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "200 m² (2 are)"
+    ],
+    [
+     "Luas bangunan",
+     "370 m²"
+    ],
+    [
+     "Kamar tidur",
+     "3 (ensuite)"
+    ],
+    [
+     "Kamar mandi",
+     "3 + 1 toilet tamu"
+    ],
+    [
+     "Kolam renang",
+     "Private pool 4 × 7 m"
+    ],
+    [
+     "Furnitur",
+     "Full furnished"
+    ],
+    [
+     "Listrik",
+     "7.700 watt"
+    ],
+    [
+     "Sertifikat",
+     "SHM (freehold)"
+    ],
+    [
+     "Selesai dibangun",
+     "18 Desember 2026"
+    ],
+    [
+     "Lokasi",
+     "Diberikan saat survei"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
