@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "villa-3-kamar-tidur-modern-di-berawa-canggu": {
+    id: { t: "Dijual Villa Modern 3 Kamar Tidur di Berawa, Canggu Bali", d: "Villa baru selesai, tanah 200 m², bangunan 370 m², 3 KT ensuite, private pool 4×7 m, full furnished, SHM. Rp7,8 M nego, ±1,5 km ke pantai. WhatsApp." },
+    en: { t: "Modern 3-Bedroom Villa for Sale in Berawa, Canggu, Bali", d: "Newly completed villa, land 200 m², building 370 m², 3 ensuite bedrooms, 4×7 m private pool, fully furnished, freehold. IDR 7.8B negotiable. WhatsApp." },
+    ru: { t: "Продажа современной виллы с 3 спальнями в Берава, Чангу, Бали", d: "Новая вилла: участок 200 м², дом 370 м², 3 спальни с ванными, бассейн 4×7 м, мебель, фрихолд SHM. 7,8 млрд IDR, торг, 1,5 км до пляжа. WhatsApp." } },
   "tanah-150-m2-di-jalan-poh-gading-jimbaran": {
     id: { t: "Dijual Tanah 150 m² di Jl. Poh Gading, Jimbaran Dekat Kampus Unud", d: "Sisa 2 kavling 150 m² (8 × 19 m), SHM siap balik nama, zona kuning, jalan 6 m, 3 menit ke Unud. Rp775 jt/are nego, ±Rp1,16 M per kavling. WhatsApp." },
     en: { t: "150 m² Land Plots for Sale near Udayana University, Jimbaran, Bali", d: "2 plots left of 150 m² (8 × 19 m), SHM, yellow zone, 6 m road, 3 min to Udayana campus. IDR 775M/are negotiable, ±IDR 1.16B per plot. WhatsApp." },
