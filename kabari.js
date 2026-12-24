@@ -45,7 +45,7 @@
     '<select data-n="b" aria-label="' + T.budget + '"><option value="">' + T.budget + "</option>" + opt(T.b, "") + "</select>" +
     '<input data-n="n" placeholder="' + T.name + '" aria-label="' + T.name + '"></div>' +
     '<button type="button">' + T.send + "</button>" +
-    '<p style="font-size:14px">' + T.follow + ' <a href="https://whatsapp.com/channel/0029VbD8IGrEgGfNYeVYfD3J" target="_blank" rel="noopener">WhatsApp Channel</a> · <a href="https://t.me/baliareproperty" target="_blank" rel="noopener">Telegram</a></p>';
+    '<p style="font-size:14px">' + T.follow + ' <a href="https://t.me/baliareproperty" target="_blank" rel="noopener">Telegram</a> · <a href="https://www.threads.com/@bali.are" target="_blank" rel="noopener">Threads</a></p>';
   nb.querySelector("button").addEventListener("click", function () {
     var g = function (k) { return nb.querySelector('[data-n="' + k + '"]').value.trim(); };
     var h1 = document.querySelector("article.card h1");
