@@ -427,9 +427,15 @@
  },
  "tanah-ocean-view-456-m2-new-kuta-golf": {
   "added": "2026-11-24",
-  "price": 7752000000,
-  "text": "Rp7,752 Miliar",
-  "st": "live"
+  "price": 6840000000,
+  "text": "Rp6,84 Miliar",
+  "st": "live",
+  "drop": {
+   "from": "Rp7,752 Miliar",
+   "to": "Rp6,84 Miliar",
+   "at": "2026-12-24",
+   "ts": "2026-12-24T05:07:16.009Z"
+  }
  },
  "tanah-1310-m2-jalan-utama-dharmawangsa-nusa-dua": {
   "added": "2026-11-27",
