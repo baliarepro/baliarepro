@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "rumah-4-kamar-tidur-dan-villa-di-padonan-canggu": {
+    id: { t: "Dijual Rumah 4 KT + Villa Pinggir Jalan di Padonan, Canggu Bali", d: "Tanah 520 m², rumah 4 KT + villa private pool (disewa), jalan aspal 7 m, zona kuning. Harga turun Rp7,5 M jadi Rp5,3 M net, setara harga tanah. WhatsApp." },
+    en: { t: "4-Bed House + Villa for Sale on Main Road in Padonan, Canggu", d: "Land 520 m², 4-bed house + private pool villa (rented), 7 m asphalt road, yellow zone. Reduced from IDR 7.5B to IDR 5.3B net — land value. WhatsApp." },
+    ru: { t: "Продажа дома с 4 спальнями + виллы у дороги в Падонане, Чангу", d: "Участок 520 м², дом на 4 спальни + вилла с бассейном (сдана), дорога 7 м, жёлтая зона. Цена снижена с 7,5 до 5,3 млрд IDR нетто. WhatsApp." } },
   "villa-3-kamar-tidur-modern-di-berawa-canggu": {
     id: { t: "Dijual Villa Modern 3 Kamar Tidur di Berawa, Canggu Bali", d: "Villa baru selesai, tanah 200 m², bangunan 370 m², 3 KT ensuite, private pool 4×7 m, full furnished, SHM. Rp7,8 M nego, ±1,5 km ke pantai. WhatsApp." },
     en: { t: "Modern 3-Bedroom Villa for Sale in Berawa, Canggu, Bali", d: "Newly completed villa, land 200 m², building 370 m², 3 ensuite bedrooms, 4×7 m private pool, fully furnished, freehold. IDR 7.8B negotiable. WhatsApp." },
