@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-24T16:01:12.013Z",
+ "generated": "2026-12-25T02:32:51.428Z",
  "source": "https://baliareproperty.com/",
- "count": 106,
+ "count": 107,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -9996,6 +9996,115 @@
    ],
    "added": "2026-11-04",
    "price_drop": "2026-11-23",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "rumah-4-kamar-tidur-dan-villa-di-padonan-canggu",
+   "url": "https://baliareproperty.com/listing/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu.html",
+   "url_en": "https://baliareproperty.com/en/listing/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu.html",
+   "type": "house",
+   "offer": "sale",
+   "title": "Rumah 4 kamar tidur + villa dengan private pool di pinggir jalan Padonan, Canggu (harga turun)",
+   "title_en": "4-bedroom house + villa with private pool on the main road in Padonan, Canggu (price reduced)",
+   "description": "Properti di pinggir jalan aspal 7 m di Padonan, dekat Canggu, dijual di bawah harga pasar: dihitung dari nilai tanahnya saja, bangunan sudah termasuk. Tanah 520 m², bangunan ±295 m², terdiri dari rumah utama 4 kamar tidur dan 4 kamar mandi dengan ruang tamu, garasi, dan halaman luas, plus villa terpisah di belakang dengan kolam renang pribadi. Villa saat ini masih disewa, sisa kontrak lebih dari 2 tahun. Zona kuning, siap huni. Cocok untuk apartemen, guest house, showroom, kafe, atau usaha komersial.",
+   "description_en": "Roadside property on a 7 m asphalt road in Padonan, near Canggu, offered below market price: priced on land value alone, buildings included. Land 520 m², building ±295 m², comprising a 4-bedroom, 4-bathroom main house with living room, garage and spacious yard, plus a separate villa at the back with a private pool. The villa is currently rented with more than 2 years left on the lease. Yellow zone, ready to occupy. Suitable for apartments, a guest house, showroom, cafe or commercial business.",
+   "price": 5300000000,
+   "currency": "IDR",
+   "price_text": "Rp5,3 Miliar",
+   "price_label": "Harga sekarang (net, tidak nego)",
+   "price_lines": "Harga sekarang (net, tidak nego) | Setara per m² tanah",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 520,
+   "building_m2": 295,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "certificate": "",
+   "zoning": "Kuning",
+   "location": {
+    "area": "Padonan",
+    "district": "Canggu",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Padonan, Canggu, Kab. Badung, Bali",
+    "maps": ""
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/1.jpg?v=57808f49",
+    "https://baliareproperty.com/img/wm/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/2.jpg?v=3b87c575",
+    "https://baliareproperty.com/img/wm/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/3.jpg?v=ff6a8d6f",
+    "https://baliareproperty.com/img/wm/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/4.jpg?v=59d5a200",
+    "https://baliareproperty.com/img/wm/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/5.jpg?v=d613a81f",
+    "https://baliareproperty.com/img/wm/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/6.jpg?v=575c4bab",
+    "https://baliareproperty.com/img/wm/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/7.jpg?v=4adfb74f",
+    "https://baliareproperty.com/img/wm/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/8.jpg?v=c7baf70b",
+    "https://baliareproperty.com/img/wm/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/9.jpg?v=8acc900e",
+    "https://baliareproperty.com/img/wm/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/10.jpg?v=ff402e10"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/1.jpg",
+    "https://baliareproperty.com/img/listing/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/2.jpg",
+    "https://baliareproperty.com/img/listing/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/3.jpg",
+    "https://baliareproperty.com/img/listing/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/4.jpg",
+    "https://baliareproperty.com/img/listing/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/5.jpg",
+    "https://baliareproperty.com/img/listing/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/6.jpg",
+    "https://baliareproperty.com/img/listing/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/7.jpg",
+    "https://baliareproperty.com/img/listing/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/8.jpg",
+    "https://baliareproperty.com/img/listing/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/9.jpg",
+    "https://baliareproperty.com/img/listing/rumah-4-kamar-tidur-dan-villa-di-padonan-canggu/10.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "520 m² (5,2 are)"
+    ],
+    [
+     "Luas bangunan",
+     "±295 m²"
+    ],
+    [
+     "Kamar tidur",
+     "4 (rumah utama) + villa"
+    ],
+    [
+     "Kamar mandi",
+     "4 (rumah utama)"
+    ],
+    [
+     "Kolam renang",
+     "Private pool (villa)"
+    ],
+    [
+     "Fasilitas",
+     "Ruang tamu, garasi, halaman luas"
+    ],
+    [
+     "Zona",
+     "Kuning"
+    ],
+    [
+     "Akses jalan",
+     "Pinggir jalan aspal 7 m"
+    ],
+    [
+     "Status sewa",
+     "Villa disewa, sisa kontrak >2 tahun"
+    ],
+    [
+     "Lokasi",
+     "Diberikan saat survei"
+    ]
+   ],
+   "added": "",
+   "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
     "phone": "+62812868080",
