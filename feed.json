@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-25T02:32:51.428Z",
+ "generated": "2026-12-26T05:01:00.401Z",
  "source": "https://baliareproperty.com/",
- "count": 107,
+ "count": 108,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -3990,6 +3990,91 @@
     ]
    ],
    "added": "2026-12-23",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-270-m2-di-gita-kencana-jimbaran",
+   "url": "https://baliareproperty.com/listing/tanah-270-m2-di-gita-kencana-jimbaran.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-270-m2-di-gita-kencana-jimbaran.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-270-m2-di-gita-kencana-jimbaran.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 270 m² zona akomodasi wisata di kompleks Gita Kencana, Jimbaran (potensi view laut)",
+   "title_en": "270 m² tourism-accommodation zone land in the Gita Kencana complex, Jimbaran (potential sea view)",
+   "description": "Tanah 270 m² (16 × 17 m) di kawasan elite kompleks Gita Kencana, Jl. Karang Mas, Jimbaran, dengan potensi view laut dari lantai 2. Zona akomodasi wisata, akses jalan paving 6 m, di lingkungan villa elite pribadi maupun komersial. Dekat Pantai Muaya dan kuliner ikan bakar Jimbaran, diapit hotel bintang lima AYANA dan Four Seasons. Cocok untuk villa atau investasi.",
+   "description_en": "270 m² plot (16 × 17 m) in the upscale Gita Kencana complex on Jl. Karang Mas, Jimbaran, with potential sea views from the second floor. Tourism-accommodation zone, 6 m paved road, surrounded by luxury private and rental villas. Close to Muaya Beach and Jimbaran's grilled-seafood restaurants, between the five-star AYANA and Four Seasons. Ideal for a villa or investment.",
+   "price": 3240000000,
+   "currency": "IDR",
+   "price_text": "Rp3,24 Miliar",
+   "price_label": "Total 270 m²",
+   "price_lines": "Harga per m² | Total 270 m²",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 270,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "",
+   "zoning": "Akomodasi wisata",
+   "location": {
+    "area": "Jl. Karang Mas, Gita Kencana",
+    "district": "Jimbaran",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Jl. Karang Mas, Gita Kencana, Jimbaran, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/6cXAUwFYr9tVaG2H7"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-270-m2-di-gita-kencana-jimbaran/1.jpg?v=e6d931d2",
+    "https://baliareproperty.com/img/wm/tanah-270-m2-di-gita-kencana-jimbaran/2.jpg?v=1cfe2e39",
+    "https://baliareproperty.com/img/wm/tanah-270-m2-di-gita-kencana-jimbaran/3.jpg?v=c6475941",
+    "https://baliareproperty.com/img/wm/tanah-270-m2-di-gita-kencana-jimbaran/4.jpg?v=3e8b5abd",
+    "https://baliareproperty.com/img/wm/tanah-270-m2-di-gita-kencana-jimbaran/5.jpg?v=df50fbc0",
+    "https://baliareproperty.com/img/wm/tanah-270-m2-di-gita-kencana-jimbaran/6.jpg?v=0b3d12c7"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/tanah-270-m2-di-gita-kencana-jimbaran/1.jpg",
+    "https://baliareproperty.com/img/listing/tanah-270-m2-di-gita-kencana-jimbaran/2.jpg",
+    "https://baliareproperty.com/img/listing/tanah-270-m2-di-gita-kencana-jimbaran/3.jpg",
+    "https://baliareproperty.com/img/listing/tanah-270-m2-di-gita-kencana-jimbaran/4.jpg",
+    "https://baliareproperty.com/img/listing/tanah-270-m2-di-gita-kencana-jimbaran/5.jpg",
+    "https://baliareproperty.com/img/listing/tanah-270-m2-di-gita-kencana-jimbaran/6.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "270 m² (2,7 are)"
+    ],
+    [
+     "Dimensi",
+     "16 × 17 m"
+    ],
+    [
+     "Zona",
+     "Akomodasi wisata"
+    ],
+    [
+     "Akses jalan",
+     "Paving, lebar 6 m"
+    ],
+    [
+     "View",
+     "Potensi view laut dari lantai 2"
+    ],
+    [
+     "Lokasi",
+     "Jl. Karang Mas, Gita Kencana, Jimbaran, Kuta Selatan"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -10103,7 +10188,7 @@
      "Diberikan saat survei"
     ]
    ],
-   "added": "",
+   "added": "2026-12-25",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
