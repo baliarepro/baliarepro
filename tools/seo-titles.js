@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-270-m2-di-gita-kencana-jimbaran": {
+    id: { t: "Dijual Tanah 270 m² di Gita Kencana, Jimbaran Bali (Potensi View Laut)", d: "Tanah 270 m² (16 × 17 m) zona akomodasi wisata di kompleks elite Gita Kencana, jalan paving 6 m, dekat AYANA & Four Seasons. Rp12 jt/m², total Rp3,24 M. WhatsApp." },
+    en: { t: "270 m² Sea-View-Potential Land for Sale in Gita Kencana, Jimbaran", d: "270 m² plot (16 × 17 m), tourism zone, upscale Gita Kencana complex, 6 m paved road, near AYANA & Four Seasons. IDR 12M/m², total IDR 3.24B. WhatsApp." },
+    ru: { t: "Продажа участка 270 м² в Гита Кенчана, Джимбаран, Бали", d: "Участок 270 м² (16 × 17 м), туристическая зона, элитный комплекс, дорога 6 м, рядом AYANA и Four Seasons, вид на море. 12 млн IDR/м², итого 3,24 млрд. WhatsApp." } },
   "rumah-4-kamar-tidur-dan-villa-di-padonan-canggu": {
     id: { t: "Dijual Rumah 4 KT + Villa Pinggir Jalan di Padonan, Canggu Bali", d: "Tanah 520 m², rumah 4 KT + villa private pool (disewa), jalan aspal 7 m, zona kuning. Harga turun Rp7,5 M jadi Rp5,3 M net, setara harga tanah. WhatsApp." },
     en: { t: "4-Bed House + Villa for Sale on Main Road in Padonan, Canggu", d: "Land 520 m², 4-bed house + private pool villa (rented), 7 m asphalt road, yellow zone. Reduced from IDR 7.5B to IDR 5.3B net — land value. WhatsApp." },
