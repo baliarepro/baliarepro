@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T05:01:00.401Z",
+ "generated": "2026-12-26T06:19:34.282Z",
  "source": "https://baliareproperty.com/",
  "count": 108,
  "listings": [
@@ -742,11 +742,11 @@
    "title_en": "300 m² corner plot on Jalan Tulip",
    "description": "Posisi hook memberi keleluasaan untuk desain bangunan, akses, sirkulasi, dan area parkir. Berada di lingkungan villa kawasan Ungasan yang terus berkembang.",
    "description_en": "The corner position gives flexibility for building design, access, circulation and parking. Located among villas in fast-growing Ungasan.",
-   "price": 1650000000,
+   "price": 1395000000,
    "currency": "IDR",
-   "price_text": "Rp1,65 Miliar",
-   "price_label": "Total 300 m²",
-   "price_lines": "Harga per m² | Total 300 m²",
+   "price_text": "Rp1,395 Miliar",
+   "price_label": "Total 300 m² (net)",
+   "price_lines": "Harga per are (net) | Setara per m² | Total 300 m² (net)",
    "price_usd": null,
    "lease_years": null,
    "land_m2": 300,
@@ -4074,7 +4074,7 @@
      "Jl. Karang Mas, Gita Kencana, Jimbaran, Kuta Selatan"
     ]
    ],
-   "added": "",
+   "added": "2026-12-26",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
