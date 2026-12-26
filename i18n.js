@@ -1576,6 +1576,12 @@
     ["Kawasan elite kompleks Gita Kencana, lingkungan villa mewah", "Upscale Gita Kencana complex among luxury villas", "Элитный комплекс Гита Кенчана среди люксовых вилл"],
     ["Zona akomodasi wisata, cocok untuk villa sewa", "Tourism-accommodation zone, suited to rental villas", "Зона туристического размещения — под арендные виллы"],
     ["Diapit AYANA dan Four Seasons, dekat Pantai Muaya dan ikan bakar Jimbaran", "Between AYANA and Four Seasons, near Muaya Beach and Jimbaran seafood", "Между AYANA и Four Seasons, рядом пляж Муая и морепродукты Джимбарана"],
+    ["Last call · Harga turun", "Last call · Price reduced", "Последний шанс · Цена снижена"],
+    ["Harga per are (net)", "Price per are (net)", "Цена за аре (нетто)"],
+    ["Rp465 jt", "IDR 465M", "465 млн IDR"],
+    ["Rp4,65 jt", "IDR 4.65M", "4,65 млн IDR"],
+    ["Total 300 m² (net)", "Total 300 m² (net)", "Итого 300 м² (нетто)"],
+    ["Rp1,395 Miliar", "IDR 1.395 billion", "1,395 млрд IDR"],
     // ---------- Form inquiry ----------
     ["Cari atau Titip Jual Properti di Bali – Form Inquiry | Bali Are Property", "Find or List a Property in Bali – Inquiry Form | Bali Are Property", "Найти или продать недвижимость на Бали – заявка | Bali Are Property"],
     ["← Lihat semua listing", "← See all listings", "← Все объекты"],
