@@ -88,7 +88,8 @@ jobs:
           node -e 'const m=require("/tmp/reel-out/reel.json");if(m.noTiktok)process.exit(1);require("fs").writeFileSync("/tmp/reel-out/slug",m.slug);require("fs").writeFileSync("/tmp/reel-out/cap.txt",m.caption)' || exit 0
           S=$(cat /tmp/reel-out/slug); mkdir -p img/tiktok
           cp /tmp/reel-out/reel.mp4 "img/tiktok/$S.mp4"; cp /tmp/reel-out/cap.txt "img/tiktok/$S.txt"
-          ls -t img/tiktok/*.mp4 | tail -n +5 | while read f; do rm -f "$f" "${f%.mp4}.txt"; done
+          ls -t img/tiktok/*.mp4 | grep -v -E '/(mingguan|posting)-' | tail -n +5 | while read f; do rm -f "$f" "${f%.mp4}.txt"; done
+          node tools/tiktok-slides.js index || true
       - name: Kirim ke Facebook Reels
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}

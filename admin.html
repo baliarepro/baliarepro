@@ -1093,6 +1093,19 @@ code{background:var(--green-soft);padding:1px 5px;border-radius:5px;font-size:14
       ttl.forEach(function (k, i) {
         $("#stlist").insertAdjacentHTML("beforeend", '<div class="st ok"><h3>🎵 Caption TikTok ' + (i ? "sebelumnya" : "terbaru") + '</h3><div class="muted">Draft: ' + esc(k) + ' · ' + fmt(ttp[k].at) + ' · posting ±11.30–12.30 / 19.30–20.30 WIB</div><textarea id="ttcap' + i + '" readonly rows="5" style="width:100%;margin-top:8px;font:inherit;font-size:14px">' + esc(ttp[k].caption) + '</textarea><button class="btn small" type="button" data-ttc="' + i + '">Salin caption</button></div>');
       });
+      // Video TikTok siap unggah (permintaan pemilik 28 Des 2026): berita mingguan, posting khusus & Reel listing (img/tiktok/index.json)
+      rj("img/tiktok/index.json").then(function (lst) {
+        if (!Array.isArray(lst) || !lst.length) return;
+        var KIND = { mingguan: "📰 Berita/edukasi mingguan", posting: "✨ Posting khusus", listing: "🏠 Reel listing" };
+        var h = '<div class="st ok"><h3>🎵 Video TikTok siap unggah</h3><div class="muted">Unduh video → buka TikTok → + → Unggah → pilih lagu → tempel caption → posting.</div>' +
+          lst.slice(0, 8).map(function (v, i) {
+            return '<div style="margin-top:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,.12)"><b>' + esc(KIND[v.kind] || v.kind) + '</b> · ' + esc(v.name) + ' · ' + fmt(v.at) + ' · ' + v.mb + ' MB' +
+              '<div style="margin-top:6px"><a class="btn small" href="/' + esc(v.file) + '" download>⬇ Unduh video</a> <button class="btn small" type="button" data-ttv="' + i + '">Salin caption</button></div>' +
+              '<textarea id="ttv' + i + '" readonly rows="3" style="width:100%;margin-top:6px;font:inherit;font-size:13px">' + esc(v.caption || "") + '</textarea></div>';
+          }).join("") + '</div>';
+        $("#stlist").insertAdjacentHTML("beforeend", h);
+        $$("[data-ttv]").forEach(function (b) { b.onclick = function () { var t = $("#ttv" + b.dataset.ttv); t.select(); (navigator.clipboard ? navigator.clipboard.writeText(t.value) : Promise.reject()).then(function () { toast("Caption tersalin."); }).catch(function () { document.execCommand("copy"); toast("Caption tersalin."); }); }; });
+      });
       $$("[data-ttc]").forEach(function (b) { b.onclick = function () { var t = $("#ttcap" + b.dataset.ttc); t.select(); (navigator.clipboard ? navigator.clipboard.writeText(t.value) : Promise.reject()).then(function () { toast("Caption tersalin."); }).catch(function () { document.execCommand("copy"); toast("Caption tersalin."); }); }; });
       renderPop(r[8]);
       renderRem();

@@ -78,12 +78,24 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
         run: node tools/tg-post.js --only=weekly
+      - name: Video TikTok (unggah manual dari admin)
+        # permintaan pemilik 28 Des 2026: berita/edukasi mingguan juga ke TikTok. Aplikasi TikTok masih sandbox → video + caption di img/tiktok/
+        if: always()
+        continue-on-error: true
+        run: |
+          if ! which ffmpeg; then
+            for i in 1 2 3; do
+              sudo apt-get -o Acquire::Retries=5 update && sudo apt-get -o Acquire::Retries=5 install -y --fix-missing ffmpeg && break
+              sleep 20
+            done
+          fi
+          node tools/tiktok-slides.js weekly
       - name: Simpan status
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          touch tools/tg-weekly-state.json && git add tools/ig-weekly-state.json tools/threads-weekly-state.json tools/fb-weekly-state.json tools/tg-weekly-state.json
+          touch tools/tg-weekly-state.json && git add -A img/tiktok 2>/dev/null; git add tools/ig-weekly-state.json tools/threads-weekly-state.json tools/fb-weekly-state.json tools/tg-weekly-state.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Instagram mingguan: perbarui status"
           for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
