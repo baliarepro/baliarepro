@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-28T03:04:01.567Z",
+ "generated": "2026-12-28T09:10:18.304Z",
  "source": "https://baliareproperty.com/",
- "count": 109,
+ "count": 110,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -1975,7 +1975,7 @@
      "Jl. Bali Cliff, Ungasan, Kuta Selatan"
     ]
    ],
-   "added": "",
+   "added": "2026-12-28",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -3974,6 +3974,89 @@
     ]
    ],
    "added": "2026-12-24",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-350-m2-di-lingkar-timur-unud-jimbaran",
+   "url": "https://baliareproperty.com/listing/tanah-350-m2-di-lingkar-timur-unud-jimbaran.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-350-m2-di-lingkar-timur-unud-jimbaran.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-350-m2-di-lingkar-timur-unud-jimbaran.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 350 m² nempel kampus Unud di Jl. Lingkar Timur, Jimbaran",
+   "title_en": "350 m² land right next to Udayana University on Jl. Lingkar Timur, Jimbaran",
+   "description": "Tanah 350 m² (±17 × 20 m) berkontur datar di Jl. Lingkar Timur, Jimbaran, menempel kampus Universitas Udayana. Zona perumahan, di lingkungan kos elite, akses jalan 3,5 m. Cocok untuk rumah tinggal, kos elite, atau investasi.",
+   "description_en": "Flat 350 m² plot (±17 × 20 m) on Jl. Lingkar Timur, Jimbaran, right next to the Udayana University campus. Residential zone, among upscale boarding houses (kos), 3.5 m road access. Suitable for a home, an upscale kos or investment.",
+   "price": 2975000000,
+   "currency": "IDR",
+   "price_text": "Rp2,975 Miliar",
+   "price_label": "Total 350 m²",
+   "price_lines": "Harga per m² | Total 350 m²",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 350,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "",
+   "zoning": "Perumahan (ITR)",
+   "location": {
+    "area": "Jl. Lingkar Timur Unud",
+    "district": "Jimbaran",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Jl. Lingkar Timur Unud, Jimbaran, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/pJHo3G2LLwghe6Kk6"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-350-m2-di-lingkar-timur-unud-jimbaran/1.jpg?v=058d1af0",
+    "https://baliareproperty.com/img/wm/tanah-350-m2-di-lingkar-timur-unud-jimbaran/2.jpg?v=f2febf96",
+    "https://baliareproperty.com/img/wm/tanah-350-m2-di-lingkar-timur-unud-jimbaran/3.jpg?v=bbbb5c11"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/tanah-350-m2-di-lingkar-timur-unud-jimbaran/1.jpg",
+    "https://baliareproperty.com/img/listing/tanah-350-m2-di-lingkar-timur-unud-jimbaran/2.jpg",
+    "https://baliareproperty.com/img/listing/tanah-350-m2-di-lingkar-timur-unud-jimbaran/3.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "350 m² (3,5 are)"
+    ],
+    [
+     "Dimensi",
+     "±17 × 20 m"
+    ],
+    [
+     "Kontur",
+     "Datar"
+    ],
+    [
+     "Zona",
+     "Perumahan (ITR)"
+    ],
+    [
+     "Akses jalan",
+     "Lebar 3,5 m"
+    ],
+    [
+     "Lingkungan",
+     "Kos elite"
+    ],
+    [
+     "Lokasi",
+     "Jl. Lingkar Timur Unud, Jimbaran, Kuta Selatan"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
