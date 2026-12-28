@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-350-m2-di-lingkar-timur-unud-jimbaran": {
+    id: { t: "Dijual Tanah 350 m² Nempel Kampus Unud, Jimbaran Bali", d: "Tanah 350 m² datar di Jl. Lingkar Timur, menempel kampus Unud, zona perumahan, lingkungan kos elite. Rp8,5 jt/m², total Rp2,975 M. Cocok kos. WhatsApp." },
+    en: { t: "350 m² Land for Sale next to Udayana University, Jimbaran, Bali", d: "Flat 350 m² plot on Jl. Lingkar Timur next to Udayana campus, residential zone, among upscale kos. IDR 8.5M/m², total IDR 2.975B. WhatsApp." },
+    ru: { t: "Продажа участка 350 м² у университета Удаяна, Джимбаран, Бали", d: "Ровный участок 350 м² на Jl. Lingkar Timur рядом с кампусом Удаяна, жилая зона, элитные косы. 8,5 млн IDR/м², итого 2,975 млрд IDR. WhatsApp." } },
   "tanah-440-m2-di-jalan-utama-bali-cliff-ungasan": {
     id: { t: "Dijual Tanah 440 m² di Jalan Utama Bali Cliff, Ungasan Bali", d: "Tanah 440 m² (12 × 37 m) di jalan utama Bali Cliff, datar, zona perumahan, hadap barat. Rp8 jt/m² (pasaran ±Rp10 jt), total Rp3,52 M. WhatsApp." },
     en: { t: "440 m² Land for Sale on Main Bali Cliff Road, Ungasan, Bali", d: "440 m² (12 × 37 m) on the main Bali Cliff road, flat, residential zone, west-facing. IDR 8M/m² (market ±IDR 10M), total IDR 3.52B. WhatsApp." },
