@@ -5,6 +5,563 @@
 //    pts: [3 fakta ≤70 karakter], arti: 1 kalimat "artinya bagi Anda" ≤110 karakter}. Tanpa ig, slide dibuat otomatis dari judul & isi.
 const NEWS = [
   {
+    "slug": "okupansi-villa-bali-november-2026-brixfox-uluwatu-tertinggi",
+    "date": "2026-12-28",
+    "ig": {
+      "stat": "42,9%",
+      "statL": "okupansi rata-rata villa Airbnb di Bali, November 2026 (Oktober 52,1%)",
+      "h": "Okupansi villa Bali turun, Uluwatu tetap teratas",
+      "pts": [
+        "Uluwatu 57,7%, Pererenan 51,8%, Canggu 51,6% (November 2026)",
+        "276 villa yang dijual turunkan harga, umumnya ±10%; ±110 menaikkan",
+        "±9.000 villa dijual, median US$299.000, 86% leasehold"
+      ],
+      "arti": "Hitung ROI dengan bulan sepi: imbal bersih median Bingin 5,1%, Uluwatu 4,6%, Jimbaran 2,2%."
+    },
+    "sources": [
+      {
+        "t": "The Bali Times – Bali Villa Occupancy Drops to 42.9% as Wet Season Begins (15 Des 2026)",
+        "u": "https://thebalitimes.com/the-island/bali-villa-occupancy-drops-november-2026/"
+      }
+    ],
+    "id": {
+      "tag": "Data pasar villa",
+      "title": "Okupansi villa Bali turun ke 42,9% pada November 2026; Uluwatu tetap tertinggi, 276 villa dijual turunkan harga",
+      "summary": "Laporan bulanan Brixfox mencatat okupansi villa Airbnb di Bali turun dari 52,1% (Oktober) ke 42,9% (November 2026), sementara tarif rata-rata naik tipis ke US$242. Uluwatu tetap teratas dengan 57,7%.",
+      "body": [
+        {
+          "p": "Musim hujan mulai terasa di pasar villa sewa. Laporan pasar properti bulanan Brixfox, yang dikutip The Bali Times pada 15 Desember 2026, mencatat okupansi rata-rata villa di Bali turun 9,2 poin persentase, dari 52,1% pada Oktober menjadi 42,9% pada November 2026. Data diambil dari kalender ketersediaan harian lebih dari 30.000 listing Airbnb dan listing villa dari agen properti di seluruh Bali. Tarif rata-rata justru naik tipis dari US$239 ke US$242 per malam."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Okupansi November per area: Uluwatu 57,7% (Oktober 70,0%), Pererenan 51,8%, Canggu 51,6%, Seminyak 49,5%, Kerobokan 46,5%, Sanur 45,4%, Pandawa 39,4%, Ubud 37,5%, Jimbaran 32,7%, Nusa Dua 27,6%.",
+            "Tarif per malam tertinggi di Jimbaran (US$481) dan Pandawa (US$336); Uluwatu US$228.",
+            "Pasar jual: 276 villa menurunkan harga penawaran, umumnya sekitar 10%, dan sekitar 110 menaikkannya. Sekitar 480 villa baru masuk pasar dan sekitar 390 listing ditarik.",
+            "Sekitar 9.000 villa tercatat dijual dengan median harga penawaran US$299.000; 86% di antaranya leasehold.",
+            "Perkiraan imbal hasil bersih median: Bingin 5,1%, Uluwatu 4,6%, Ungasan 4,2%, Canggu 3,8%, Ubud 3,3%, Jimbaran 2,2%, Nusa Dua 2,0% (model perhitungan diubah pada November)."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer dan investor"
+        },
+        {
+          "p": "Menurut Bali Are Property, angka ini mengingatkan bahwa proyeksi sewa yang hanya memakai bulan ramai akan terlalu optimistis. Kawasan Bukit — Uluwatu, Bingin, dan Ungasan — tetap menunjukkan okupansi dan imbal hasil paling tahan di musim sepi. Bagi pembeli, banyaknya villa yang menurunkan harga membuka ruang negosiasi, terutama untuk villa leasehold dengan sisa masa sewa pendek. Ingat bahwa data ini berasal dari listing dan kalender Airbnb, bukan laporan keuangan villa, jadi minta riwayat pendapatan asli dari pemilik sebelum membeli."
+        },
+        {
+          "note": "Informasi ini bukan nasihat investasi. Angka okupansi dan imbal hasil adalah perkiraan dari data listing, bukan jaminan pendapatan."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Villa market data",
+      "title": "Bali villa occupancy falls to 42.9% in November 2026; Uluwatu still highest as 276 villas for sale cut prices",
+      "summary": "Brixfox's monthly report shows Airbnb villa occupancy in Bali fell from 52.1% (October) to 42.9% (November 2026), while the average rate edged up to US$242. Uluwatu stayed on top at 57.7%.",
+      "body": [
+        {
+          "p": "The wet season is showing in the villa rental market. Brixfox's monthly property market report, cited by The Bali Times on 15 December 2026, shows average villa occupancy in Bali fell 9.2 percentage points, from 52.1% in October to 42.9% in November 2026. The data comes from the daily availability calendars of more than 30,000 Airbnb listings and from villa listings by real estate agencies across Bali. The average nightly rate edged up from US$239 to US$242."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "November occupancy by area: Uluwatu 57.7% (October 70.0%), Pererenan 51.8%, Canggu 51.6%, Seminyak 49.5%, Kerobokan 46.5%, Sanur 45.4%, Pandawa 39.4%, Ubud 37.5%, Jimbaran 32.7%, Nusa Dua 27.6%.",
+            "Highest nightly rates in Jimbaran (US$481) and Pandawa (US$336); Uluwatu US$228.",
+            "Sales market: 276 villas cut their asking price, typically by about 10%, and about 110 raised it. About 480 new villas came to market and about 390 listings were withdrawn.",
+            "About 9,000 villas are listed for sale with a median asking price of US$299,000; 86% of them are leasehold.",
+            "Estimated median net yields: Bingin 5.1%, Uluwatu 4.6%, Ungasan 4.2%, Canggu 3.8%, Ubud 3.3%, Jimbaran 2.2%, Nusa Dua 2.0% (the calculation model changed in November)."
+          ]
+        },
+        {
+          "h": "What it means for buyers and investors"
+        },
+        {
+          "p": "According to Bali Are Property, these figures are a reminder that rental projections based only on peak months will be too optimistic. The Bukit — Uluwatu, Bingin and Ungasan — still shows the most resilient occupancy and yields in the quiet season. For buyers, the number of villas cutting prices opens room for negotiation, especially for leasehold villas with a short remaining lease. This data comes from listings and Airbnb calendars, not villa accounts, so ask the owner for the actual income history before buying."
+        },
+        {
+          "note": "This is not investment advice. Occupancy and yield figures are estimates from listing data, not guaranteed income."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Данные рынка вилл",
+      "title": "Загрузка вилл на Бали в ноябре 2026 года упала до 42,9%; Улувату по-прежнему лидер, 276 вилл на продаже подешевели",
+      "summary": "Ежемесячный отчёт Brixfox: загрузка вилл на Airbnb на Бали снизилась с 52,1% (октябрь) до 42,9% (ноябрь 2026 года), а средний тариф немного вырос до 242 долларов США. Улувату остался на первом месте с 57,7%.",
+      "body": [
+        {
+          "p": "Сезон дождей отразился на рынке аренды вилл. Ежемесячный отчёт о рынке недвижимости Brixfox, на который 15 декабря 2026 года сослалась The Bali Times, показывает, что средняя загрузка вилл на Бали снизилась на 9,2 процентного пункта — с 52,1% в октябре до 42,9% в ноябре 2026 года. Данные взяты из ежедневных календарей доступности более 30 000 объявлений Airbnb и из объявлений агентств недвижимости по всему Бали. Средний тариф за ночь при этом немного вырос — с 239 до 242 долларов США."
+        },
+        {
+          "h": "Главное"
+        },
+        {
+          "ul": [
+            "Загрузка в ноябре по районам: Улувату 57,7% (в октябре 70,0%), Переренан 51,8%, Чангу 51,6%, Семиньяк 49,5%, Керобокан 46,5%, Санур 45,4%, Пандава 39,4%, Убуд 37,5%, Джимбаран 32,7%, Нуса-Дуа 27,6%.",
+            "Самые высокие тарифы за ночь — в Джимбаране (481 долл.) и Пандаве (336 долл.); в Улувату — 228 долл.",
+            "Рынок продаж: 276 вилл снизили цену предложения, обычно примерно на 10%, около 110 — повысили. Около 480 новых вилл вышли на рынок, около 390 объявлений сняты.",
+            "На продаже около 9 000 вилл, медианная цена предложения — 299 000 долларов США; 86% из них — leasehold (долгосрочная аренда).",
+            "Оценка медианной чистой доходности: Бингин 5,1%, Улувату 4,6%, Унгасан 4,2%, Чангу 3,8%, Убуд 3,3%, Джимбаран 2,2%, Нуса-Дуа 2,0% (в ноябре изменилась модель расчёта)."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей и инвесторов"
+        },
+        {
+          "p": "По мнению Bali Are Property, эти цифры напоминают: прогноз аренды, построенный только на пиковых месяцах, будет слишком оптимистичным. Букит — Улувату, Бингин и Унгасан — по-прежнему показывает самую устойчивую загрузку и доходность в низкий сезон. Для покупателей большое число вилл со сниженной ценой открывает пространство для торга, особенно по виллам leasehold с коротким остатком срока аренды. Помните, что эти данные получены из объявлений и календарей Airbnb, а не из отчётности вилл, поэтому перед покупкой запросите у владельца фактическую историю доходов."
+        },
+        {
+          "note": "Это не инвестиционный совет. Показатели загрузки и доходности — оценки по данным объявлений, а не гарантированный доход."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "itdc-investasi-rp1-6-triliun-nusa-dua-paradisus-golf",
+    "date": "2026-12-28",
+    "ig": {
+      "stat": "Rp1,6 T",
+      "statL": "investasi swasta baru di The Nusa Dua (diumumkan ITDC, 22 Des 2026)",
+      "h": "ITDC tarik Rp1,6 triliun investasi baru ke Nusa Dua",
+      "pts": [
+        "Renovasi Paradisus by Melia Bali: 492 kamar, ±Rp1 triliun",
+        "Bali Golf and Racket Club ±Rp500 miliar, target rampung Juli 2027",
+        "Lama tinggal rata-rata 3,2 hari (2025: 2,7 hari), target ±4 hari"
+      ],
+      "arti": "Modal besar masih mengalir ke Nusa Dua — sinyal positif bagi villa sewa di Benoa, Ungasan, dan Kutuh."
+    },
+    "sources": [
+      {
+        "t": "ANTARA Bali – ITDC berhasil tarik investasi baru senilai Rp1,6 triliun bangun kawasan Nusa Dua (22 Des 2026)",
+        "u": "https://bali.antaranews.com/berita/422273/itdc-berhasil-tarik-investasi-baru-senilai-rp16-triliun-bangun-kawasan-nusa-dua"
+      },
+      {
+        "t": "Periskop.id – Investasi Rp1,6 Triliun Masuk Nusa Dua, ITDC Bidik Turis Tinggal Lebih Lama (22 Des 2026)",
+        "u": "https://periskop.id/investasi/20261222/investasi-itdc-nusa-dua-bali-1-6-triliun"
+      },
+      {
+        "t": "Journal Arta – ITDC Tarik Investasi Swasta Rp1,6 Triliun di The Nusa Dua (23 Des 2026)",
+        "u": "https://journalarta.com/news/2026/12/23/itdc-tarik-investasi-swasta-rp16-triliun-garap-tiga-proyek-di-the-nusa-dua/"
+      }
+    ],
+    "id": {
+      "tag": "Investasi & Hotel",
+      "title": "ITDC tarik investasi swasta baru Rp1,6 triliun ke The Nusa Dua: renovasi Paradisus by Melia, klub golf & raket, dan resort bintang lima",
+      "summary": "Saat kunjungan reses Komisi VII DPR RI pada 22 Desember 2026, ITDC mengumumkan investasi swasta baru sekitar Rp1,6 triliun untuk tiga proyek di The Nusa Dua, dengan target menaikkan lama tinggal wisatawan menjadi sekitar empat hari.",
+      "body": [
+        {
+          "p": "PT Pengembangan Pariwisata Indonesia (ITDC), BUMN pengelola kawasan The Nusa Dua, mengumumkan masuknya investasi baru dari investor swasta senilai sekitar Rp1,6 triliun. Plt Direktur Utama ITDC Ahmad Fajar menyampaikannya saat kunjungan kerja reses Komisi VII DPR RI di Badung pada Selasa, 22 Desember 2026. \"Kami hadir untuk meningkatkan perekonomian daerah,\" ujarnya."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Paradisus by Melia Bali: renovasi 492 kamar dan pengembangan fasilitas, sekitar Rp1 triliun; sudah beroperasi.",
+            "Bali Golf and Racket Club: sekitar Rp500 miliar, termasuk tujuh lapangan tenis berstandar internasional; ditargetkan rampung Juli 2027, lapangannya sudah dipakai untuk turnamen internasional.",
+            "Resort/villa bintang lima: sekitar Rp115 miliar; beroperasi sejak Oktober 2026.",
+            "Rata-rata lama tinggal di Nusa Dua kini 3,2 hari, naik dari 2,7 hari pada 2025; ITDC membidik sekitar empat hari.",
+            "Kawasan seluas 280 hektare ini memiliki 22 hotel berbintang dan villa mewah dengan 5.482 kamar, serta 3,6 juta kunjungan hingga November 2026. Pasar asing terbesar: Australia, lalu Rusia, Tiongkok, India, dan Amerika Serikat."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer dan investor"
+        },
+        {
+          "p": "Bagi Bali Are Property, investasi Rp1,6 triliun ini menunjukkan modal swasta masih percaya pada kawasan resort Nusa Dua, terutama untuk segmen premium, olahraga, dan keluarga. Wisatawan yang tinggal lebih lama dan fasilitas olahraga baru biasanya ikut menghidupkan permintaan akomodasi di sekitarnya, seperti Benoa, Tanjung Benoa, Ungasan, dan Kutuh. Meski begitu, villa sewa di luar kawasan resort tetap bersaing dengan 5.482 kamar hotel di dalamnya, jadi pilih lokasi dengan akses mudah ke Nusa Dua, izin usaha lengkap, dan konsep yang berbeda dari hotel."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Investment & hotels",
+      "title": "ITDC brings Rp1.6 trillion of new private investment to The Nusa Dua: Paradisus by Melia renovation, golf & racket club and a five-star resort",
+      "summary": "During a recess visit by House Commission VII on 22 December 2026, ITDC announced about Rp1.6 trillion of new private investment in three projects at The Nusa Dua, aiming to lift visitors' length of stay to about four days.",
+      "body": [
+        {
+          "p": "PT Pengembangan Pariwisata Indonesia (ITDC), the state-owned operator of The Nusa Dua, announced new investment from private investors worth about Rp1.6 trillion. Acting President Director Ahmad Fajar said so during a recess working visit by Commission VII of the House of Representatives (DPR RI) in Badung on Tuesday, 22 December 2026. \"We are here to improve the regional economy,\" he said."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "Paradisus by Melia Bali: renovation of 492 rooms and facility development, about Rp1 trillion; already operating.",
+            "Bali Golf and Racket Club: about Rp500 billion, including seven international-standard tennis courts; targeted for completion in July 2027, with the courts already used for an international tournament.",
+            "Five-star resort/villa: about Rp115 billion; operating since October 2026.",
+            "Average length of stay in Nusa Dua is now 3.2 days, up from 2.7 days in 2025; ITDC is targeting about four days.",
+            "The 280-hectare area has 22 star-rated hotels and luxury villas with 5,482 rooms, and recorded 3.6 million visits up to November 2026. Largest foreign markets: Australia, followed by Russia, China, India and the United States."
+          ]
+        },
+        {
+          "h": "What it means for buyers and investors"
+        },
+        {
+          "p": "For Bali Are Property, this Rp1.6 trillion investment shows that private capital still believes in the Nusa Dua resort area, especially for the premium, sport and family segments. Longer stays and new sports facilities usually also lift demand for accommodation nearby, such as Benoa, Tanjung Benoa, Ungasan and Kutuh. Even so, rental villas outside the resort area still compete with the 5,482 hotel rooms inside it, so choose a location with easy access to Nusa Dua, complete business permits and a concept that differs from a hotel."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Инвестиции и отели",
+      "title": "ITDC привлекла 1,6 трлн рупий новых частных инвестиций в The Nusa Dua: реновация Paradisus by Melia, гольф- и теннисный клуб и пятизвёздочный курорт",
+      "summary": "Во время визита Комиссии VII парламента 22 декабря 2026 года ITDC объявила о новых частных инвестициях около 1,6 трлн рупий в три проекта в The Nusa Dua; цель — увеличить продолжительность пребывания туристов примерно до четырёх дней.",
+      "body": [
+        {
+          "p": "PT Pengembangan Pariwisata Indonesia (ITDC), государственный оператор курортной зоны The Nusa Dua, объявила о новых инвестициях частных инвесторов на сумму около 1,6 трлн рупий. Об этом сообщил исполняющий обязанности президент-директора Ахмад Фаджар во время рабочего визита Комиссии VII парламента (DPR RI) в Бадунг во вторник, 22 декабря 2026 года. «Мы здесь, чтобы развивать экономику региона», — сказал он."
+        },
+        {
+          "h": "Главное"
+        },
+        {
+          "ul": [
+            "Paradisus by Melia Bali: реновация 492 номеров и развитие инфраструктуры, около 1 трлн рупий; отель уже работает.",
+            "Bali Golf and Racket Club: около 500 млрд рупий, включая семь теннисных кортов международного стандарта; завершение запланировано на июль 2027 года, корты уже принимали международный турнир.",
+            "Пятизвёздочный курорт/виллы: около 115 млрд рупий; работает с октября 2026 года.",
+            "Средняя продолжительность пребывания в Нуса-Дуа сейчас 3,2 дня против 2,7 дня в 2025 году; ITDC стремится примерно к четырём дням.",
+            "На территории 280 га работают 22 звёздных отеля и люксовые виллы на 5 482 номера; до ноября 2026 года зафиксировано 3,6 млн посещений. Крупнейшие иностранные рынки: Австралия, затем Россия, Китай, Индия и США."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей и инвесторов"
+        },
+        {
+          "p": "Для Bali Are Property инвестиции в 1,6 трлн рупий показывают, что частный капитал по-прежнему верит в курортную зону Нуса-Дуа, особенно в премиальный, спортивный и семейный сегменты. Более длительное пребывание и новые спортивные объекты обычно поддерживают спрос и на жильё поблизости — в Беноа, Танджунг-Беноа, Унгасане и Кутухе. Тем не менее арендные виллы за пределами курортной зоны конкурируют с 5 482 гостиничными номерами внутри неё, поэтому выбирайте локацию с удобным доступом к Нуса-Дуа, полным пакетом разрешений и концепцией, отличной от отеля."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "jalan-lingkar-selatan-badung-1-15-km-rampung-tender-2027",
+    "date": "2026-12-28",
+    "ig": {
+      "stat": "1,15 km",
+      "statL": "ruas Jalan Lingkar Selatan Badung yang rampung jelang Nataru 2026",
+      "h": "Jalan Lingkar Selatan: ruas Balangan–Jimbaran digarap 2027",
+      "pts": [
+        "Rampung: Pecatu–Melasti ±800 m & Pasar Desa Adat–Raya Uluwatu ±350 m",
+        "Pengadaan mulai Januari 2027, pemenang tender ditargetkan Maret 2027",
+        "2027: Pecatu–Pura Kulat–Labuan Sait, Pedati–Balangan–Jimbaran"
+      ],
+      "arti": "Akses baru di Bukit bisa mengubah nilai tanah — cek posisi trase JLS sebelum membeli lahan."
+    },
+    "sources": [
+      {
+        "t": "Bali Post – Jelang Nataru Baru 1,15 Km Jalan Lingkar Selatan Badung Rampung, Ada Dua Trase (9 Des 2026)",
+        "u": "https://www.balipost.com/news/2026/12/09/603572/Jelang-Nataru-Baru-1,15-Km...html"
+      },
+      {
+        "t": "Radar Bali – Bupati Adi Arnawa Kebut Progres Pembangunan Jalan Lingkar Selatan, PUPR Badung Sosialisasi Ruas Jalan Pedati–Pantai Balangan–Jimbaran (22 Jan 2026)",
+        "u": "https://radarbali.jawapos.com/badung/amp/707099853/bupati-adi-arnawa-kebut-progres-pembangunan-jalan-lingkar-selatan-pupr-badung-sosialisasi-ruas-jalan-pedatipantai-balanganjimbaran?page=2"
+      }
+    ],
+    "id": {
+      "tag": "Infrastruktur",
+      "title": "Jalan Lingkar Selatan Badung: baru 1,15 km rampung jelang Nataru, ruas Pura Kulat hingga Balangan–Jimbaran ditender 2027",
+      "summary": "Dinas PUPR Badung menyebut sekitar 1,15 km Jalan Lingkar Selatan (JLS) di Pecatu sudah bisa dipakai jelang Nataru 2026. Pembayaran ganti rugi lahan ditargetkan tuntas 24 Desember 2026, dan ruas berikutnya hingga Jimbaran ditender mulai Januari 2027.",
+      "body": [
+        {
+          "p": "Pembangunan Jalan Lingkar Selatan (JLS) di Kuta Selatan bergerak bertahap. Kepala Bidang Bina Marga Dinas PUPR Badung I Putu Teddy Widnyana Putra, Selasa (8/12/2026), menyampaikan bahwa sekitar 1,15 km ruas JLS sudah rampung dan siap dipakai masyarakat jelang Natal dan Tahun Baru, meski proyek secara keseluruhan belum selesai."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Ruas yang rampung: Pecatu–Melasti sekitar 800 m dan Pasar Desa Adat–Jalan Raya Uluwatu sekitar 350 m. Ruas Subak Sari–Banjar Semer di Kuta Utara juga sudah bisa dilalui.",
+            "Kendala di lapangan: perataan lahan dan pemotongan tebing setinggi hingga sekitar 20 meter.",
+            "Pembayaran ganti rugi lahan kepada pemilik ditargetkan tuntas 24 Desember 2026.",
+            "Pengadaan barang dan jasa direncanakan mulai Januari 2027, pemenang tender ditargetkan sekitar Maret 2027, dan konstruksi ditargetkan selesai pada 2027.",
+            "Ruas yang direncanakan pada 2027: Pecatu–Pura Kulat, Pura Kulat–Labuan Sait, Pedati–Pantai Balangan, Pantai Balangan–Jimbaran Hijau, dan Jimbaran Hijau–Jimbaran.",
+            "Menurut PUPR Badung pada Januari 2026, trase akhir Pedati–Balangan–Jimbaran sekitar 12 km dan sebagian besar lahannya milik Bali Pecatu Graha dan Jimbaran Hijau."
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer dan pemilik lahan"
+        },
+        {
+          "p": "Bagi Bali Are Property, JLS adalah salah satu proyek paling berpengaruh bagi harga tanah di Bukit karena membuka jalur alternatif antara Pecatu, Balangan, dan Jimbaran di luar jalan utama yang selama ini macet. Tanah yang dekat dengan akses jalan baru biasanya lebih diminati, tetapi tanah yang terkena trase bisa dibebaskan. Sebelum membeli lahan di Pecatu, Ungasan, Balangan, atau Jimbaran, cek posisi tanah terhadap rencana trase di Dinas PUPR Badung atau peta RDTR, dan jangan membayar premi tinggi untuk ruas yang konstruksinya baru dimulai 2027."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Infrastructure",
+      "title": "Badung's South Ring Road: only 1.15 km finished before the holidays, Pura Kulat to Balangan–Jimbaran sections go to tender in 2027",
+      "summary": "Badung's Public Works Office says about 1.15 km of the South Ring Road (JLS) in Pecatu is usable ahead of the 2026 year-end holidays. Land compensation is targeted to be paid by 24 December 2026, and the next sections through to Jimbaran go to tender from January 2027.",
+      "body": [
+        {
+          "p": "Construction of the South Ring Road (Jalan Lingkar Selatan, JLS) in South Kuta is moving in stages. The head of the Highways Division at Badung's Public Works and Spatial Planning Office (PUPR), I Putu Teddy Widnyana Putra, said on Tuesday (8/12/2026) that about 1.15 km of the JLS is finished and ready for public use ahead of Christmas and New Year, although the project as a whole is not yet complete."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "Finished sections: Pecatu–Melasti about 800 m and Pasar Desa Adat–Jalan Raya Uluwatu about 350 m. The Subak Sari–Banjar Semer section in North Kuta is also usable.",
+            "On-site challenges: land levelling and cutting through cliffs up to about 20 metres high.",
+            "Compensation payments to landowners are targeted to be completed by 24 December 2026.",
+            "Procurement of goods and services is planned to start in January 2027, the tender winner is targeted around March 2027, and construction is targeted for completion in 2027.",
+            "Sections planned for 2027: Pecatu–Pura Kulat, Pura Kulat–Labuan Sait, Pedati–Pantai Balangan, Pantai Balangan–Jimbaran Hijau and Jimbaran Hijau–Jimbaran.",
+            "According to Badung PUPR in January 2026, the final Pedati–Balangan–Jimbaran alignment is about 12 km, and most of its land belongs to Bali Pecatu Graha and Jimbaran Hijau."
+          ]
+        },
+        {
+          "h": "What it means for buyers and landowners"
+        },
+        {
+          "p": "For Bali Are Property, the JLS is one of the most influential projects for land prices on the Bukit, because it opens an alternative route between Pecatu, Balangan and Jimbaran away from the congested main roads. Land close to new road access is usually more sought after, but land on the alignment itself may be acquired. Before buying land in Pecatu, Ungasan, Balangan or Jimbaran, check the plot's position against the planned alignment with Badung PUPR or the RDTR map, and don't pay a high premium for sections whose construction only starts in 2027."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Инфраструктура",
+      "title": "Южная кольцевая дорога Бадунга: к праздникам готово лишь 1,15 км, участки от Пура-Кулат до Балангана–Джимбарана выйдут на тендер в 2027 году",
+      "summary": "Управление общественных работ Бадунга сообщает, что около 1,15 км Южной кольцевой дороги (JLS) в Печату открыто перед праздниками конца 2026 года. Компенсации за землю планируется выплатить до 24 декабря 2026 года, а следующие участки до Джимбарана выйдут на тендер с января 2027 года.",
+      "body": [
+        {
+          "p": "Строительство Южной кольцевой дороги (Jalan Lingkar Selatan, JLS) в Южной Куте идёт поэтапно. Глава отдела автодорог Управления общественных работ и пространственного планирования (PUPR) Бадунга И Путу Тедди Видньяна Путра во вторник (8/12/2026) сообщил, что около 1,15 км JLS завершено и готово к использованию перед Рождеством и Новым годом, хотя проект в целом ещё не закончен."
+        },
+        {
+          "h": "Главное"
+        },
+        {
+          "ul": [
+            "Готовые участки: Печату–Меласти около 800 м и Пасар-Деса-Адат–Джалан-Рая-Улувату около 350 м. Участок Субак-Сари–Банджар-Семер в Северной Куте также открыт.",
+            "Сложности на месте: выравнивание земли и срезка скал высотой до примерно 20 метров.",
+            "Выплаты компенсаций владельцам земли планируется завершить до 24 декабря 2026 года.",
+            "Закупки товаров и услуг планируется начать в январе 2027 года, победителя тендера — определить примерно в марте 2027 года, строительство — завершить в 2027 году.",
+            "Участки на 2027 год: Печату–Пура-Кулат, Пура-Кулат–Лабуан-Саит, Педати–пляж Баланган, пляж Баланган–Джимбаран-Хиджау и Джимбаран-Хиджау–Джимбаран.",
+            "По данным PUPR Бадунга на январь 2026 года, итоговая трасса Педати–Баланган–Джимбаран составляет около 12 км, а большая часть земли под ней принадлежит Bali Pecatu Graha и Jimbaran Hijau."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей и владельцев земли"
+        },
+        {
+          "p": "Для Bali Are Property JLS — один из самых значимых проектов для цен на землю на Буките: он открывает альтернативный путь между Печату, Баланганом и Джимбараном в обход перегруженных основных дорог. Участки рядом с новым дорожным доступом обычно пользуются большим спросом, но земля непосредственно на трассе может быть изъята. Перед покупкой земли в Печату, Унгасане, Балангане или Джимбаране проверьте положение участка относительно планируемой трассы в PUPR Бадунга или по карте RDTR и не переплачивайте за участки, строительство которых начнётся лишь в 2027 году."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "wisman-bali-november-2026-naik-0-99-persen-delapan-pasar-turun",
+    "date": "2026-12-28",
+    "ig": {
+      "stat": "501.775",
+      "statL": "wisman ke Bali November 2026, naik 0,99% dari November 2025",
+      "h": "Wisman November naik tipis, Australia & Rusia melonjak",
+      "pts": [
+        "Australia 146.571 (+17,68%), Rusia 22.176 (+29,48%)",
+        "Korea Selatan −27,91%; 8 dari 10 pasar terbesar masih turun",
+        "Okupansi hotel bintang Jan–Okt 2026 61,52% (2025: 60,62%)"
+      ],
+      "arti": "Tamu Australia & Rusia sedang kuat — sesuaikan konsep dan pemasaran villa sewa dengan profil mereka."
+    },
+    "sources": [
+      {
+        "t": "Indonesia Expat – Bali Records Modest 0.99% Growth in International Tourist Arrivals in November 2026 (16 Des 2026)",
+        "u": "https://indonesiaexpat.id/news/bali-records-modest-0-99-growth-in-international-tourist-arrivals-in-november-2026/"
+      },
+      {
+        "t": "Bali Post – Bantah Bali Sepi Wisatawan, Koster Ungkap Jumlah Kunjungan Harian hingga Kenaikan PHR (19 Des 2026)",
+        "u": "https://www.balipost.com/news/2026/12/19/606610/Bantah-Bali-Sepi-Wisatawan,Koster...html"
+      },
+      {
+        "t": "Bali Post – Okupansi Hotel di Bali Diprediksi 80-90 Persen Saat Nataru, Badung Masih Jadi Favorit (23 Des 2026)",
+        "u": "https://www.balipost.com/news/2026/12/23/607880/Okupansi-Hotel-di-Bali-Diprediksi...html"
+      }
+    ],
+    "id": {
+      "tag": "Pariwisata",
+      "title": "Wisman ke Bali November 2026 naik tipis 0,99%; Australia dan Rusia melonjak, delapan dari sepuluh pasar utama masih turun",
+      "summary": "Bali Tourism Board mencatat 501.775 wisman pada November 2026. Gubernur Koster menyebut PHR hingga November naik sekitar Rp700 miliar, sementara Dispar Bali memproyeksikan okupansi hotel 80–90% saat Nataru.",
+      "body": [
+        {
+          "p": "Kedatangan wisatawan mancanegara ke Bali pada November 2026 tercatat 501.775 orang, naik 0,99% dari 496.847 orang pada November 2025, menurut data Bali Tourism Board (BTB) yang diberitakan Indonesia Expat. Ketua BTB Ida Bagus Agung Partha Adnyana menyebut delapan dari sepuluh negara asal terbesar masih turun dibanding tahun lalu, sehingga perlu diversifikasi pasar."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Australia 146.571 wisman (29,21% dari total), naik 17,68%; Rusia 22.176, naik 29,48%.",
+            "Penurunan terdalam dari Korea Selatan (18.754, turun 27,91%), disusul Malaysia (−16,42%), Prancis (−9,45%), Singapura (−9,14%), Amerika Serikat (−8,34%), India (−7,09%), Inggris (−5,53%), dan Tiongkok (−2,25%).",
+            "Gubernur Wayan Koster (19/12) membantah isu Bali sepi: kedatangan lewat Bandara Ngurah Rai disebut 19.000–24.000 orang per hari, proyeksi 7,1–7,2 juta kunjungan wisman pada 2026, dan PHR hingga November naik sekitar Rp700 miliar dibanding tahun lalu.",
+            "Data Dinas Pariwisata Bali (23/12): total kunjungan Januari–November 2026 sebanyak 15.708.745 (6.423.207 wisman, 9.285.538 wisnus); okupansi hotel bintang rata-rata Januari–Oktober 61,52% (2025: 60,62%).",
+            "Dispar memproyeksikan okupansi hotel 80–90% saat Nataru di Kuta, Legian, Canggu, Nusa Dua, dan Sanur."
+          ]
+        },
+        {
+          "h": "Artinya bagi pemilik villa dan investor"
+        },
+        {
+          "p": "Menurut Bali Are Property, pertumbuhan yang tipis tetapi stabil menunjukkan pasar Bali tidak sedang anjlok, namun komposisinya bergeser. Australia kini hampir sepertiga wisman, dan Rusia tumbuh paling cepat — dua pasar yang banyak memilih villa sewa di Kuta Selatan, Canggu, dan Seminyak. Pemilik villa sebaiknya tidak bergantung pada satu negara asal: atur harga, foto, dan deskripsi iklan dalam beberapa bahasa. Bagi calon investor, hitung proyeksi okupansi dengan rata-rata tahunan sekitar 60%, bukan angka puncak Nataru."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Tourism",
+      "title": "Foreign arrivals to Bali up a slim 0.99% in November 2026; Australia and Russia surge while eight of ten key markets still decline",
+      "summary": "The Bali Tourism Board recorded 501,775 foreign tourists in November 2026. Governor Koster said hotel and restaurant tax (PHR) to November rose by about Rp700 billion, while the Bali Tourism Office projects 80–90% hotel occupancy over the holidays.",
+      "body": [
+        {
+          "p": "Foreign tourist arrivals in Bali in November 2026 totalled 501,775, up 0.99% from 496,847 in November 2025, according to Bali Tourism Board (BTB) data reported by Indonesia Expat. BTB chairman Ida Bagus Agung Partha Adnyana said eight of the ten largest source countries are still down on last year, so market diversification is needed."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "Australia 146,571 visitors (29.21% of the total), up 17.68%; Russia 22,176, up 29.48%.",
+            "The steepest fall came from South Korea (18,754, down 27.91%), followed by Malaysia (−16.42%), France (−9.45%), Singapore (−9.14%), the United States (−8.34%), India (−7.09%), the United Kingdom (−5.53%) and China (−2.25%).",
+            "Governor Wayan Koster (19/12) denied claims that Bali is quiet: arrivals through Ngurah Rai Airport are said to be 19,000–24,000 people a day, foreign visits are projected at 7.1–7.2 million for 2026, and PHR to November is up about Rp700 billion on last year.",
+            "Bali Tourism Office data (23/12): total visits January–November 2026 were 15,708,745 (6,423,207 foreign, 9,285,538 domestic); average star-hotel occupancy January–October was 61.52% (2025: 60.62%).",
+            "The office projects 80–90% hotel occupancy over Christmas and New Year in Kuta, Legian, Canggu, Nusa Dua and Sanur."
+          ]
+        },
+        {
+          "h": "What it means for villa owners and investors"
+        },
+        {
+          "p": "According to Bali Are Property, slim but steady growth shows Bali's market is not collapsing, but its mix is shifting. Australia now makes up almost a third of foreign arrivals and Russia is growing fastest — two markets that often choose rental villas in South Kuta, Canggu and Seminyak. Villa owners should not depend on a single source country: set prices, photos and listing descriptions in several languages. Prospective investors should base occupancy projections on an annual average of about 60%, not on holiday-peak figures."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Туризм",
+      "title": "Иностранных туристов на Бали в ноябре 2026 года стало больше лишь на 0,99%; Австралия и Россия растут, восемь из десяти ключевых рынков всё ещё падают",
+      "summary": "Bali Tourism Board зафиксировал 501 775 иностранных туристов в ноябре 2026 года. Губернатор Костер сообщил, что налог с отелей и ресторанов (PHR) до ноября вырос примерно на 700 млрд рупий, а Управление туризма Бали прогнозирует загрузку отелей 80–90% в праздники.",
+      "body": [
+        {
+          "p": "В ноябре 2026 года Бали посетили 501 775 иностранных туристов — на 0,99% больше, чем в ноябре 2025 года (496 847), по данным Bali Tourism Board (BTB), которые привёл Indonesia Expat. Председатель BTB Ида Багус Агунг Партха Аднйана отметил, что восемь из десяти крупнейших стран-источников всё ещё показывают снижение к прошлому году, поэтому нужна диверсификация рынков."
+        },
+        {
+          "h": "Главное"
+        },
+        {
+          "ul": [
+            "Австралия — 146 571 турист (29,21% от общего числа), рост на 17,68%; Россия — 22 176, рост на 29,48%.",
+            "Сильнее всего упала Южная Корея (18 754, минус 27,91%), затем Малайзия (−16,42%), Франция (−9,45%), Сингапур (−9,14%), США (−8,34%), Индия (−7,09%), Великобритания (−5,53%) и Китай (−2,25%).",
+            "Губернатор Ваян Костер (19/12) опроверг слухи о том, что Бали опустел: через аэропорт Нгурах-Рай, по его словам, прибывает 19 000–24 000 человек в день, прогноз на 2026 год — 7,1–7,2 млн посещений иностранцами, а PHR до ноября вырос примерно на 700 млрд рупий к прошлому году.",
+            "Данные Управления туризма Бали (23/12): всего посещений за январь–ноябрь 2026 года — 15 708 745 (6 423 207 иностранных, 9 285 538 внутренних); средняя загрузка звёздных отелей за январь–октябрь — 61,52% (2025: 60,62%).",
+            "Управление прогнозирует загрузку отелей 80–90% на Рождество и Новый год в Куте, Легиане, Чангу, Нуса-Дуа и Сануре."
+          ]
+        },
+        {
+          "h": "Что это значит для владельцев вилл и инвесторов"
+        },
+        {
+          "p": "По мнению Bali Are Property, небольшой, но стабильный рост показывает, что рынок Бали не обваливается, однако его структура меняется. Австралия даёт уже почти треть иностранных туристов, а Россия растёт быстрее всех — оба рынка часто выбирают арендные виллы в Южной Куте, Чангу и Семиньяке. Владельцам вилл не стоит зависеть от одной страны: публикуйте цены, фото и описания объявлений на нескольких языках. Потенциальным инвесторам лучше строить прогноз загрузки на среднегодовом уровне около 60%, а не на пиковых праздничных цифрах."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "trem-bandara-canggu-target-operasi-2030-konstruksi-juli-2027",
+    "date": "2026-12-28",
+    "ig": {
+      "stat": "13,1 km",
+      "statL": "trem baterai Bandara Ngurah Rai–Legian–Seminyak–Canggu",
+      "h": "Trem bandara–Canggu: konstruksi Juli 2027, operasi 2030",
+      "pts": [
+        "Fase 1A bandara–Legian 6,6 km; fase 1B ke Seminyak–Canggu 6,5 km",
+        "Waktu tempuh bandara–Canggu 40–43 menit, rata-rata ±40 km/jam",
+        "Tiap trem ±50 m, hingga 225 penumpang, tanpa kabel atas"
+      ],
+      "arti": "Manfaat trem baru terasa sekitar 2030 — jangan bayar premi harga hari ini hanya karena 'dekat halte'."
+    },
+    "sources": [
+      {
+        "t": "Investortrust – Trem Bali Ditargetkan Beroperasi 2030, Bandara Ngurah Rai-Canggu Cuma 43 Menit (21 Des 2026)",
+        "u": "https://investortrust.id/business/126296/trem-bali-ditargetkan-beroperasi-2030-bandara-ngurah-rai-canggu-cuma-43-menit"
+      }
+    ],
+    "id": {
+      "tag": "Infrastruktur",
+      "title": "Trem Bandara Ngurah Rai–Canggu sepanjang 13,1 km ditargetkan beroperasi kuartal I 2030, konstruksi dimulai Juli 2027",
+      "summary": "Pemerintah memperbarui jadwal trem listrik berbasis baterai dari Bandara Ngurah Rai lewat Legian dan Seminyak ke Canggu: konstruksi ditargetkan mulai Juli 2027 dan operasi pada kuartal I 2030, dengan waktu tempuh 40–43 menit.",
+      "body": [
+        {
+          "p": "Rencana trem Bali kembali diperbarui. Menurut Investortrust (21 Desember 2026), trem yang menghubungkan Bandara I Gusti Ngurah Rai dengan Canggu melalui Legian dan Seminyak kini direncanakan sepanjang 13,1 km, dengan konstruksi ditargetkan mulai Juli 2027 dan operasi pada kuartal I 2030. Sebelumnya, pada November 2026, proyek ini disebut sepanjang sekitar 12 km dengan groundbreaking ditargetkan Maret 2027."
+        },
+        {
+          "h": "Fakta utama"
+        },
+        {
+          "ul": [
+            "Fase 1A: bandara–Legian 6,6 km. Fase 1B: lanjutan ke Seminyak dan Canggu 6,5 km.",
+            "Waktu tempuh bandara–Canggu 40–43 menit dengan kecepatan rata-rata sekitar 40 km/jam.",
+            "Trem bertenaga baterai sehingga tanpa kabel listrik di atas; panjang tiap rangkaian sekitar 50 m dengan kapasitas hingga 225 penumpang. Jalurnya berdampingan dengan area pejalan kaki selebar sekitar 3,5 m.",
+            "Kepala BP BUMN sekaligus COO Danantara Dony Oskaria menyebut proyek ini prioritas Presiden Prabowo dan harus memakai teknologi terbaik di dunia.",
+            "Direktur Utama KAI Bobby Rasyidin menegaskan, \"Trem ini bukan kereta.\""
+          ]
+        },
+        {
+          "h": "Artinya bagi buyer dan investor"
+        },
+        {
+          "p": "Bagi Bali Are Property, trem ini berpotensi memperbaiki akses ke koridor Kuta–Legian–Seminyak–Canggu yang padat, terutama bagi tamu villa yang datang dari bandara. Namun jadwalnya sudah bergeser, dan manfaatnya baru akan terasa paling cepat 2030. Bagi pembeli properti di Seminyak, Petitenget, Berawa, atau Canggu, nilai \"dekat jalur trem\" sebaiknya dianggap bonus jangka panjang, bukan alasan membayar harga jauh di atas pasar hari ini. Pantau penetapan lokasi halte dan trase final sebelum menghitung dampaknya pada harga."
+        }
+      ]
+    },
+    "en": {
+      "tag": "Infrastructure",
+      "title": "13.1 km Ngurah Rai Airport–Canggu tram targeted to open in Q1 2030, with construction starting July 2027",
+      "summary": "The government has updated the schedule for the battery-powered tram from Ngurah Rai Airport via Legian and Seminyak to Canggu: construction is targeted to start in July 2027 and operation in Q1 2030, with a 40–43 minute journey.",
+      "body": [
+        {
+          "p": "Bali's tram plan has been updated again. According to Investortrust (21 December 2026), the tram linking I Gusti Ngurah Rai Airport with Canggu via Legian and Seminyak is now planned at 13.1 km, with construction targeted to start in July 2027 and operation in Q1 2030. Earlier, in November 2026, the project was described as about 12 km long with groundbreaking targeted for March 2027."
+        },
+        {
+          "h": "Key facts"
+        },
+        {
+          "ul": [
+            "Phase 1A: airport–Legian, 6.6 km. Phase 1B: onward to Seminyak and Canggu, 6.5 km.",
+            "Airport–Canggu journey time of 40–43 minutes at an average speed of about 40 km/h.",
+            "The tram is battery-powered, so there are no overhead wires; each set is about 50 m long and carries up to 225 passengers. The track runs alongside a pedestrian area about 3.5 m wide.",
+            "Dony Oskaria, head of BP BUMN and COO of Danantara, said the project is a priority of President Prabowo and must use the best technology in the world.",
+            "KAI President Director Bobby Rasyidin stressed: \"This tram is not a train.\""
+          ]
+        },
+        {
+          "h": "What it means for buyers and investors"
+        },
+        {
+          "p": "For Bali Are Property, the tram could improve access to the congested Kuta–Legian–Seminyak–Canggu corridor, especially for villa guests arriving from the airport. But the schedule has already slipped, and the benefits will be felt in 2030 at the earliest. For buyers in Seminyak, Petitenget, Berawa or Canggu, being \"close to the tram line\" is best treated as a long-term bonus, not a reason to pay well above today's market price. Watch for the official stop locations and final alignment before estimating any effect on prices."
+        }
+      ]
+    },
+    "ru": {
+      "tag": "Инфраструктура",
+      "title": "Трамвай аэропорт Нгурах-Рай–Чангу длиной 13,1 км планируют запустить в I квартале 2030 года, строительство — с июля 2027 года",
+      "summary": "Правительство обновило график аккумуляторного трамвая от аэропорта Нгурах-Рай через Легиан и Семиньяк до Чангу: начало строительства — июль 2027 года, запуск — I квартал 2030 года, время в пути — 40–43 минуты.",
+      "body": [
+        {
+          "p": "План трамвая на Бали снова обновлён. По данным Investortrust (21 декабря 2026 года), трамвай, который соединит аэропорт И Густи Нгурах-Рай с Чангу через Легиан и Семиньяк, теперь планируется длиной 13,1 км; начало строительства намечено на июль 2027 года, запуск — на I квартал 2030 года. Ранее, в ноябре 2026 года, проект описывали как линию около 12 км с закладкой в марте 2027 года."
+        },
+        {
+          "h": "Главное"
+        },
+        {
+          "ul": [
+            "Этап 1A: аэропорт–Легиан, 6,6 км. Этап 1B: продолжение до Семиньяка и Чангу, 6,5 км.",
+            "Время в пути аэропорт–Чангу — 40–43 минуты при средней скорости около 40 км/ч.",
+            "Трамвай работает на аккумуляторах, поэтому контактной сети не будет; длина каждого состава — около 50 м, вместимость — до 225 пассажиров. Путь пройдёт рядом с пешеходной зоной шириной около 3,5 м.",
+            "Глава BP BUMN и COO Danantara Дони Оскариа заявил, что проект — приоритет президента Прабово и должен использовать лучшие в мире технологии.",
+            "Президент-директор KAI Бобби Расидин подчеркнул: «Этот трамвай — не поезд»."
+          ]
+        },
+        {
+          "h": "Что это значит для покупателей и инвесторов"
+        },
+        {
+          "p": "Для Bali Are Property трамвай может улучшить доступ к перегруженному коридору Кута–Легиан–Семиньяк–Чангу, особенно для гостей вилл, прибывающих из аэропорта. Но сроки уже сдвинулись, и эффект проявится не раньше 2030 года. Покупателям в Семиньяке, Петитенгете, Берава или Чангу лучше считать близость к трамвайной линии долгосрочным бонусом, а не причиной платить заметно выше сегодняшнего рынка. Дождитесь утверждения мест остановок и окончательной трассы, прежде чем оценивать влияние на цены."
+        }
+      ]
+    }
+  },
+  {
     "slug": "buva-rights-issue-rampung-alila-villas-uluwatu-tarif-rp12-juta",
     "date": "2026-12-21",
     "ig": {
