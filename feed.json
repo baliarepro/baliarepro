@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-28T02:13:26.600Z",
+ "generated": "2026-12-28T03:04:01.567Z",
  "source": "https://baliareproperty.com/",
- "count": 108,
+ "count": 109,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -1893,6 +1893,89 @@
     ]
    ],
    "added": "2026-12-23",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-440-m2-di-jalan-utama-bali-cliff-ungasan",
+   "url": "https://baliareproperty.com/listing/tanah-440-m2-di-jalan-utama-bali-cliff-ungasan.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-440-m2-di-jalan-utama-bali-cliff-ungasan.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-440-m2-di-jalan-utama-bali-cliff-ungasan.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 440 m² di jalan utama Bali Cliff, Ungasan (di bawah harga pasar)",
+   "title_en": "440 m² land on the main Bali Cliff road, Ungasan (below market price)",
+   "description": "Jarang ada luasan tanah kecil langsung di jalan utama Bali Cliff, Ungasan. Tanah 440 m² (12 × 37 m) berkontur datar, zona perumahan, hadap barat. Harga Rp8 jt/m², di bawah harga pasaran sekitar yang berkisar Rp10 jt/m². Cocok untuk villa, kantor, restoran, atau usaha lainnya. Siapa cepat dia dapat.",
+   "description_en": "A rare small plot directly on the main Bali Cliff road in Ungasan. 440 m² (12 × 37 m), flat, residential zone, west-facing. Priced at IDR 8M/m², below the surrounding market of around IDR 10M/m². Suitable for a villa, office, restaurant or other business. First come, first served.",
+   "price": 3520000000,
+   "currency": "IDR",
+   "price_text": "Rp3,52 Miliar",
+   "price_label": "Total 440 m²",
+   "price_lines": "Harga per m² | Total 440 m² | Harga pasaran sekitar",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 440,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "",
+   "zoning": "Perumahan (ITR)",
+   "location": {
+    "area": "Jl. Bali Cliff",
+    "district": "Ungasan",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Jl. Bali Cliff, Ungasan, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/YN9m1bZiuYpuKMm28"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-440-m2-di-jalan-utama-bali-cliff-ungasan/1.jpg?v=8ed21a59",
+    "https://baliareproperty.com/img/wm/tanah-440-m2-di-jalan-utama-bali-cliff-ungasan/2.jpg?v=7bdb462d",
+    "https://baliareproperty.com/img/wm/tanah-440-m2-di-jalan-utama-bali-cliff-ungasan/3.jpg?v=19191b28"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/tanah-440-m2-di-jalan-utama-bali-cliff-ungasan/1.jpg",
+    "https://baliareproperty.com/img/listing/tanah-440-m2-di-jalan-utama-bali-cliff-ungasan/2.jpg",
+    "https://baliareproperty.com/img/listing/tanah-440-m2-di-jalan-utama-bali-cliff-ungasan/3.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "440 m² (4,4 are)"
+    ],
+    [
+     "Dimensi",
+     "12 × 37 m"
+    ],
+    [
+     "Kontur",
+     "Datar"
+    ],
+    [
+     "Zona",
+     "Perumahan (ITR)"
+    ],
+    [
+     "Hadap",
+     "Barat"
+    ],
+    [
+     "Akses jalan",
+     "Jalan utama Bali Cliff"
+    ],
+    [
+     "Lokasi",
+     "Jl. Bali Cliff, Ungasan, Kuta Selatan"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
