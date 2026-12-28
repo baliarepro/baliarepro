@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-440-m2-di-jalan-utama-bali-cliff-ungasan": {
+    id: { t: "Dijual Tanah 440 m² di Jalan Utama Bali Cliff, Ungasan Bali", d: "Tanah 440 m² (12 × 37 m) di jalan utama Bali Cliff, datar, zona perumahan, hadap barat. Rp8 jt/m² (pasaran ±Rp10 jt), total Rp3,52 M. WhatsApp." },
+    en: { t: "440 m² Land for Sale on Main Bali Cliff Road, Ungasan, Bali", d: "440 m² (12 × 37 m) on the main Bali Cliff road, flat, residential zone, west-facing. IDR 8M/m² (market ±IDR 10M), total IDR 3.52B. WhatsApp." },
+    ru: { t: "Продажа участка 440 м² на главной дороге Бали Клифф, Унгасан", d: "Участок 440 м² (12 × 37 м) на главной дороге Бали Клифф, ровный, жилая зона, на запад. 8 млн IDR/м² (рынок ±10 млн), итого 3,52 млрд. WhatsApp." } },
   "tanah-270-m2-di-gita-kencana-jimbaran": {
     id: { t: "Dijual Tanah 270 m² di Gita Kencana, Jimbaran Bali (Potensi View Laut)", d: "Tanah 270 m² (16 × 17 m) zona akomodasi wisata di kompleks elite Gita Kencana, jalan paving 6 m, dekat AYANA & Four Seasons. Rp12 jt/m², total Rp3,24 M. WhatsApp." },
     en: { t: "270 m² Sea-View-Potential Land for Sale in Gita Kencana, Jimbaran", d: "270 m² plot (16 × 17 m), tourism zone, upscale Gita Kencana complex, 6 m paved road, near AYANA & Four Seasons. IDR 12M/m², total IDR 3.24B. WhatsApp." },
