@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-28T09:10:18.304Z",
+ "generated": "2026-12-29T04:36:49.785Z",
  "source": "https://baliareproperty.com/",
- "count": 110,
+ "count": 111,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -4056,7 +4056,7 @@
      "Jl. Lingkar Timur Unud, Jimbaran, Kuta Selatan"
     ]
    ],
-   "added": "",
+   "added": "2026-12-28",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -10062,6 +10062,97 @@
     ]
    ],
    "added": "2026-12-08",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "rumah-2-lantai-2-kamar-tidur-private-pool-di-jimbaran",
+   "url": "https://baliareproperty.com/listing/rumah-2-lantai-2-kamar-tidur-private-pool-di-jimbaran.html",
+   "url_en": "https://baliareproperty.com/en/listing/rumah-2-lantai-2-kamar-tidur-private-pool-di-jimbaran.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/rumah-2-lantai-2-kamar-tidur-private-pool-di-jimbaran.html",
+   "type": "house",
+   "offer": "sale",
+   "title": "Rumah 2 lantai 2 kamar tidur dengan private pool di Jimbaran",
+   "title_en": "2-storey, 2-bedroom house with private pool in Jimbaran",
+   "description": "Rumah 2 lantai dengan kolam renang pribadi 3 × 6 m di kawasan hunian yang nyaman di Jimbaran. Tanah 100 m², bangunan ±170 m², 2 kamar tidur, 3 kamar mandi, ruang keluarga, dan dapur. Langsung dari pemilik, dokumen lengkap: SHM atas nama pemilik dan IMB. Cocok untuk hunian pribadi atau investasi.",
+   "description_en": "Two-storey house with a 3 × 6 m private pool in a comfortable residential area of Jimbaran. Land 100 m², building ±170 m², 2 bedrooms, 3 bathrooms, living area and kitchen. Sold directly by the owner with complete documents: SHM in the owner's name and IMB. Suitable as a private residence or investment.",
+   "price": 1600000000,
+   "currency": "IDR",
+   "price_text": "Rp1,6 Miliar",
+   "price_label": "Harga",
+   "price_lines": "Harga",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 100,
+   "building_m2": 170,
+   "bedrooms": 2,
+   "bathrooms": 3,
+   "certificate": "SHM (freehold) atas nama pemilik",
+   "zoning": "",
+   "location": {
+    "area": "Jimbaran",
+    "district": "Kuta Selatan",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Jimbaran, Kuta Selatan, Kab. Badung, Bali",
+    "maps": ""
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/rumah-2-lantai-2-kamar-tidur-private-pool-di-jimbaran/1.jpg?v=3e25650f",
+    "https://baliareproperty.com/img/wm/rumah-2-lantai-2-kamar-tidur-private-pool-di-jimbaran/2.jpg?v=996e8fd0",
+    "https://baliareproperty.com/img/wm/rumah-2-lantai-2-kamar-tidur-private-pool-di-jimbaran/3.jpg?v=a4158de7"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/rumah-2-lantai-2-kamar-tidur-private-pool-di-jimbaran/1.jpg",
+    "https://baliareproperty.com/img/listing/rumah-2-lantai-2-kamar-tidur-private-pool-di-jimbaran/2.jpg",
+    "https://baliareproperty.com/img/listing/rumah-2-lantai-2-kamar-tidur-private-pool-di-jimbaran/3.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "100 m² (1 are)"
+    ],
+    [
+     "Luas bangunan",
+     "±170 m²"
+    ],
+    [
+     "Bangunan",
+     "2 lantai"
+    ],
+    [
+     "Kamar tidur",
+     "2"
+    ],
+    [
+     "Kamar mandi",
+     "3"
+    ],
+    [
+     "Kolam renang",
+     "Private pool 3 × 6 m"
+    ],
+    [
+     "Sertifikat",
+     "SHM (freehold) atas nama pemilik"
+    ],
+    [
+     "Izin",
+     "IMB ada"
+    ],
+    [
+     "Lokasi",
+     "Diberikan saat survei"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
