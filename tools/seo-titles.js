@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-kavling-124-m2-di-raya-kampial-kuta-selatan": {
+    id: { t: "Dijual Tanah Kavling Mulai 124 m² di Raya Kampial Kuta Selatan Bali", d: "Kavling SHM zona kuning mulai 124 m² di Jl. Batu Tandal Raya Kampial: datar, hadap selatan, jalan aspal 5 m, PLN & PDAM. Promo Rp575 jt/are, sisa 6. WhatsApp." },
+    en: { t: "Land Plots from 124 m² for Sale in Raya Kampial, South Kuta Bali", d: "SHM plots from 124 m², yellow zone, in Raya Kampial: flat, south-facing, 5 m asphalt road, power & water. Promo IDR 575M/are, only 6 left. WhatsApp." },
+    ru: { t: "Продажа участков от 124 м² в Райя Кампиал, Южная Кута, Бали", d: "Участки SHM от 124 м², жёлтая зона: ровные, на юг, асфальт 5 м, свет и вода. Акция 575 млн IDR/аре, осталось 6 участков. Пишите в WhatsApp." } },
   "rumah-2-lantai-2-kamar-tidur-private-pool-di-jimbaran": {
     id: { t: "Dijual Rumah 2 Lantai 2 KT dengan Private Pool di Jimbaran Bali", d: "Rumah 2 lantai, tanah 100 m², bangunan ±170 m², 2 KT 3 KM, kolam renang 3×6 m, SHM atas nama pemilik + IMB. Harga Rp1,6 M, langsung pemilik. WhatsApp." },
     en: { t: "2-Storey 2-Bedroom House with Private Pool for Sale in Jimbaran", d: "2-storey house, land 100 m², building ±170 m², 2 bed 3 bath, 3×6 m pool, SHM in owner's name + IMB. IDR 1.6B, direct from owner. WhatsApp." },
