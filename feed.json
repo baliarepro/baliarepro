@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-29T04:36:49.785Z",
+ "generated": "2026-12-29T05:59:03.381Z",
  "source": "https://baliareproperty.com/",
- "count": 111,
+ "count": 112,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -4057,6 +4057,107 @@
     ]
    ],
    "added": "2026-12-28",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-kavling-124-m2-di-raya-kampial-kuta-selatan",
+   "url": "https://baliareproperty.com/listing/tanah-kavling-124-m2-di-raya-kampial-kuta-selatan.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-kavling-124-m2-di-raya-kampial-kuta-selatan.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-kavling-124-m2-di-raya-kampial-kuta-selatan.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah kavling mulai 124 m² di Raya Kampial, Kuta Selatan",
+   "title_en": "Land plots from 124 m² in Raya Kampial, South Kuta",
+   "description": "Tanah kavling di kompleks perumahan Raya Kampial, Jl. Batu Tandal, Kuta Selatan. Tersedia hanya 6 kavling, luas mulai 124 m², lahan datar menghadap selatan. SHM, zona kuning (perumahan), jalan aspal 5 m, PLN & PDAM tersedia, siap bangun. Lingkungan perumahan dan kos. Harga promo Rp575 jt/are.",
+   "description_en": "Land plots in the Raya Kampial residential complex, Jl. Batu Tandal, South Kuta. Only 6 plots available, from 124 m², flat and south-facing. SHM, yellow (residential) zone, 5 m asphalt road, electricity & water available, ready to build. Residential and boarding-house area. Promo price IDR 575 million/are.",
+   "price": 713000000,
+   "currency": "IDR",
+   "price_text": "Rp713 jt",
+   "price_label": "Mulai (kavling 124 m²)",
+   "price_lines": "Harga promo per are | Mulai (kavling 124 m²)",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 124,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "SHM",
+   "zoning": "Kuning (perumahan)",
+   "location": {
+    "area": "Jl. Batu Tandal Raya Kampial",
+    "district": "Kuta Selatan",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Jl. Batu Tandal Raya Kampial, Kuta Selatan, Kab. Badung, Bali",
+    "maps": ""
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-kavling-124-m2-di-raya-kampial-kuta-selatan/1.jpg?v=461a29cf",
+    "https://baliareproperty.com/img/wm/tanah-kavling-124-m2-di-raya-kampial-kuta-selatan/2.jpg?v=1e8f5396",
+    "https://baliareproperty.com/img/wm/tanah-kavling-124-m2-di-raya-kampial-kuta-selatan/3.jpg?v=15f7f19c",
+    "https://baliareproperty.com/img/wm/tanah-kavling-124-m2-di-raya-kampial-kuta-selatan/4.jpg?v=1c90ff88",
+    "https://baliareproperty.com/img/wm/tanah-kavling-124-m2-di-raya-kampial-kuta-selatan/5.jpg?v=d54826c3",
+    "https://baliareproperty.com/img/wm/tanah-kavling-124-m2-di-raya-kampial-kuta-selatan/6.jpg?v=cb3488ae",
+    "https://baliareproperty.com/img/wm/tanah-kavling-124-m2-di-raya-kampial-kuta-selatan/7.jpg?v=c17819a6",
+    "https://baliareproperty.com/img/wm/tanah-kavling-124-m2-di-raya-kampial-kuta-selatan/8.jpg?v=b07e08c9"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/tanah-kavling-124-m2-di-raya-kampial-kuta-selatan/1.jpg",
+    "https://baliareproperty.com/img/listing/tanah-kavling-124-m2-di-raya-kampial-kuta-selatan/2.jpg",
+    "https://baliareproperty.com/img/listing/tanah-kavling-124-m2-di-raya-kampial-kuta-selatan/3.jpg",
+    "https://baliareproperty.com/img/listing/tanah-kavling-124-m2-di-raya-kampial-kuta-selatan/4.jpg",
+    "https://baliareproperty.com/img/listing/tanah-kavling-124-m2-di-raya-kampial-kuta-selatan/5.jpg",
+    "https://baliareproperty.com/img/listing/tanah-kavling-124-m2-di-raya-kampial-kuta-selatan/6.jpg",
+    "https://baliareproperty.com/img/listing/tanah-kavling-124-m2-di-raya-kampial-kuta-selatan/7.jpg",
+    "https://baliareproperty.com/img/listing/tanah-kavling-124-m2-di-raya-kampial-kuta-selatan/8.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "Mulai 124 m² per kavling"
+    ],
+    [
+     "Jumlah kavling",
+     "6 kavling tersedia"
+    ],
+    [
+     "Kontur",
+     "Datar, hadap selatan"
+    ],
+    [
+     "Sertifikat",
+     "SHM"
+    ],
+    [
+     "Zona",
+     "Kuning (perumahan)"
+    ],
+    [
+     "Akses jalan",
+     "Aspal, lebar 5 m"
+    ],
+    [
+     "Utilitas",
+     "PLN & PDAM tersedia"
+    ],
+    [
+     "Lingkungan",
+     "Perumahan dan kos"
+    ],
+    [
+     "Lokasi",
+     "Jl. Batu Tandal Raya Kampial, Kuta Selatan, Badung"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -10152,7 +10253,7 @@
      "Diberikan saat survei"
     ]
    ],
-   "added": "",
+   "added": "2026-12-29",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
