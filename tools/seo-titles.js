@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "rumah-2-lantai-2-kamar-tidur-private-pool-di-jimbaran": {
+    id: { t: "Dijual Rumah 2 Lantai 2 KT dengan Private Pool di Jimbaran Bali", d: "Rumah 2 lantai, tanah 100 m², bangunan ±170 m², 2 KT 3 KM, kolam renang 3×6 m, SHM atas nama pemilik + IMB. Harga Rp1,6 M, langsung pemilik. WhatsApp." },
+    en: { t: "2-Storey 2-Bedroom House with Private Pool for Sale in Jimbaran", d: "2-storey house, land 100 m², building ±170 m², 2 bed 3 bath, 3×6 m pool, SHM in owner's name + IMB. IDR 1.6B, direct from owner. WhatsApp." },
+    ru: { t: "Продажа двухэтажного дома с бассейном и 2 спальнями в Джимбаране", d: "Дом в 2 этажа, участок 100 м², дом ±170 м², 2 спальни, 3 ванные, бассейн 3×6 м, SHM на владельца + IMB. 1,6 млрд IDR, от владельца. WhatsApp." } },
   "tanah-350-m2-di-lingkar-timur-unud-jimbaran": {
     id: { t: "Dijual Tanah 350 m² Nempel Kampus Unud, Jimbaran Bali", d: "Tanah 350 m² datar di Jl. Lingkar Timur, menempel kampus Unud, zona perumahan, lingkungan kos elite. Rp8,5 jt/m², total Rp2,975 M. Cocok kos. WhatsApp." },
     en: { t: "350 m² Land for Sale next to Udayana University, Jimbaran, Bali", d: "Flat 350 m² plot on Jl. Lingkar Timur next to Udayana campus, residential zone, among upscale kos. IDR 8.5M/m², total IDR 2.975B. WhatsApp." },
