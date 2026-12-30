@@ -56,7 +56,18 @@
     ".card .cp .fx{font-size:12px;color:var(--muted)}" +
     ".card .cs{order:3;padding:8px 16px 0;flex-wrap:wrap;gap:4px 0;font-size:13.5px;color:var(--ink);font-weight:500}" +
     ".card .cs span{white-space:nowrap}.card .cs span:not(:last-child)::after{content:'·';margin:0 7px;color:var(--muted)}" +
-    "body:not(.cards-compact) .card .cv,body:not(.cards-compact) .card .cp,body:not(.cards-compact) .card .cs,body:not(.cards-compact) .card .cd{display:none!important}";
+    ".pcard{padding:0 0 16px;gap:0;display:flex;flex-direction:column;overflow:hidden;margin-top:0;transition:box-shadow .2s,transform .2s}" +
+    ".pcard:hover{box-shadow:0 10px 28px rgba(18,63,54,.13);transform:translateY(-2px)}" +
+    ".pcard>.cp,.pcard>.cs,.pcard>.card-top,.pcard>.actions{display:flex}" +
+    ".pcard>.card-top{order:4;padding:6px 16px 0;flex-direction:column;gap:0}" +
+    ".pcard .card-top>div{display:flex;flex-direction:column}.pcard .card-top>div>h4{order:1;font-size:19px;margin:6px 0 0;line-height:1.25}.pcard h4 a{color:inherit;text-decoration:none}.pcard h4 a:hover{text-decoration:underline}" +
+    ".pcard .eyebrow{order:2;font-size:11px;color:var(--muted);margin:4px 0 0}" +
+    ".pcard .pdesc{margin:8px 0 0;font-size:13.5px;color:var(--muted);line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}" +
+    ".pcard>.actions{order:5;padding:14px 16px 0;margin-top:auto;gap:8px;flex-wrap:wrap}" +
+    ".pcard .actions .btn{padding:9px 12px;font-size:13.5px;gap:6px}.pcard .actions .btn svg{width:16px;height:16px}.pcard .actions .btn.wa{flex:1 1 auto;justify-content:center}" +
+    ".pcard .cp .m{font-size:12.5px}" +
+    ".pcard.cf-out{display:none!important}" +
+    "body:not(.cards-compact) article.card .cv,body:not(.cards-compact) article.card .cp,body:not(.cards-compact) article.card .cs,body:not(.cards-compact) article.card .cd{display:none!important}";
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
   var txt = function (el) { return el ? el.textContent.replace(/\s+/g, " ").trim() : ""; };
@@ -197,6 +208,7 @@
     return parseFloat(v);
   }
   function priceOf(c) {
+    if (c.dataset.price) return +c.dataset.price; // kartu proyek developer
     var b = c.querySelector(".price > .hl b") || c.querySelector(".price > div:not(.sold-note) b");
     if (!b) return NaN;
     if (/us\$|usd/i.test(b.textContent)) { // harga utama dolar: pakai baris "Setara rupiah" untuk filter/urutan
@@ -216,6 +228,7 @@
   // Freehold / Leasehold (permintaan pemilik 20 Des 2026): dari judul, spesifikasi (label + isi) & label baris harga.
   // "Sewa …" (jangka panjang / per tahun) = leasehold, sama seperti versi EN/RU ("lease", "аренда"). Tanpa keterangan sewa = freehold.
   function tenureOf(c) {
+    if (c.classList.contains("pcard")) return c.dataset.ten || "";
     var t = txt(c.querySelector("h4")) + " " + [].map.call(c.querySelectorAll("dl.specs > div"), function (d) { return [].map.call(d.children, txt).join(" "); }).join(" ") + " " +
       [].map.call(c.querySelectorAll(".price small"), txt).join(" ");
     // estimasi pendapatan sewa harian (villa rental) bukan leasehold
@@ -227,9 +240,9 @@
     var free = /freehold|\bSHM\b|\bHGB\b|hak milik|собствен|\bjual\b|\bsale\b|продаж/i.test(t);
     return (free || !lease ? "f" : "") + (lease ? "l" : "");
   }
-  function bedsOf(c) { var s = specOf(c, /^(Kamar tidur|Bedrooms|Спальни)/i); var m = /\d+/.exec(s); return m ? +m[0] : NaN; }
+  function bedsOf(c) { if (c.dataset.beds !== undefined) return c.dataset.beds ? +c.dataset.beds : NaN; var s = specOf(c, /^(Kamar tidur|Bedrooms|Спальни)/i); var m = /\d+/.exec(s); return m ? +m[0] : NaN; }
 
-  var cards = [].slice.call(document.querySelectorAll("section.type article.card")).map(function (c, i) {
+  var cards = [].slice.call(document.querySelectorAll("section.type article.card, section.type .pcard")).map(function (c, i) {
     return { el: c, i: i, area: c.closest(".area"), ten: tenureOf(c), price: priceOf(c), land: landOf(c), beds: bedsOf(c), sold: c.classList.contains("sold") };
   });
   var areas = [].slice.call(document.querySelectorAll("section.type .area"));

@@ -91,7 +91,8 @@ function parseRp(t) {
 }
 
 (async () => {
-  const srcIndex = read("listings.html");
+  const PJC = require("./proyek-cards.js");
+  const srcIndex = PJC.stripProjects(read("listings.html")); // kartu proyek disisipkan ulang saat menulis katalog
   const srcInq = read("inquiry.html");
   const head = srcIndex.split("<head>")[1].split("</head>")[0]
     .replace(/<title>[\s\S]*?<\/title>\n?/, "").replace(/<!--seo-->[\s\S]*?<!--\/seo-->\n?/, "");
@@ -236,6 +237,7 @@ function parseRp(t) {
         .replace('<script type="text/plain">', "<script>");
     }
     html = setFlags(html, Object.fromEntries(LANGS.map((k) => [k, rel(file, langDir(k) + "listings.html")])), L);
+    html = PJC.injectProjects(html, L); // proyek developer → kategori Villa / Apartemen / Rumah
     write(file, html);
   }
 
