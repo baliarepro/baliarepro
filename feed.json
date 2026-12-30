@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-29T05:59:03.381Z",
+ "generated": "2026-12-30T05:06:58.573Z",
  "source": "https://baliareproperty.com/",
- "count": 112,
+ "count": 113,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -4157,7 +4157,7 @@
      "Jl. Batu Tandal Raya Kampial, Kuta Selatan, Badung"
     ]
    ],
-   "added": "",
+   "added": "2026-12-29",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -4257,6 +4257,99 @@
     ]
    ],
    "added": "2026-12-23",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-320-m2-2-shm-di-goa-gong-ungasan",
+   "url": "https://baliareproperty.com/listing/tanah-320-m2-2-shm-di-goa-gong-ungasan.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-320-m2-2-shm-di-goa-gong-ungasan.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-320-m2-2-shm-di-goa-gong-ungasan.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 320 m² (2 SHM) di Goa Gong, Ungasan",
+   "title_en": "320 m² land (2 SHM titles) in Goa Gong, Ungasan",
+   "description": "Tanah 320 m² (20 × 16 m) berkontur datar di kawasan Goa Gong, Ungasan, Kuta Selatan, terdiri dari 2 SHM. Zona perumahan (ITR), akses jalan 5 m, kompleks one gate system di lingkungan villa. Dekat pantai dan pusat perbelanjaan. Cocok dibangun 2 unit villa komersial atau hunian pribadi.",
+   "description_en": "Flat 320 m² land (20 × 16 m) in the Goa Gong area of Ungasan, South Kuta, made up of 2 SHM titles. Residential zone (ITR), 5 m road access, one-gate complex in a villa neighbourhood. Close to beaches and shopping. Suitable for 2 commercial villas or a private home.",
+   "price": 2080000000,
+   "currency": "IDR",
+   "price_text": "Rp2,08 Miliar",
+   "price_label": "Total 320 m²",
+   "price_lines": "Harga per m² | Total 320 m²",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 320,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "2 SHM",
+   "zoning": "Perumahan (ITR)",
+   "location": {
+    "area": "Goa Gong",
+    "district": "Ungasan",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Goa Gong, Ungasan, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/NvxhCm9ESRJ2YZB98"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-320-m2-2-shm-di-goa-gong-ungasan/1.jpg?v=df9f415a",
+    "https://baliareproperty.com/img/wm/tanah-320-m2-2-shm-di-goa-gong-ungasan/2.jpg?v=601e195b",
+    "https://baliareproperty.com/img/wm/tanah-320-m2-2-shm-di-goa-gong-ungasan/3.jpg?v=6b8a0e3c",
+    "https://baliareproperty.com/img/wm/tanah-320-m2-2-shm-di-goa-gong-ungasan/4.jpg?v=27f5d53f"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/tanah-320-m2-2-shm-di-goa-gong-ungasan/1.jpg",
+    "https://baliareproperty.com/img/listing/tanah-320-m2-2-shm-di-goa-gong-ungasan/2.jpg",
+    "https://baliareproperty.com/img/listing/tanah-320-m2-2-shm-di-goa-gong-ungasan/3.jpg",
+    "https://baliareproperty.com/img/listing/tanah-320-m2-2-shm-di-goa-gong-ungasan/4.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "320 m² (3,2 are)"
+    ],
+    [
+     "Dimensi",
+     "20 × 16 m"
+    ],
+    [
+     "Sertifikat",
+     "2 SHM"
+    ],
+    [
+     "Kontur",
+     "Datar"
+    ],
+    [
+     "Zona",
+     "Perumahan (ITR)"
+    ],
+    [
+     "Akses jalan",
+     "Lebar 5 m"
+    ],
+    [
+     "Keamanan",
+     "One gate system"
+    ],
+    [
+     "Lingkungan",
+     "Villa"
+    ],
+    [
+     "Lokasi",
+     "Goa Gong, Ungasan, Kuta Selatan"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
