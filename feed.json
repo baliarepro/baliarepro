@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-30T05:06:58.573Z",
+ "generated": "2026-12-30T05:47:21.516Z",
  "source": "https://baliareproperty.com/",
- "count": 113,
+ "count": 114,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -4349,7 +4349,7 @@
      "Goa Gong, Ungasan, Kuta Selatan"
     ]
    ],
-   "added": "",
+   "added": "2026-12-30",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -7297,6 +7297,103 @@
     ]
    ],
    "added": "2026-12-13",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "villa-baru-4-kamar-tidur-3-lantai-rooftop-di-ungasan",
+   "url": "https://baliareproperty.com/listing/villa-baru-4-kamar-tidur-3-lantai-rooftop-di-ungasan.html",
+   "url_en": "https://baliareproperty.com/en/listing/villa-baru-4-kamar-tidur-3-lantai-rooftop-di-ungasan.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/villa-baru-4-kamar-tidur-3-lantai-rooftop-di-ungasan.html",
+   "type": "villa",
+   "offer": "sale",
+   "title": "Villa baru 4 kamar tidur 3 lantai + rooftop di Ungasan",
+   "title_en": "New 4-bedroom 3-storey villa with rooftop in Ungasan",
+   "description": "Villa baru bergaya modern minimalis di Desa Ungasan, Kuta Selatan, di kawasan deretan villa yang berkembang pesat. 3 lantai + rooftop, tanah 112 m², bangunan 290 m², 4 kamar tidur dengan kamar mandi dalam + 1 toilet tamu, kolam renang pribadi, garasi, free kitchen set. PDAM, listrik, dan WiFi sudah terpasang. SHM. Cocok untuk hunian pribadi atau bisnis sewa villa.",
+   "description_en": "New modern minimalist villa in Ungasan village, South Kuta, in a fast-growing villa area. 3 storeys + rooftop, land 112 m², building 290 m², 4 en-suite bedrooms + 1 guest toilet, private pool, garage, free kitchen set. Mains water, electricity and WiFi installed. SHM. Suitable as a private home or a villa rental business.",
+   "price": 2350000000,
+   "currency": "IDR",
+   "price_text": "Rp2,35 Miliar",
+   "price_label": "Harga (nego tipis)",
+   "price_lines": "Harga (nego tipis)",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 112,
+   "building_m2": 290,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "certificate": "SHM",
+   "zoning": "",
+   "location": {
+    "area": "Ungasan",
+    "district": "Kuta Selatan",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Ungasan, Kuta Selatan, Kab. Badung, Bali",
+    "maps": ""
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/villa-baru-4-kamar-tidur-3-lantai-rooftop-di-ungasan/1.jpg?v=a705f58c",
+    "https://baliareproperty.com/img/wm/villa-baru-4-kamar-tidur-3-lantai-rooftop-di-ungasan/2.jpg?v=ce5f658e",
+    "https://baliareproperty.com/img/wm/villa-baru-4-kamar-tidur-3-lantai-rooftop-di-ungasan/3.jpg?v=5cdf45dc",
+    "https://baliareproperty.com/img/wm/villa-baru-4-kamar-tidur-3-lantai-rooftop-di-ungasan/4.jpg?v=3a090a97"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/villa-baru-4-kamar-tidur-3-lantai-rooftop-di-ungasan/1.jpg",
+    "https://baliareproperty.com/img/listing/villa-baru-4-kamar-tidur-3-lantai-rooftop-di-ungasan/2.jpg",
+    "https://baliareproperty.com/img/listing/villa-baru-4-kamar-tidur-3-lantai-rooftop-di-ungasan/3.jpg",
+    "https://baliareproperty.com/img/listing/villa-baru-4-kamar-tidur-3-lantai-rooftop-di-ungasan/4.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "112 m²"
+    ],
+    [
+     "Luas bangunan",
+     "290 m²"
+    ],
+    [
+     "Bangunan",
+     "3 lantai + rooftop"
+    ],
+    [
+     "Kamar tidur",
+     "4 (semua kamar mandi dalam)"
+    ],
+    [
+     "Kamar mandi",
+     "4 + 1 toilet tamu"
+    ],
+    [
+     "Kolam renang",
+     "Private pool"
+    ],
+    [
+     "Fasilitas",
+     "Garasi, free kitchen set"
+    ],
+    [
+     "Utilitas",
+     "PDAM, listrik, WiFi terpasang"
+    ],
+    [
+     "Sertifikat",
+     "SHM"
+    ],
+    [
+     "Lokasi",
+     "Diberikan saat survei"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
