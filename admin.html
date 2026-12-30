@@ -91,15 +91,117 @@ code{background:var(--green-soft);padding:1px 5px;border-radius:5px;font-size:14
 .st h3{margin:0;font-size:15px}.st .err{color:var(--red);font-size:13px}
 .rem{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
 .rem p{margin:0;flex:1;font-size:15px}
-#st-dot{color:var(--red);font-size:20px;line-height:0}
+
+/* ===== Tampilan baru (30 Des 2026): beranda, bar bawah, daftar ringkas, status ringkas ===== */
+:root{--bg:#F4F1EA;--line:#ECE6DA;--soft:#F0EBE1}
+@media (prefers-color-scheme:dark){:root{--bg:#0B1814;--line:#22362D;--soft:#1A2D25}}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
+header{position:sticky;top:0;z-index:20;background:var(--bg);margin:0 -16px 10px;padding:10px 16px;border-bottom:1px solid transparent}
+header.sc{border-bottom-color:var(--line)}
+header img{width:36px;height:36px;border-radius:10px}
+header h1{font-size:18px}
+.menu{position:relative}
+.menu summary{list-style:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--surface);display:grid;place-items:center;font-size:20px;cursor:pointer;color:var(--muted)}
+.menu summary::-webkit-details-marker{display:none}
+.menu[open] .pop{display:grid}
+.pop{display:none;position:absolute;right:0;top:46px;min-width:220px;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 40px rgba(0,0,0,.18);padding:6px;gap:2px;z-index:30}
+.pop a,.pop button{display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:10px;border:0;background:transparent;color:var(--ink);font:600 15px inherit;font-family:inherit;text-decoration:none;cursor:pointer;text-align:left}
+.pop a:hover,.pop button:hover{background:var(--soft)}
+.pop .gd{color:var(--gold-ink)}
+/* Bar navigasi bawah */
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:25;margin:0;border:0;border-top:1px solid var(--line);background:var(--surface);display:flex;justify-content:space-around;align-items:flex-start;padding:8px 6px calc(8px + env(safe-area-inset-bottom));gap:0;box-shadow:0 -6px 20px rgba(0,0,0,.05)}
+.tabs button{flex:1;max-width:96px;display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px 2px;margin:0;border:0;color:var(--muted);font:600 11.5px Inter,system-ui,sans-serif;position:relative}
+.tabs button .i{font-size:21px;line-height:1;filter:grayscale(1);opacity:.55}
+.tabs button[aria-selected="true"]{color:var(--green);border:0}
+.tabs button[aria-selected="true"] .i{filter:none;opacity:1}
+.tabs button.plus .i{width:50px;height:50px;margin:-24px 0 0;border-radius:50%;background:var(--gold);color:#1C2421;display:grid;place-items:center;font-size:28px;font-weight:700;filter:none;opacity:1;box-shadow:0 6px 18px rgba(217,164,65,.45)}
+.tabs .dot{position:absolute;top:0;right:calc(50% - 18px);width:9px;height:9px;border-radius:50%;background:var(--red)}
+.tabs .dot[hidden]{display:none}
+@media (min-width:900px){.tabs{left:50%;right:auto;transform:translateX(-50%);bottom:14px;width:560px;border:1px solid var(--line);border-radius:22px;padding-bottom:8px}}
+/* Beranda */
+.hi{font-size:23px;font-weight:800;letter-spacing:-.02em;margin:2px 0 2px}
+.kpi{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+@media (min-width:700px){.kpi{grid-template-columns:repeat(4,1fr)}}
+.k{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px}
+.k small{font-size:12px;color:var(--muted);font-weight:600}
+.k b{display:block;font-size:28px;font-weight:800;letter-spacing:-.03em;margin-top:2px;line-height:1.15}
+.k i{font-style:normal;font-size:12px;color:#1A8D4A;font-weight:700}
+.k.dark{background:#123F36;color:#F6F2EA;border-color:#123F36}.k.dark small{color:#b9cdc5}.k.dark i{color:#e8c984}
+.sh{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:22px 2px 8px;font-weight:700}
+.grp{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.grp>*+*{border-top:1px solid var(--soft)}
+.todo{display:flex;align-items:center;gap:12px;padding:12px 14px;font-size:15px;font-weight:600;cursor:pointer;width:100%;border:0;background:transparent;color:var(--ink);font-family:inherit;text-align:left}
+.todo .ic{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-size:17px;flex:none;background:var(--soft)}
+.todo .tx{flex:1;min-width:0}.todo .tx small{display:block;font-size:12px;color:var(--muted);font-weight:500}
+.todo .n{background:var(--red);color:#fff;font-size:12px;font-weight:800;border-radius:999px;padding:3px 9px}
+.todo .n.g{background:var(--gold);color:#1C2421}.todo .n.ok{background:var(--green-soft);color:var(--green)}
+.todo .ch{color:var(--muted);font-size:20px;opacity:.6}
+.chan{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.chan button{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 4px 9px;text-align:center;font:600 11.5px Inter,system-ui,sans-serif;color:var(--muted);position:relative;cursor:pointer}
+.chan button .e{font-size:21px;display:block;margin-bottom:3px}
+.chan button:after{content:"";position:absolute;top:8px;right:8px;width:8px;height:8px;border-radius:50%;background:#1A8D4A}
+.chan button.bad:after{background:var(--red)}.chan button.off:after{background:var(--gold)}
+/* Iklan: chip filter + baris ringkas */
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -16px 8px;padding:0 16px}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 13px;font:700 13px Inter,system-ui,sans-serif;cursor:pointer}
+.chips button i{font-style:normal;color:var(--muted);font-weight:600;margin-left:4px}
+.chips button[aria-pressed="true"]{background:var(--green);color:var(--bg);border-color:var(--green)}
+.chips button[aria-pressed="true"] i{color:inherit;opacity:.7}
+.tools input,#wq{border-radius:14px;background:var(--surface)}
+.list{gap:8px}
+.item{grid-template-columns:58px 1fr auto;align-items:center;gap:12px;padding:10px;border-radius:16px;border-color:var(--line)}
+.item .thumb{width:58px;height:58px;border-radius:12px}
+.item h3{font-size:14.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.item .meta{margin:3px 0 0;font-size:12.5px;align-items:center;gap:3px 9px}
+.item .meta .pr{font-weight:700;color:var(--green)}
+.item .more{width:40px;height:40px;border-radius:50%;border:0;background:transparent;color:var(--muted);font-size:22px;cursor:pointer}
+.item .more:hover{background:var(--soft)}
+.sd{display:inline-block;width:8px;height:8px;border-radius:50%;background:#1A8D4A}
+.sd.off{background:var(--red)}.sd.sold{background:var(--gold)}
+/* Lembar aksi */
+#sheet{width:100%;max-width:560px;margin:auto auto 0;border-radius:24px 24px 0 0;padding:10px 14px calc(18px + env(safe-area-inset-bottom))}
+@media (min-width:600px){#sheet{margin:auto;border-radius:24px}}
+#sheet .gr{width:42px;height:5px;border-radius:9px;background:var(--line);margin:0 auto 12px}
+#sheet h2{font-size:15px;margin:0 4px 6px;line-height:1.35}
+#sheet .act{display:flex;gap:12px;align-items:center;width:100%;padding:13px 6px;border:0;border-top:1px solid var(--soft);background:transparent;color:var(--ink);font:600 15.5px Inter,system-ui,sans-serif;cursor:pointer;text-decoration:none;text-align:left}
+#sheet .act.r{color:var(--red)}#sheet .act.g{color:var(--gold-ink)}
+#sheet .act span{width:26px;text-align:center}
+/* Status ringkas */
+.sr>summary{list-style:none;display:flex;align-items:center;gap:10px;padding:12px 14px;cursor:pointer;font-size:14.5px}
+.sr>summary::-webkit-details-marker{display:none}
+.sr>summary b{flex:1;font-weight:600}.sr>summary small{color:var(--muted);font-size:12px;text-align:right}
+.sr>summary:after{content:"›";color:var(--muted);font-size:18px;transition:transform .15s}
+.sr[open]>summary:after{transform:rotate(90deg)}
+.sr .bd{padding:0 14px 12px 32px;font-size:13.5px;color:var(--muted)}
+.sr .bd .err{color:var(--red)}
+.dt{width:10px;height:10px;border-radius:50%;background:#1A8D4A;flex:none}.dt.bad{background:var(--red)}.dt.off{background:var(--gold)}
+.sec{background:var(--surface);border:1px solid var(--line);border-radius:18px;margin-top:10px}
+.sec>summary{list-style:none;display:flex;align-items:center;gap:10px;padding:14px;cursor:pointer;font-weight:700;font-size:15px}
+.sec>summary::-webkit-details-marker{display:none}
+.sec>summary .n{margin-left:auto;font-size:12px;font-weight:800;border-radius:999px;padding:3px 9px;background:var(--green-soft);color:var(--green)}
+.sec>summary .n.r{background:var(--red);color:#fff}
+.sec>summary:after{content:"›";color:var(--muted);font-size:18px;margin-left:6px;transition:transform .15s}
+.sec>summary .n~*{}
+.sec[open]>summary:after{transform:rotate(90deg)}
+.sec>.in{padding:0 12px 12px}
+.sec .st,.sec .rem{border-radius:12px}
+.st{border-radius:14px}
 @media (max-width:520px){.grid2{grid-template-columns:1fr auto}.grid2 input:first-child{grid-column:1/-1}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <div class="brand"><img src="/icon-192.png" alt=""><div><h1>Admin Iklan</h1><div class="muted">baliareproperty.com</div></div></div>
-    <div class="row" style="gap:6px;margin:0"><a class="btn gold small" href="https://claude.ai/artifact/2aNro3XL7bpBQnN23DvgHS" target="_blank" rel="noopener" title="Leads, follow-up, transaksi &amp; komisi (data pribadi di akun Claude)">Bali Are Agen</a><a class="btn ghost small" href="/">Website</a><button class="btn ghost small" id="logout" hidden>Keluar</button></div>
+    <div class="brand"><img src="/icon-192.png" alt=""><div><h1 id="hd-t">Beranda</h1><div class="muted" id="hd-s">Admin · Bali Are Property</div></div></div>
+    <details class="menu" id="menu"><summary aria-label="Menu">⋯</summary><div class="pop">
+      <a class="gd" href="https://claude.ai/artifact/2aNro3XL7bpBQnN23DvgHS" target="_blank" rel="noopener" title="Leads, follow-up, transaksi &amp; komisi (data pribadi di akun Claude)">📒 Bali Are Agen</a>
+      <a href="/">🌐 Buka website</a>
+      <a href="/listings.html" target="_blank" rel="noopener">🏷️ Katalog listing</a>
+      <button type="button" id="reload">↻ Muat ulang data</button>
+      <button type="button" id="logout" hidden>🚪 Keluar</button>
+    </div></details>
   </header>
 
   <!-- Login -->
@@ -124,22 +226,40 @@ code{background:var(--green-soft);padding:1px 5px;border-radius:5px;font-size:14
 
   <!-- Daftar iklan -->
   <section id="app" hidden>
-    <div class="tabs" role="tablist">
-      <button role="tab" data-tab="ads" aria-selected="true">Iklan</button>
-      <button role="tab" data-tab="wa" aria-selected="false">Bagikan ke Grup WA</button>
-      <button role="tab" data-tab="new" aria-selected="false">+ Iklan baru</button>
-      <button role="tab" data-tab="st" aria-selected="false">Status <span id="st-dot" hidden>•</span></button>
-    </div>
-    <div id="tab-ads">
-    <div class="tools">
-      <input id="q" type="search" placeholder="Cari judul atau lokasi…">
-      <div class="seg" role="group" aria-label="Filter status">
-        <button data-s="all" aria-pressed="true">Semua</button>
-        <button data-s="on" aria-pressed="false">Tampil</button>
-        <button data-s="off" aria-pressed="false">Turun</button>
+    <nav class="tabs" role="tablist" aria-label="Menu admin">
+      <button role="tab" data-tab="home" aria-selected="true"><span class="i">🏠</span>Beranda</button>
+      <button role="tab" data-tab="ads" aria-selected="false"><span class="i">🏷️</span>Iklan</button>
+      <button role="tab" data-tab="new" aria-selected="false" class="plus"><span class="i">+</span>Baru</button>
+      <button role="tab" data-tab="wa" aria-selected="false"><span class="i">💬</span>Grup WA</button>
+      <button role="tab" data-tab="st" aria-selected="false"><span class="i">📊</span>Status<span id="st-dot" class="dot" hidden></span></button>
+    </nav>
+    <div id="tab-home">
+      <div class="hi" id="h-hi">Halo, Pak Bagoes</div>
+      <div class="muted" id="h-sub">Memuat…</div>
+      <div class="kpi" id="h-kpi"></div>
+      <div class="sh">Perlu tindakan</div>
+      <div class="grp" id="h-todo"><div class="todo"><span class="tx muted">Memuat…</span></div></div>
+      <div class="sh">Kanal otomatis</div>
+      <div class="chan" id="h-chan"></div>
+      <div class="sh">Pintasan</div>
+      <div class="grp">
+        <button class="todo" data-go="new"><span class="ic">➕</span><span class="tx">Tambah iklan baru<small>Tempel teks listing dari WA, foto otomatis dari Drive</small></span><span class="ch">›</span></button>
+        <button class="todo" data-go="st" data-open="sec-pop"><span class="ic">🏆</span><span class="tx">Listing terpopuler &amp; pengunjung<small>Laporan dibuat tiap Senin pagi</small></span><span class="ch">›</span></button>
+        <a class="todo" href="https://claude.ai/artifact/2aNro3XL7bpBQnN23DvgHS" target="_blank" rel="noopener" style="text-decoration:none"><span class="ic">📒</span><span class="tx">Bali Are Agen<small>Leads, follow-up, transaksi &amp; komisi</small></span><span class="ch">›</span></a>
       </div>
     </div>
-    <p class="muted" id="summary"></p>
+    <div id="tab-ads" hidden>
+    <div class="tools"><input id="q" type="search" placeholder="🔍  Cari judul atau lokasi…"></div>
+    <div class="chips" id="tchips" role="group" aria-label="Jenis properti"></div>
+    <div class="chips" role="group" aria-label="Filter status">
+      <button data-s="all" aria-pressed="true">Semua</button>
+      <button data-s="on" aria-pressed="false">Tampil</button>
+      <button data-s="off" aria-pressed="false">Diturunkan</button>
+      <button data-s="sold" aria-pressed="false">Terjual</button>
+      <button data-s="drop" aria-pressed="false">Harga turun</button>
+      <button data-s="chk" aria-pressed="false">Perlu dicek</button>
+    </div>
+    <p class="muted" id="summary" style="margin:4px 2px 8px;font-size:13px"></p>
     <div class="list" id="list"></div>
     <div class="note">Iklan baru bisa ditambah di tab <b>+ Iklan baru</b>. Perubahan <b>status Terjual</b> tetap lewat chat dengan Claude. Teks yang diedit/ditambah di sini langsung tampil di versi Indonesia; versi English/Русский dan judul Google ikut dirapikan oleh Claude.</div>
     </div>
@@ -149,16 +269,17 @@ code{background:var(--green-soft);padding:1px 5px;border-radius:5px;font-size:14
       <div class="row" style="margin-top:16px"><button class="btn primary" id="n-save" type="button">Tayangkan iklan</button><button class="btn ghost" id="n-reset" type="button">Kosongkan</button></div>
     </div>
     <div id="tab-st" hidden>
-      <p class="muted">Kondisi posting otomatis (Instagram, Threads, Facebook) dan hal yang perlu Bapak kerjakan. Data diambil dari GitHub saat tab ini dibuka.</p>
-      <div class="list" id="stlist"></div>
-      <h2>Cek ketersediaan</h2>
-      <p class="muted">Listing yang sudah tayang ≥30 hari sejak tayang atau konfirmasi terakhir. Tanyakan ke pemilik properti: masih tersedia &amp; harga sama? Bila ya, tekan "Masih tersedia ✓". Bila berubah: Edit (ubah harga) atau Turunkan di tab Iklan.</p>
-      <div class="list" id="chklist"><p class="muted">Memuat…</p></div>
-      <h2>Pengingat untuk Bapak</h2>
-      <div class="list" id="remlist"></div>
-      <div class="note" style="margin-top:18px"><b>Bali Are Agen</b>: catatan leads, follow-up WA, transaksi sampai AJB, sewa, dan komisi ada di aplikasi terpisah yang datanya tersimpan pribadi di akun Claude Bapak (tidak di website). <a href="https://claude.ai/artifact/2aNro3XL7bpBQnN23DvgHS" target="_blank" rel="noopener">Buka Bali Are Agen →</a></div>
-      <h2 style="margin-top:22px">Listing terpopuler</h2>
-      <div class="list" id="poplist"><p class="muted">Laporan dibuat tiap Senin pagi.</p></div>
+      <div class="sh" style="margin-top:4px">Posting otomatis</div>
+      <div class="grp" id="stlist"></div>
+      <div id="stextra"></div>
+      <p class="muted" style="font-size:12.5px;margin:8px 4px 0">Ketuk baris untuk detail &amp; error. Hijau = lancar, merah = ada masalah (Claude juga mengabari lewat laporan harian), kuning = belum aktif / manual.</p>
+      <details class="sec" id="sec-rem"><summary>📌 Pengingat untuk Bapak<span class="n" id="n-rem">0</span></summary><div class="in"><div class="list" id="remlist"></div></div></details>
+      <details class="sec" id="sec-chk"><summary>🔎 Cek ketersediaan<span class="n" id="n-chk">0</span></summary><div class="in">
+        <p class="muted">Listing yang sudah tayang ≥30 hari sejak tayang atau konfirmasi terakhir. Tanyakan ke pemilik properti: masih tersedia &amp; harga sama? Bila ya, tekan "Masih tersedia ✓". Bila berubah: Edit (untuk harga) atau Turunkan (bila sudah laku).</p>
+        <div class="list" id="chklist"><p class="muted">Memuat…</p></div></div></details>
+      <details class="sec" id="sec-tt"><summary>🎵 Video &amp; caption TikTok<span class="n" id="n-tt">0</span></summary><div class="in"><div class="list" id="ttlist"><p class="muted">Memuat…</p></div></div></details>
+      <details class="sec" id="sec-pop"><summary>🏆 Listing terpopuler &amp; pengunjung</summary><div class="in"><div class="list" id="poplist"><p class="muted">Laporan dibuat tiap Senin pagi.</p></div></div></details>
+      <div class="note" style="margin-top:14px"><b>Bali Are Agen</b>: catatan leads, follow-up WA, transaksi sampai AJB, sewa, dan komisi ada di aplikasi terpisah yang datanya tersimpan pribadi di akun Claude Bapak (tidak di website). Buka lewat menu ⋯ di kanan atas.</div>
     </div>
     <div id="tab-wa" hidden>
       <p class="muted">Tekan tombol grup → WhatsApp terbuka dengan pesan siap kirim → pilih grup itu → Kirim. Tombol berubah jadi ✓ supaya tidak dobel. Link otomatis tampil dengan foto.</p>
@@ -174,6 +295,9 @@ code{background:var(--green-soft);padding:1px 5px;border-radius:5px;font-size:14
     </div>
   </section>
 </div>
+
+<dialog id="sheet" aria-label="Aksi iklan"><div class="gr"></div><h2 id="sh-t"></h2><div id="sh-b"></div>
+  <button class="act" type="button" data-sa="close" style="justify-content:center;color:var(--muted)">Tutup</button></dialog>
 
 <dialog id="dlg">
   <form method="dialog" id="form">
@@ -255,7 +379,7 @@ code{background:var(--green-soft);padding:1px 5px;border-radius:5px;font-size:14
       var slug = a.getAttribute("href").replace(/^listing\//, "").replace(/\.html$/, "");
       var sec = c.closest("section.type"), area = c.closest(".area");
       return { slug: slug, title: txt($("h4", c)), eyebrow: txt($(".eyebrow", c)),
-        type: sec ? txt($("h2", sec)) : "", area: area ? txt($(".area-head h3", area)) : "",
+        type: sec ? txt($("h2", sec)) : "", ptype: sec ? sec.getAttribute("data-type") || "" : "", area: area ? txt($(".area-head h3", area)) : "",
         off: c.getAttribute("data-status") === "hidden", sold: c.classList.contains("sold"),
         price: txt($(".price .hl b", c) || $(".price b", c)),
         prices: $$(".price > div", c).map(function (d) { return [txt($("small", d)), txt($("b", d))]; }),
@@ -267,26 +391,35 @@ code{background:var(--green-soft);padding:1px 5px;border-radius:5px;font-size:14
   // ---------- Daftar ----------
   var EYE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  var tfilter = "all", ATYPES = [["all", "Semua"], ["tanah", "Tanah"], ["villa", "Villa"], ["rumah", "Rumah"], ["komersial", "Komersial"]];
+  function isDrop(it) { var m = meta[it.slug] || {}; return !!(m.drop && m.drop.at && Date.now() - Date.parse(m.drop.at) < 30 * 864e5); }
   function render() {
-    var q = $("#q").value.toLowerCase().trim();
+    var q = $("#q").value.toLowerCase().trim(), stale = {};
+    if (filter === "chk") staleList().forEach(function (x) { stale[x.it.slug] = 1; });
     var shown = items.filter(function (it) {
-      if (filter === "on" && it.off) return false;
+      if (tfilter !== "all" && it.ptype !== tfilter) return false;
+      if (filter === "on" && (it.off || it.sold)) return false;
       if (filter === "off" && !it.off) return false;
+      if (filter === "sold" && !it.sold) return false;
+      if (filter === "drop" && !isDrop(it)) return false;
+      if (filter === "chk" && !stale[it.slug]) return false;
       return !q || (it.title + " " + it.eyebrow + " " + it.area + " " + it.type).toLowerCase().indexOf(q) >= 0;
     });
-    var on = items.filter(function (i) { return !i.off; }).length;
-    $("#summary").textContent = items.length + " iklan · " + on + " tampil · " + (items.length - on) + " diturunkan";
+    var on = items.filter(function (i) { return !i.off && !i.sold; }).length, off = items.filter(function (i) { return i.off; }).length, sold = items.filter(function (i) { return i.sold && !i.off; }).length;
+    if (!$("#tab-ads").hidden) $("#hd-s").textContent = items.length + " iklan · " + on + " tampil";
+    $("#summary").textContent = shown.length === items.length ? "Menampilkan semua " + items.length + " iklan" : "Menampilkan " + shown.length + " dari " + items.length + " iklan";
+    $("#tchips").innerHTML = ATYPES.map(function (t) {
+      var n = t[0] === "all" ? items.length : items.filter(function (i) { return i.ptype === t[0]; }).length;
+      return n || t[0] === "all" ? '<button data-t="' + t[0] + '" aria-pressed="' + (tfilter === t[0]) + '">' + t[1] + '<i>' + n + '</i></button>' : "";
+    }).join("");
     $("#list").innerHTML = shown.map(function (it) {
+      var st = it.off ? ["off", "Diturunkan"] : it.sold ? ["sold", "Terjual"] : ["", "Tampil"];
       return '<div class="item' + (it.off ? " off" : "") + '" data-slug="' + it.slug + '">' +
         '<img class="thumb" loading="lazy" alt="" src="/img/listing/' + it.slug + '/1.jpg" onerror="this.style.visibility=\'hidden\'">' +
-        '<div><h3>' + esc(it.title) + '</h3><div class="meta"><span>' + esc(it.eyebrow) + '</span><span>' + esc(it.price) + '</span>' +
+        '<div style="min-width:0"><h3>' + esc(it.title) + '</h3><div class="meta"><span class="pr">' + esc(it.price) + '</span><span>' + esc(it.eyebrow.split("·").pop().trim()) + '</span>' +
         '<span class="eye" data-eye="' + it.slug + '">' + EYE + '<b>–</b></span>' +
-        (it.off ? '<span class="pill off">Diturunkan</span>' : it.sold ? '<span class="pill sold">Terjual</span>' : '<span class="pill">Tampil</span>') + '</div>' +
-        '<div class="row">' +
-        (it.off ? '<button class="btn gold small" data-act="show">Tampilkan lagi</button>' : '<button class="btn danger small" data-act="hide">Turunkan</button>') +
-        '<button class="btn ghost small" data-act="edit">Edit</button>' +
-        '<a class="btn ghost small" target="_blank" rel="noopener" href="/listing/' + it.slug + '.html">Lihat</a>' +
-        '</div></div></div>';
+        '<span class="sd ' + st[0] + '" title="' + st[1] + '"></span>' + (st[0] ? '<span class="pill ' + st[0] + '">' + st[1] + '</span>' : "") + (isDrop(it) ? '<span class="pill new">↓ Harga turun</span>' : "") + '</div></div>' +
+        '<button class="more" type="button" data-act="menu" aria-label="Aksi untuk ' + esc(it.title) + '">⋮</button></div>';
     }).join("") || '<p class="muted">Tidak ada iklan yang cocok.</p>';
     loadViews(shown);
   }
@@ -912,16 +1045,40 @@ code{background:var(--green-soft);padding:1px 5px;border-radius:5px;font-size:14
   }
 
   // ---------- Event ----------
+  var sheetSlug = null;
+  function openSheet(slug) {
+    var it = items.filter(function (i) { return i.slug === slug; })[0]; if (!it) return;
+    sheetSlug = slug;
+    $("#sh-t").textContent = it.title;
+    var A = function (k, ic, t, cls) { return '<button class="act' + (cls ? " " + cls : "") + '" type="button" data-sa="' + k + '"><span>' + ic + '</span>' + t + '</button>'; };
+    $("#sh-b").innerHTML = A("edit", "✏️", "Edit iklan") +
+      (!it.off && !it.sold ? A("wa", "💬", "Bagikan ke grup WA") + A("ok", "✅", "Masih tersedia (konfirmasi)") : "") +
+      '<a class="act" target="_blank" rel="noopener" href="/listing/' + it.slug + '.html"><span>🔗</span>Lihat di website</a>' +
+      (it.off ? A("show", "⬆️", "Tampilkan lagi", "g") : A("hide", "⬇️", "Turunkan iklan", "r"));
+    $("#sheet").showModal();
+  }
   $("#list").addEventListener("click", function (e) {
-    var b = e.target.closest("[data-act]"); if (!b) return;
-    var slug = b.closest(".item").dataset.slug, act = b.dataset.act;
-    var it = items.filter(function (i) { return i.slug === slug; })[0];
-    if (act === "hide" && confirm("Turunkan iklan \"" + it.title + "\"?\nIklan tidak tampil di website sampai Anda tampilkan lagi.")) setStatus(slug, true, b);
-    if (act === "show") setStatus(slug, false, b);
+    var b = e.target.closest("[data-act]"), row = e.target.closest(".item");
+    if (!row) return;
+    if (b || !e.target.closest("a")) openSheet(row.dataset.slug);
+  });
+  $("#sheet").addEventListener("click", function (e) {
+    if (e.target === $("#sheet")) { $("#sheet").close(); return; }
+    var b = e.target.closest("[data-sa]"); if (!b) { if (e.target.closest("a.act")) $("#sheet").close(); return; }
+    var slug = sheetSlug, act = b.dataset.sa, it = items.filter(function (i) { return i.slug === slug; })[0];
+    var btn = document.querySelector('.item[data-slug="' + slug + '"] .more') || b;
+    $("#sheet").close();
+    if (act === "close" || !it) return;
     if (act === "edit") openEdit(slug);
+    if (act === "hide" && confirm("Turunkan iklan \"" + it.title + "\"?\nIklan tidak tampil di website sampai Anda tampilkan lagi.")) setStatus(slug, true, btn);
+    if (act === "show") setStatus(slug, false, btn);
+    if (act === "wa") { go("wa"); wfilter = "all"; $$("[data-w]").forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.w === "all" ? "true" : "false"); }); $("#wq").value = it.title; }
+    if (act === "ok") confirmChk([slug]).then(function (f) { return commit([f], "Admin: konfirmasi masih tersedia " + slug); })
+      .then(function () { renderChk(); renderHome(); toast("Tercatat masih tersedia. Diingatkan lagi 30 hari lagi."); }).catch(fail);
   });
   $("#q").addEventListener("input", render);
-  $$(".seg button").forEach(function (b) { b.addEventListener("click", function () { filter = b.dataset.s; $$(".seg button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); render(); }); });
+  $$("[data-s]").forEach(function (b) { b.addEventListener("click", function () { filter = b.dataset.s; $$("[data-s]").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); render(); }); });
+  $("#tchips").addEventListener("click", function (e) { var b = e.target.closest("[data-t]"); if (!b) return; tfilter = b.dataset.t; render(); });
 
   // ---------- Bagikan ke Grup WA ----------
   var SHARED = "wa-shared.json", BASE = "https://baliareproperty.com/";
@@ -1059,66 +1216,143 @@ code{background:var(--green-soft);padding:1px 5px;border-radius:5px;font-size:14
   function rj(p) { return readFile(p).then(function (t) { return JSON.parse(t); }).catch(function () { return {}; }); }
   function lastOf(o) { var v = Object.keys(o || {}).map(function (k) { return { key: k, at: o[k].at, permalink: o[k].permalink }; }).filter(function (x) { return x.at; }); v.sort(function (a, b) { return b.at < a.at ? -1 : 1; }); return v[0] || null; }
   function fmt(at) { try { return new Date(at).toLocaleString("id-ID", { timeZone: "Asia/Makassar", dateStyle: "medium", timeStyle: "short" }) + " WITA"; } catch (e) { return at; } }
+  // Ringkasan kanal untuk Beranda & Status (dihitung loadStatus)
+  var chRows = [], ttVideos = [], ttCaps = [], drvMsgs = [], report = null, statusAt = null;
+  function lastAny(o) {
+    var v = []; Object.keys(o || {}).forEach(function (k) { var x = o[k]; if (Array.isArray(x)) x = x[x.length - 1]; if (x && x.at) v.push({ key: k, at: x.at, permalink: x.permalink }); });
+    v.sort(function (a, b) { return b.at < a.at ? -1 : 1; }); return v[0] || null;
+  }
+  function shortT(at) {
+    try {
+      var d = new Date(at), now = new Date(), o = { timeZone: "Asia/Makassar" };
+      var day = function (x) { return x.toLocaleDateString("id-ID", o); };
+      var t = d.toLocaleTimeString("id-ID", Object.assign({ hour: "2-digit", minute: "2-digit" }, o));
+      if (day(d) === day(now)) return t;
+      if (day(d) === day(new Date(Date.now() - 864e5))) return "kemarin " + t;
+      return d.toLocaleDateString("id-ID", Object.assign({ day: "numeric", month: "short" }, o));
+    } catch (e) { return at; }
+  }
   function loadStatus() {
-    var files = ["tools/ig-state.json", "tools/ig-weekly-state.json", "tools/threads-state.json", "tools/threads-weekly-state.json", "tools/fb-state.json", "tools/fb-weekly-state.json", REM, "tools/reels-state.json", "laporan-dilihat.json", "tools/tg-state.json", "tools/tg-weekly-state.json", "tools/tiktok-state.json", "tools/fb-reels-state.json"];
+    var files = ["tools/ig-state.json", "tools/ig-weekly-state.json", "tools/threads-state.json", "tools/threads-weekly-state.json", "tools/fb-state.json", "tools/fb-weekly-state.json", REM, "tools/reels-state.json", "laporan-dilihat.json", "tools/tg-state.json", "tools/tg-weekly-state.json", "tools/tiktok-state.json", "tools/fb-reels-state.json", "tools/stories-state.json"];
     return Promise.all(files.map(rj)).then(function (r) {
       var ig = r[0], igw = r[1], th = r[2], thw = r[3], fb = r[4], fbw = r[5]; rem = r[6].items ? r[6] : { items: [] };
-      var q = (ig.queue || []).length, now = Date.now(), H = 3600e3, bad = 0;
+      var sto = r[13] || {};
+      var q = (ig.queue || []).length, now = Date.now(), H = 3600e3;
       var fbOff = !Object.keys(fb.posted || {}).length && !Object.keys(fbw.posted || {}).length;
       var tgOff = !Object.keys(r[9].posted || {}).length && !Object.keys(r[10].posted || {}).length && !Object.keys(r[9].errors || {}).length;
+      // [nama, posted, errors, batas jam tanpa posting, catatan, off?, grup ikon beranda]
       var ch = [
-        ["Instagram · listing", ig.posted, ig.errors, q ? 30 : 0, q + " listing lama di antrean (3 per hari)"],
-        ["Instagram · berita mingguan", igw.posts, igw.error ? { terakhir: igw.error } : {}, 8 * 24, "Tiap Senin ±16.07 WITA"],
-        ["Threads · listing", th.posted, th.errors, q ? 30 : 0, ""],
-        ["Threads · berita mingguan", thw.weekly, thw.errors, 8 * 24, ""],
-        ["Instagram · Reels", r[7].posted, r[7].errors, Object.keys(r[7].posted || {}).length ? 50 : 0, "1 Reel per hari ±19.07 WITA"],
-        ["Facebook Page · listing", fb.posted, fb.errors, fbOff ? 0 : q ? 30 : 0, fbOff ? "Belum aktif, lihat pengingat" : ""],
-        ["Facebook Page · berita mingguan", fbw.posted, fbw.errors, fbOff ? 0 : 8 * 24, ""],
-        ["Telegram · listing", r[9].posted, r[9].errors, 0, tgOff ? "Belum aktif, lihat pengingat" : "Salinan IG ke t.me/baliareproperty", tgOff],
-        ["Telegram · berita mingguan", r[10].posted, r[10].errors, tgOff ? 0 : 8 * 24, "", tgOff],
-        ["Facebook · Reels", r[12].posted, r[12].errors, Object.keys(r[12].posted || {}).length ? 50 : 0, "Reel harian + susulan Reel lama (±13.07 & 16.37 WITA)"],
-        ["TikTok · draft Reel", r[11].posted, r[11].errors, r[11].connected ? 50 : 0, r[11].connected ? "Video Reel dikirim ke kotak masuk TikTok; buka TikTok, pilih lagu, tempel caption, posting" : "Belum aktif, lihat pengingat", !r[11].connected]
+        ["Instagram · listing", ig.posted, ig.errors, q ? 30 : 0, q ? q + " listing lama di antrean (3 per hari)" : "Listing baru otomatis + putar ulang 1x sehari", false, "ig"],
+        ["Threads · listing", th.posted, th.errors, q ? 30 : 0, "Salinan IG + putar ulang listing lama", false, "th"],
+        ["Facebook Page · listing", fb.posted, fb.errors, fbOff ? 0 : q ? 30 : 0, fbOff ? "Belum aktif, lihat pengingat" : "Salinan IG", fbOff, "fb"],
+        ["Telegram · listing", r[9].posted, r[9].errors, 0, tgOff ? "Belum aktif, lihat pengingat" : "Salinan IG ke t.me/baliareproperty", tgOff, "tg"],
+        ["Instagram · Reels", r[7].posted, r[7].errors, Object.keys(r[7].posted || {}).length ? 50 : 0, "1 Reel per hari ±19.07 WITA", false, "reel"],
+        ["Facebook · Reels", r[12].posted, r[12].errors, Object.keys(r[12].posted || {}).length ? 50 : 0, "Reel harian + susulan Reel lama (±13.07 & 16.37 WITA)", false, "reel"],
+        ["Instagram & Facebook · Story", sto.posted, Object.assign({}, sto.errors || {}, sto.fbErrors || {}), Object.keys(sto.posted || {}).length ? 30 : 0, "2 Story per hari ±10.07 & 16.07 WITA", false, "story"],
+        ["Instagram · berita mingguan", igw.posts, igw.error ? { terakhir: igw.error } : {}, 8 * 24, "Tiap Senin ±16.07 WITA", false, "wk"],
+        ["Threads · berita mingguan", thw.weekly, thw.errors, 8 * 24, "", false, "wk"],
+        ["Facebook · berita mingguan", fbw.posted, fbw.errors, fbOff ? 0 : 8 * 24, "", fbOff, "wk"],
+        ["Telegram · berita mingguan", r[10].posted, r[10].errors, tgOff ? 0 : 8 * 24, "", tgOff, "wk"],
+        ["TikTok · video", r[11].posted, r[11].errors, 0, "Unggah manual dari HP selama aplikasi TikTok masih sandbox (video siap di bawah)", true, "tt"]
       ];
-      $("#stlist").innerHTML = ch.map(function (c, i) {
-        var last = lastOf(c[1]), errs = Object.keys(c[2] || {}).map(function (k) { return k + ": " + (c[2][k].msg || ""); });
+      chRows = ch.map(function (c) {
+        var last = lastAny(c[1]), errs = Object.keys(c[2] || {}).map(function (k) { return k + ": " + ((c[2][k] && c[2][k].msg) || c[2][k] || ""); });
         var age = last ? (now - Date.parse(last.at)) / H : Infinity;
-        var cls = (c[5] || (i >= 5 && i <= 6 && fbOff)) ? "off" : (errs.length || (c[3] && last && age > c[3])) ? "bad" : "ok";
-        if (cls === "bad") bad++;
-        return '<div class="st ' + cls + '"><h3>' + (cls === "ok" ? "✅ " : cls === "off" ? "⏸️ " : "⚠️ ") + esc(c[0]) + '</h3>' +
-          '<div class="muted">' + Object.keys(c[1] || {}).length + ' posting · terakhir: ' + (last ? (last.permalink ? '<a target="_blank" rel="noopener" href="' + esc(last.permalink) + '">' + fmt(last.at) + '</a>' : fmt(last.at)) : "belum ada") + (c[4] ? " · " + esc(c[4]) : "") + '</div>' +
-          errs.map(function (e) { return '<div class="err">' + esc(e) + '</div>'; }).join("") +
-          (cls === "bad" && !errs.length ? '<div class="err">Tidak ada posting baru lebih lama dari jadwal. Kabari Claude.</div>' : "") + '</div>';
-      }).join("");
-      var ttp = r[11].posted || {}, ttl = Object.keys(ttp).filter(function (k) { return ttp[k].caption && ttp[k].at; }).sort(function (a, b) { return ttp[b].at < ttp[a].at ? -1 : 1; }).slice(0, 2);
-      ttl.forEach(function (k, i) {
-        $("#stlist").insertAdjacentHTML("beforeend", '<div class="st ok"><h3>🎵 Caption TikTok ' + (i ? "sebelumnya" : "terbaru") + '</h3><div class="muted">Draft: ' + esc(k) + ' · ' + fmt(ttp[k].at) + ' · posting ±11.30–12.30 / 19.30–20.30 WIB</div><textarea id="ttcap' + i + '" readonly rows="5" style="width:100%;margin-top:8px;font:inherit;font-size:14px">' + esc(ttp[k].caption) + '</textarea><button class="btn small" type="button" data-ttc="' + i + '">Salin caption</button></div>');
+        var cls = c[5] ? "off" : (errs.length || (c[3] && last && age > c[3])) ? "bad" : "ok";
+        return { name: c[0], n: Object.keys(c[1] || {}).length, last: last, errs: errs, note: c[4], cls: cls, g: c[6], late: cls === "bad" && !errs.length };
       });
-      // Video TikTok siap unggah (permintaan pemilik 28 Des 2026): berita mingguan, posting khusus & Reel listing (img/tiktok/index.json)
-      rj("img/tiktok/index.json").then(function (lst) {
-        if (!Array.isArray(lst) || !lst.length) return;
-        var KIND = { mingguan: "📰 Berita/edukasi mingguan", posting: "✨ Posting khusus", listing: "🏠 Reel listing" };
-        var h = '<div class="st ok"><h3>🎵 Video TikTok siap unggah</h3><div class="muted">Unduh video → buka TikTok → + → Unggah → pilih lagu → tempel caption → posting.</div>' +
-          lst.slice(0, 8).map(function (v, i) {
-            return '<div style="margin-top:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,.12)"><b>' + esc(KIND[v.kind] || v.kind) + '</b> · ' + esc(v.name) + ' · ' + fmt(v.at) + ' · ' + v.mb + ' MB' +
-              '<div style="margin-top:6px"><a class="btn small" href="/' + esc(v.file) + '" download>⬇ Unduh video</a> <button class="btn small" type="button" data-ttv="' + i + '">Salin caption</button></div>' +
-              '<textarea id="ttv' + i + '" readonly rows="3" style="width:100%;margin-top:6px;font:inherit;font-size:13px">' + esc(v.caption || "") + '</textarea></div>';
-          }).join("") + '</div>';
-        $("#stlist").insertAdjacentHTML("beforeend", h);
-        $$("[data-ttv]").forEach(function (b) { b.onclick = function () { var t = $("#ttv" + b.dataset.ttv); t.select(); (navigator.clipboard ? navigator.clipboard.writeText(t.value) : Promise.reject()).then(function () { toast("Caption tersalin."); }).catch(function () { document.execCommand("copy"); toast("Caption tersalin."); }); }; });
-      });
-      $$("[data-ttc]").forEach(function (b) { b.onclick = function () { var t = $("#ttcap" + b.dataset.ttc); t.select(); (navigator.clipboard ? navigator.clipboard.writeText(t.value) : Promise.reject()).then(function () { toast("Caption tersalin."); }).catch(function () { document.execCommand("copy"); toast("Caption tersalin."); }); }; });
+      var row = function (x) {
+        return '<details class="sr"' + (x.cls === "bad" ? " open" : "") + '><summary><span class="dt ' + x.cls + '"></span><b>' + esc(x.name) + '</b><small>' + x.n + ' · ' + (x.last ? shortT(x.last.at) : "belum ada") + '</small></summary><div class="bd">' +
+          'Terakhir: ' + (x.last ? (x.last.permalink ? '<a target="_blank" rel="noopener" href="' + esc(x.last.permalink) + '">' + fmt(x.last.at) + '</a>' : fmt(x.last.at)) : "belum ada") + (x.note ? '<br>' + esc(x.note) : "") +
+          x.errs.map(function (e) { return '<div class="err">' + esc(e) + '</div>'; }).join("") + (x.late ? '<div class="err">Tidak ada posting baru lebih lama dari jadwal. Kabari Claude.</div>' : "") + '</div></details>';
+      };
+      $("#stlist").innerHTML = chRows.map(row).join("");
+      // TikTok: caption draft terbaru + video siap unggah (img/tiktok/index.json)
+      var ttp = r[11].posted || {};
+      ttCaps = Object.keys(ttp).filter(function (k) { return ttp[k].caption && ttp[k].at; }).sort(function (a, b) { return ttp[b].at < ttp[a].at ? -1 : 1; }).slice(0, 2).map(function (k) { return { k: k, at: ttp[k].at, caption: ttp[k].caption }; });
+      report = r[8] && r[8].report || null;
       renderPop(r[8]);
       renderRem();
-      Promise.all([rj(META), rj(CHK), rj(DRV)]).then(function (x) {
+      statusAt = new Date();
+      return Promise.all([rj(META), rj(CHK), rj(DRV), rj("img/tiktok/index.json")]).then(function (x) {
         meta = x[0]; chk = x[1]; renderChk();
+        ttVideos = Array.isArray(x[3]) ? x[3].slice(0, 8) : [];
+        renderTT();
         var dv = x[2] || {}, er = dv.errors || {}, pd = dv.pending || {};
-        var h = Object.keys(pd).map(function (k) { return '<div class="st"><h3>⏳ Foto dari Drive: ' + esc(k) + '</h3><div class="muted">Sedang diproses…</div></div>'; }).join("") +
-          Object.keys(er).map(function (k) { return '<div class="st bad"><h3>⚠️ Foto dari Drive gagal: ' + esc(k) + '</h3><div class="err">' + esc(er[k].msg) + '</div><div class="muted">Cek folder dibagikan "Siapa saja yang memiliki link", lalu coba lagi lewat Edit → Ganti foto dari Google Drive.</div></div>'; }).join("");
-        if (h) { $("#stlist").insertAdjacentHTML("afterbegin", h); $("#st-dot").hidden = false; }
+        drvMsgs = Object.keys(pd).map(function (k) { return { k: k, bad: false }; }).concat(Object.keys(er).map(function (k) { return { k: k, bad: true, msg: er[k].msg }; }));
+        $("#stextra").innerHTML = drvMsgs.map(function (d) {
+          return d.bad ? '<div class="st bad" style="margin-top:10px"><h3>⚠️ Foto dari Drive gagal: ' + esc(d.k) + '</h3><div class="err">' + esc(d.msg) + '</div><div class="muted">Cek folder dibagikan "Siapa saja yang memiliki link", lalu coba lagi lewat Edit → Ganti foto dari Google Drive.</div></div>'
+            : '<div class="st" style="margin-top:10px"><h3>⏳ Foto dari Drive: ' + esc(d.k) + '</h3><div class="muted">Sedang diproses…</div></div>';
+        }).join("");
+        if (!$("#tab-ads").hidden) render();
+        renderHome();
       });
-      $("#st-dot").hidden = !(bad || rem.items.some(function (x) { return !x.done; }));
     });
   }
+  function copyFrom(id) { var t = $("#" + id); t.select(); (navigator.clipboard ? navigator.clipboard.writeText(t.value) : Promise.reject()).then(function () { toast("Caption tersalin."); }).catch(function () { document.execCommand("copy"); toast("Caption tersalin."); }); }
+  function renderTT() {
+    var KIND = { mingguan: "📰 Berita/edukasi mingguan", posting: "✨ Posting khusus", listing: "🏠 Reel listing" };
+    $("#n-tt").textContent = ttVideos.length;
+    $("#ttlist").innerHTML = (ttVideos.length ? '<p class="muted">Unduh video → buka TikTok → + → Unggah → pilih lagu → tempel caption → posting.</p>' : "") +
+      ttVideos.map(function (v, i) {
+        return '<div class="st ok"><h3>' + esc(KIND[v.kind] || v.kind) + '</h3><div class="muted">' + esc(v.name) + ' · ' + fmt(v.at) + ' · ' + v.mb + ' MB</div>' +
+          '<div class="row" style="margin-top:6px"><a class="btn small primary" href="/' + esc(v.file) + '" download>⬇ Unduh video</a><button class="btn small ghost" type="button" data-cp="ttv' + i + '">Salin caption</button></div>' +
+          '<textarea id="ttv' + i + '" readonly rows="3" style="margin-top:6px;font-size:13px">' + esc(v.caption || "") + '</textarea></div>';
+      }).join("") +
+      ttCaps.map(function (c, i) {
+        return '<div class="st"><h3>Caption draft TikTok ' + (i ? "sebelumnya" : "terbaru") + '</h3><div class="muted">' + esc(c.k) + ' · ' + fmt(c.at) + ' · posting ±11.30–12.30 / 19.30–20.30 WIB</div><textarea id="ttcap' + i + '" readonly rows="4" style="margin-top:6px;font-size:13px">' + esc(c.caption) + '</textarea><button class="btn small ghost" type="button" data-cp="ttcap' + i + '" style="margin-top:6px">Salin caption</button></div>';
+      }).join("") || '<p class="muted">Belum ada video.</p>';
+  }
+  document.addEventListener("click", function (e) { var b = e.target.closest("[data-cp]"); if (b) copyFrom(b.dataset.cp); });
+  // ---------- Beranda ----------
+  var GROUPS_UI = [["ig", "📷", "Instagram"], ["th", "🧵", "Threads"], ["fb", "📘", "Facebook"], ["tg", "✈️", "Telegram"], ["reel", "🎬", "Reels"], ["story", "⭕", "Story"], ["wk", "📰", "Mingguan"], ["tt", "🎵", "TikTok"]];
+  function waTodo() {
+    if (!items.length) return null;
+    var n = items.filter(function (it) { return !it.off && !it.sold && !(sent[it.slug] && Object.keys(sent[it.slug]).length); }).length;
+    (projects || []).forEach(function (p) { var k = "proyek:" + p.slug; if (!(sent[k] && Object.keys(sent[k]).length)) n++; });
+    if (news && news.length) { var k = "news:" + news[0].date; if (!(sent[k] && Object.keys(sent[k]).length)) n++; }
+    return n;
+  }
+  function renderHome() {
+    var h = new Date(Date.now() + 8 * 3600e3).getUTCHours();
+    $("#h-hi").textContent = (h < 11 ? "Selamat pagi" : h < 15 ? "Selamat siang" : h < 19 ? "Selamat sore" : "Selamat malam") + ", Pak Bagoes";
+    var bad = chRows.filter(function (x) { return x.cls === "bad"; }).length;
+    var dstr = new Date().toLocaleDateString("id-ID", { timeZone: "Asia/Makassar", weekday: "long", day: "numeric", month: "long", year: "numeric" });
+    $("#h-sub").textContent = dstr + (chRows.length ? (bad ? " · ⚠️ " + bad + " kanal perlu dicek" : " · semua otomasi berjalan ✅") : "");
+    var on = items.filter(function (i) { return !i.off && !i.sold; }).length, off = items.filter(function (i) { return i.off; }).length, sold = items.filter(function (i) { return i.sold && !i.off; }).length;
+    var r = report || {}, vis = r.visitors || {}, num = function (v) { return v === undefined || v === null ? "–" : Number(v).toLocaleString("id-ID"); };
+    $("#h-kpi").innerHTML =
+      '<button class="k dark" data-go="ads" style="text-align:left;font:inherit;cursor:pointer"><small>Iklan tampil</small><b>' + (items.length ? on : "–") + '</b><i>' + off + ' diturunkan · ' + sold + ' terjual</i></button>' +
+      '<div class="k"><small>Pengunjung minggu ini</small><b>' + num(vis.week) + '</b><i>total ' + num(vis.total) + '</i></div>' +
+      '<div class="k"><small>Iklan dilihat · 7 hari</small><b>' + num(r.weekViews) + '</b><i>total ' + num(r.totalViews) + '</i></div>' +
+      '<div class="k"><small>Klik WhatsApp</small><b>' + num(r.waTotal) + '</b><i>' + (r.date ? "laporan " + esc(r.date) : "laporan Senin") + '</i></div>';
+    var remN = rem.items.filter(function (x) { return !x.done; }).length, chkN = items.length && Object.keys(meta).length ? staleList().length : null, waN = waTodo(), ttN = ttVideos.length, drvBad = drvMsgs.filter(function (d) { return d.bad; }).length;
+    var T = function (go, open, ic, t, sub, n, cls) {
+      return '<button class="todo" data-go="' + go + '"' + (open ? ' data-open="' + open + '"' : "") + '><span class="ic">' + ic + '</span><span class="tx">' + t + (sub ? "<small>" + sub + "</small>" : "") + '</span>' +
+        (n === null ? '<span class="n ok">…</span>' : n ? '<span class="n ' + (cls || "") + '">' + n + '</span>' : '<span class="n ok">✓</span>') + '<span class="ch">›</span></button>';
+    };
+    $("#h-todo").innerHTML =
+      (bad ? T("st", "", "⚠️", "Kanal posting bermasalah", "Lihat detail error", bad) : "") +
+      (drvBad ? T("st", "", "🖼️", "Foto dari Drive gagal", "Cek link folder", drvBad) : "") +
+      T("st", "sec-rem", "📌", "Pengingat", remN ? "Tugas yang perlu Bapak kerjakan" : "Tidak ada tugas", remN) +
+      T("ads", "chk", "🔎", "Cek ketersediaan", "Tanya pemilik: masih tersedia & harga sama?", chkN, "g") +
+      T("wa", "", "💬", "Belum dibagikan ke grup WA", "Listing, proyek & berita minggu ini", waN, "g") +
+      T("st", "sec-tt", "🎵", "Video TikTok siap unggah", "Unduh & unggah manual dari HP", ttN, "g");
+    $("#h-chan").innerHTML = GROUPS_UI.map(function (g) {
+      var rows = chRows.filter(function (x) { return x.g === g[0]; });
+      var cls = !rows.length ? "off" : rows.some(function (x) { return x.cls === "bad"; }) ? "bad" : rows.every(function (x) { return x.cls === "off"; }) ? "off" : "";
+      var ttl = rows.map(function (x) { return x.name + ": " + x.n + " posting" + (x.last ? ", terakhir " + shortT(x.last.at) : ""); }).join("\n");
+      return '<button class="' + cls + '" data-go="st" title="' + esc(ttl) + '"><span class="e">' + g[1] + '</span>' + g[2] + '</button>';
+    }).join("");
+    var dot = bad || remN || drvBad; $("#st-dot").hidden = !dot;
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-go]"); if (!b || b.closest(".tabs")) return;
+    var t = b.dataset.go, o = b.dataset.open;
+    if (t === "ads" && o) { filter = o; $$("[data-s]").forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.s === o ? "true" : "false"); }); }
+    go(t);
+    if (t === "st" && o) setTimeout(function () { var d = $("#" + o); if (d) { d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" }); } }, 350);
+  });
   function renderPop(v) {
     var r = v && v.report; if (!r) return;
     var head = '<p class="muted">' + (r.since ? "7 hari terakhir (" + esc(r.since) + " → " + esc(r.date) + ") · " + r.weekViews + " kali dilihat" : "Total sejak awal (per " + esc(r.date) + ") · kenaikan mingguan mulai Senin depan") + ' · total ' + r.totalViews + '</p>';
@@ -1154,7 +1388,7 @@ code{background:var(--green-soft);padding:1px 5px;border-radius:5px;font-size:14
     $("#chklist").innerHTML = l.map(function (x) {
       return '<div class="rem" data-slug="' + esc(x.it.slug) + '"><p><b>' + esc(x.it.title) + '</b><br><span class="muted">' + esc(x.it.price || "") + ' · ' + x.days + ' hari sejak ' + esc(x.since) + ' · <a target="_blank" rel="noopener" href="listing/' + esc(x.it.slug) + '.html">buka</a></span></p><button class="btn small" data-ok>Masih tersedia ✓</button></div>';
     }).join("") || '<p class="muted">Semua listing masih baru atau sudah dikonfirmasi. 👍</p>';
-    if (l.length) $("#st-dot").hidden = false;
+    $("#n-chk").textContent = l.length; $("#n-chk").className = "n" + (l.length ? " r" : "");
   }
   function confirmChk(slugs, msg) {
     return readFile(CHK).then(function (t) { return JSON.parse(t); }).catch(function () { return {}; }).then(function (cur) {
@@ -1166,13 +1400,14 @@ code{background:var(--green-soft);padding:1px 5px;border-radius:5px;font-size:14
     var b = e.target.closest("[data-ok]"); if (!b) return;
     var slug = b.closest(".rem").dataset.slug; b.disabled = true;
     confirmChk([slug]).then(function (f) { return commit([f], "Admin: konfirmasi masih tersedia " + slug); })
-      .then(function () { renderChk(); toast("Tercatat masih tersedia. Diingatkan lagi 30 hari lagi."); }).catch(fail).then(function () { b.disabled = false; });
+      .then(function () { renderChk(); renderHome(); toast("Tercatat masih tersedia. Diingatkan lagi 30 hari lagi."); }).catch(fail).then(function () { b.disabled = false; });
   });
   function renderRem() {
     var open = rem.items.filter(function (x) { return !x.done; });
     $("#remlist").innerHTML = open.map(function (x) {
       return '<div class="rem" data-id="' + esc(x.id) + '"><p>' + esc(x.text) + '</p><button class="btn ghost small" data-done>Selesai</button></div>';
     }).join("") || '<p class="muted">Tidak ada pengingat. 👍</p>';
+    $("#n-rem").textContent = open.length; $("#n-rem").className = "n" + (open.length ? " r" : "");
   }
   $("#remlist").addEventListener("click", function (e) {
     var b = e.target.closest("[data-done]"); if (!b) return;
@@ -1181,25 +1416,35 @@ code{background:var(--green-soft);padding:1px 5px;border-radius:5px;font-size:14
       (cur.items || []).forEach(function (x) { if (x.id === id) { x.done = new Date().toISOString(); } });
       rem = cur;
       return commit([{ path: REM, content: JSON.stringify(cur, null, 2) + "\n" }], "Admin: pengingat selesai " + id);
-    }).then(function () { renderRem(); toast("Ditandai selesai."); }).catch(fail).then(function () { b.disabled = false; });
+    }).then(function () { renderRem(); renderHome(); toast("Ditandai selesai."); }).catch(fail).then(function () { b.disabled = false; });
   });
-  $$(".tabs button").forEach(function (b) {
-    b.addEventListener("click", function () {
-      var t = b.dataset.tab;
-      $$(".tabs button").forEach(function (x) { x.setAttribute("aria-selected", x === b ? "true" : "false"); });
-      $("#tab-ads").hidden = t !== "ads"; $("#tab-wa").hidden = t !== "wa"; $("#tab-st").hidden = t !== "st"; $("#tab-new").hidden = t !== "new";
-      if (t === "new" && !$("#n-title")) newForm();
-      if (t === "wa") { $("#walist").innerHTML = '<p class="muted">Memuat…</p>'; Promise.all([loadNews(), loadShared(), loadProjects()]).then(renderWa); }
-      if (t === "st") { $("#stlist").innerHTML = '<p class="muted">Memuat…</p>'; loadStatus().catch(fail); }
-    });
-  });
+  var TITLES = { home: "Beranda", ads: "Iklan", new: "Iklan baru", wa: "Bagikan ke grup WA", st: "Status" };
+  function go(t) {
+    $$(".tabs button").forEach(function (x) { x.setAttribute("aria-selected", x.dataset.tab === t ? "true" : "false"); });
+    ["home", "ads", "wa", "st", "new"].forEach(function (k) { $("#tab-" + k).hidden = k !== t; });
+    $("#hd-t").textContent = TITLES[t] || "Admin";
+    $("#hd-s").textContent = "Admin · Bali Are Property";
+    window.scrollTo(0, 0);
+    if (t === "home") renderHome();
+    if (t === "ads") render();
+    if (t === "new" && !$("#n-title")) newForm();
+    if (t === "wa") { $("#walist").innerHTML = '<p class="muted">Memuat…</p>'; Promise.all([loadNews(), loadShared(), loadProjects()]).then(renderWa); }
+    if (t === "st") { if (statusAt) $("#hd-s").textContent = "Diperbarui " + shortT(statusAt.toISOString()) + " WITA"; if (!statusAt || Date.now() - statusAt > 60e3) loadStatus().then(function () { $("#hd-s").textContent = "Diperbarui " + shortT(statusAt.toISOString()) + " WITA"; }).catch(fail); }
+    try { history.replaceState(null, "", "#" + t); } catch (e) {}
+  }
+  $$(".tabs button").forEach(function (b) { b.addEventListener("click", function () { go(b.dataset.tab); }); });
+  window.addEventListener("scroll", function () { $("header").classList.toggle("sc", window.scrollY > 4); }, { passive: true });
+  document.addEventListener("click", function (e) { var m = $("#menu"); if (m.open && !e.target.closest("#menu")) m.open = false; if (e.target.closest(".pop a, .pop button")) m.open = false; });
+  $("#reload").addEventListener("click", function () { statusAt = null; load().then(function () { return loadStatus(); }).then(function () { toast("Data diperbarui."); }).catch(fail); });
 
   function logout() { token = ""; try { localStorage.removeItem("bap-admin-token"); } catch (e) {} $("#app").hidden = true; $("#login").hidden = false; $("#logout").hidden = true; }
   $("#logout").addEventListener("click", logout);
   function start() {
     $("#login").hidden = true; $("#app").hidden = false; $("#logout").hidden = false;
-    load().catch(function (e) { fail(e); });
-    setTimeout(function () { loadStatus().catch(function () {}); }, 1500);
+    var first = (location.hash || "").slice(1); if (!TITLES[first]) first = "home";
+    load().then(function () { if (first === "home") renderHome(); }).catch(function (e) { fail(e); });
+    go(first);
+    setTimeout(function () { loadStatus().catch(function () {}); Promise.all([loadNews(), loadShared(), loadProjects()]).then(renderHome).catch(function () {}); }, 800);
   }
   $("#go").addEventListener("click", function () {
     var t = $("#tok").value.trim(); if (!t) return;
