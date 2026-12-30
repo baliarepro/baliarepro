@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "villa-baru-4-kamar-tidur-3-lantai-rooftop-di-ungasan": {
+    id: { t: "Dijual Villa Baru 4 KT 3 Lantai + Rooftop di Ungasan, Kuta Selatan", d: "Villa baru modern minimalis, tanah 112 m², bangunan 290 m², 4 KT kamar mandi dalam, private pool, rooftop, garasi, kitchen set, SHM. Rp2,35 M nego. WhatsApp." },
+    en: { t: "New 4-Bedroom 3-Storey Villa with Rooftop for Sale in Ungasan Bali", d: "New modern villa, land 112 m², building 290 m², 4 en-suite bedrooms, private pool, rooftop, garage, kitchen set, SHM. IDR 2.35B, negotiable. WhatsApp." },
+    ru: { t: "Продажа новой виллы 4 спальни, 3 этажа и руфтоп в Унгасане, Бали", d: "Новая вилла, участок 112 м², дом 290 м², 4 спальни с ванными, бассейн, руфтоп, гараж, кухня, SHM. 2,35 млрд IDR, торг. Пишите в WhatsApp." } },
   "tanah-320-m2-2-shm-di-goa-gong-ungasan": {
     id: { t: "Dijual Tanah 320 m² 2 SHM di Goa Gong Ungasan, Kuta Selatan Bali", d: "Tanah datar 320 m² (20×16 m), 2 SHM, zona perumahan, jalan 5 m, one gate system di lingkungan villa Goa Gong. Rp6,5 jt/m² (total Rp2,08 M). WhatsApp." },
     en: { t: "320 m² Land with 2 SHM Titles for Sale in Goa Gong, Ungasan Bali", d: "Flat 320 m² land (20×16 m), 2 SHM, residential zone, 5 m road, one-gate villa complex in Goa Gong. IDR 6.5M/m² (total IDR 2.08B). WhatsApp." },
