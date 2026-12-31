@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-1-hektar-full-ocean-view-di-toyaning-ungasan": {
+    id: { t: "Dijual Tanah 1 Hektar Full Ocean View di Toyaning Ungasan, Bali", d: "Tanah 10.000 m² full ocean view di Toyaning, Ungasan: SHM, ITR permukiman, muka jalan ±114 m, lingkungan villa mewah. Rp6,5 jt/m² (Rp65 M). WhatsApp." },
+    en: { t: "1-Hectare Full Ocean View Land for Sale in Toyaning, Ungasan Bali", d: "10,000 m² full ocean view land in Toyaning, Ungasan: SHM, residential zone, ±114 m road frontage, luxury villa area. IDR 6.5M/m² (IDR 65B). WhatsApp." },
+    ru: { t: "Продажа участка 1 га с видом на океан в Тояниг, Унгасан, Бали", d: "Участок 10 000 м² с полным видом на океан: SHM, жилая зона, фасад ±114 м, район вилл. 6,5 млн IDR/м² (65 млрд IDR). Пишите в WhatsApp." } },
   "villa-2-kamar-tidur-private-pool-di-tumbak-bayuh": {
     id: { t: "Dijual Villa 2 Kamar Tidur Private Pool di Tumbak Bayuh, Mengwi Bali", d: "Villa 2 lantai modern tropis, tanah 100 m², bangunan 133 m², 2 KT kamar mandi dalam, private pool, listrik 7.700 W, WiFi & CCTV, dekat Canggu. Rp3,5 M. WhatsApp." },
     en: { t: "2-Bedroom Villa with Private Pool for Sale in Tumbak Bayuh, Bali", d: "Modern tropical 2-storey villa near Canggu, land 100 m², building 133 m², 2 en-suite bedrooms, private pool, 7,700 W power, WiFi & CCTV. IDR 3.5B. WhatsApp." },
