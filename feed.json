@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-31T01:34:16.656Z",
+ "generated": "2026-12-31T01:45:40.018Z",
  "source": "https://baliareproperty.com/",
- "count": 115,
+ "count": 116,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -7484,6 +7484,121 @@
     [
      "Sertifikat",
      "SHM (freehold)"
+    ],
+    [
+     "Izin",
+     "PBG & SLF"
+    ],
+    [
+     "Lokasi",
+     "Diberikan saat survei"
+    ]
+   ],
+   "added": "2026-12-31",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "villa-baru-2-kamar-tidur-dijual-atau-disewakan-di-ungasan",
+   "url": "https://baliareproperty.com/listing/villa-baru-2-kamar-tidur-dijual-atau-disewakan-di-ungasan.html",
+   "url_en": "https://baliareproperty.com/en/listing/villa-baru-2-kamar-tidur-dijual-atau-disewakan-di-ungasan.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/villa-baru-2-kamar-tidur-dijual-atau-disewakan-di-ungasan.html",
+   "type": "villa",
+   "offer": "sale",
+   "title": "Villa baru 2 kamar tidur dijual atau disewakan (leasehold) di Ungasan",
+   "title_en": "New 2-bedroom villa for sale or lease (leasehold) in Ungasan",
+   "description": "Villa baru 2 lantai di Ungasan, Kuta Selatan, ditawarkan freehold atau leasehold 25 tahun. Tanah 100 m², bangunan 142 m², 2 kamar tidur, 2 kamar mandi, kolam renang pribadi, outdoor shower, ruang keluarga, furnished. Listrik 5.500 watt, PDAM, akses jalan 5 m, hadap utara. Legalitas: SHM, PBG & SLF. Sekitar 5 menit ke Pantai Dreamland, 10 menit ke Pantai Balangan, 15 menit ke Pantai Melasti dan GWK.",
+   "description_en": "Villa baru 2 lantai di Ungasan, Kuta Selatan, ditawarkan freehold atau leasehold 25 years. Tanah 100 m², bangunan 142 m², 2 kamar tidur, 2 kamar mandi, kolam renang pribadi, outdoor shower, ruang keluarga, furnished. Listrik 5,500 watt, PDAM, akses jalan 5 m, hadap utara. Legalitas: SHM, PBG & SLF. Sekitar 5 min ke Pantai Dreamland, 10 min ke Pantai Balangan, 15 min ke Pantai Melasti dan GWK.",
+   "price": 2800000000,
+   "currency": "IDR",
+   "price_text": "Rp2,8 Miliar",
+   "price_label": "Jual freehold",
+   "price_lines": "Leasehold 25 tahun (total) | Jual freehold",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 100,
+   "building_m2": 142,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "certificate": "SHM",
+   "zoning": "",
+   "location": {
+    "area": "Ungasan",
+    "district": "Kuta Selatan",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Ungasan, Kuta Selatan, Kab. Badung, Bali",
+    "maps": ""
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/villa-baru-2-kamar-tidur-dijual-atau-disewakan-di-ungasan/1.jpg?v=da96c851",
+    "https://baliareproperty.com/img/wm/villa-baru-2-kamar-tidur-dijual-atau-disewakan-di-ungasan/2.jpg?v=515bce89",
+    "https://baliareproperty.com/img/wm/villa-baru-2-kamar-tidur-dijual-atau-disewakan-di-ungasan/3.jpg?v=5f54534d",
+    "https://baliareproperty.com/img/wm/villa-baru-2-kamar-tidur-dijual-atau-disewakan-di-ungasan/4.jpg?v=892b5a16",
+    "https://baliareproperty.com/img/wm/villa-baru-2-kamar-tidur-dijual-atau-disewakan-di-ungasan/5.jpg?v=e2510247"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/villa-baru-2-kamar-tidur-dijual-atau-disewakan-di-ungasan/1.jpg",
+    "https://baliareproperty.com/img/listing/villa-baru-2-kamar-tidur-dijual-atau-disewakan-di-ungasan/2.jpg",
+    "https://baliareproperty.com/img/listing/villa-baru-2-kamar-tidur-dijual-atau-disewakan-di-ungasan/3.jpg",
+    "https://baliareproperty.com/img/listing/villa-baru-2-kamar-tidur-dijual-atau-disewakan-di-ungasan/4.jpg",
+    "https://baliareproperty.com/img/listing/villa-baru-2-kamar-tidur-dijual-atau-disewakan-di-ungasan/5.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "100 m² (1 are)"
+    ],
+    [
+     "Luas bangunan",
+     "142 m²"
+    ],
+    [
+     "Bangunan",
+     "2 lantai, baru"
+    ],
+    [
+     "Kamar tidur",
+     "2"
+    ],
+    [
+     "Kamar mandi",
+     "2 + outdoor shower"
+    ],
+    [
+     "Kolam renang",
+     "Private pool"
+    ],
+    [
+     "Furnitur",
+     "Furnished"
+    ],
+    [
+     "Listrik",
+     "5.500 watt"
+    ],
+    [
+     "Air",
+     "PDAM"
+    ],
+    [
+     "Akses jalan",
+     "Lebar 5 m"
+    ],
+    [
+     "Hadap",
+     "Utara"
+    ],
+    [
+     "Sertifikat",
+     "SHM"
     ],
     [
      "Izin",
