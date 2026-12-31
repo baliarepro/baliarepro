@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-31T01:45:40.018Z",
+ "generated": "2026-12-31T02:03:23.177Z",
  "source": "https://baliareproperty.com/",
- "count": 116,
+ "count": 117,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -7609,7 +7609,7 @@
      "Diberikan saat survei"
     ]
    ],
-   "added": "",
+   "added": "2026-12-31",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -9207,6 +9207,111 @@
     ]
    ],
    "added": "2026-12-04",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "villa-3-kamar-tidur-private-pool-di-kerobokan",
+   "url": "https://baliareproperty.com/listing/villa-3-kamar-tidur-private-pool-di-kerobokan.html",
+   "url_en": "https://baliareproperty.com/en/listing/villa-3-kamar-tidur-private-pool-di-kerobokan.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/villa-3-kamar-tidur-private-pool-di-kerobokan.html",
+   "type": "villa",
+   "offer": "sale",
+   "title": "Villa 3 kamar tidur dengan private pool di Kerobokan",
+   "title_en": "3-bedroom villa with private pool in Kerobokan",
+   "description": "Villa 2 lantai bergaya Mediterania modern di Kerobokan Kelod, Kuta Utara. Tanah 110 m², bangunan 153 m², 3 kamar tidur dengan kamar mandi dalam, ruang keluarga, ruang makan, dapur, dan kolam renang pribadi dengan deck. Listrik 7.700 watt, WiFi dan CCTV sudah terpasang. Furnished dan siap huni atau disewakan.",
+   "description_en": "Modern Mediterranean-style 2-storey villa in Kerobokan Kelod, North Kuta. Land 110 m², building 153 m², 3 en-suite bedrooms, living room, dining room, kitchen and a private pool with deck. 7,700-watt electricity, WiFi and CCTV installed. Furnished and ready to live in or rent out.",
+   "price": 3800000000,
+   "currency": "IDR",
+   "price_text": "Rp3,8 Miliar",
+   "price_label": "Harga",
+   "price_lines": "Harga",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 110,
+   "building_m2": 153,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "certificate": "",
+   "zoning": "",
+   "location": {
+    "area": "Kerobokan Kelod",
+    "district": "Kuta Utara",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Kerobokan Kelod, Kuta Utara, Kab. Badung, Bali",
+    "maps": ""
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-di-kerobokan/1.jpg?v=cb771692",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-di-kerobokan/2.jpg?v=c2b5ea9b",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-di-kerobokan/3.jpg?v=aa13c378",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-di-kerobokan/4.jpg?v=30a66dfa",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-di-kerobokan/5.jpg?v=cd0f0964",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-di-kerobokan/6.jpg?v=886098e5",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-di-kerobokan/7.jpg?v=3b9acd91",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-di-kerobokan/8.jpg?v=e194e5b8",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-di-kerobokan/9.jpg?v=009e8860",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-di-kerobokan/10.jpg?v=4340b7ed"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-di-kerobokan/1.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-di-kerobokan/2.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-di-kerobokan/3.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-di-kerobokan/4.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-di-kerobokan/5.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-di-kerobokan/6.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-di-kerobokan/7.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-di-kerobokan/8.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-di-kerobokan/9.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-di-kerobokan/10.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "110 m²"
+    ],
+    [
+     "Luas bangunan",
+     "153 m²"
+    ],
+    [
+     "Kamar tidur",
+     "3 (semua kamar mandi dalam)"
+    ],
+    [
+     "Kamar mandi",
+     "3"
+    ],
+    [
+     "Kolam renang",
+     "Private pool"
+    ],
+    [
+     "Ruang",
+     "Ruang keluarga, ruang makan, dapur"
+    ],
+    [
+     "Listrik",
+     "7.700 watt"
+    ],
+    [
+     "Fasilitas",
+     "WiFi & CCTV"
+    ],
+    [
+     "Lokasi",
+     "Diberikan saat survei"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
