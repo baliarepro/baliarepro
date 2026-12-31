@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-31T04:54:23.659Z",
+ "generated": "2026-12-31T05:47:19.416Z",
  "source": "https://baliareproperty.com/",
- "count": 121,
+ "count": 122,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -1459,7 +1459,7 @@
      "Jl. Anggrek, Ungasan, Kuta Selatan"
     ]
    ],
-   "added": "",
+   "added": "2026-12-31",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -11755,6 +11755,103 @@
     ]
    ],
    "added": "2026-12-21",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga",
+   "url": "https://baliareproperty.com/listing/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga.html",
+   "url_en": "https://baliareproperty.com/en/listing/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga.html",
+   "type": "house",
+   "offer": "sale",
+   "title": "Rumah 2 kamar tidur view sawah dijual atau disewakan di Yeh Gangga, Tabanan",
+   "title_en": "2-bedroom rice field view house for sale or lease in Yeh Gangga, Tabanan",
+   "description": "Rumah 2 kamar tidur fully furnished dengan pemandangan sawah dan di tepi sungai di Yeh Gangga, Tabanan. 2 kamar mandi, ruang laundry, ruang keluarga dan dapur terbuka, serta taman. Sekitar 5 menit ke Pantai Yeh Gangga dan 7 menit ke Pantai Kedungu. Tersedia dijual freehold, leasehold 25 tahun, atau disewa 2 tahun.",
+   "description_en": "Fully furnished 2-bedroom house with rice field views by the river in Yeh Gangga, Tabanan. 2 bathrooms, laundry room, open living area and kitchen, and a garden. About 5 minutes to Yeh Gangga Beach and 7 minutes to Kedungu Beach. Available freehold, as a 25-year leasehold, or for a 2-year rental.",
+   "price": 1500000000,
+   "currency": "IDR",
+   "price_text": "Rp1,5 Miliar",
+   "price_label": "Jual freehold",
+   "price_lines": "Sewa 2 tahun (total, + deposit) | Leasehold 25 tahun (total) | Jual freehold",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": null,
+   "building_m2": null,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "certificate": "",
+   "zoning": "",
+   "location": {
+    "area": "Yeh Gangga",
+    "district": "Tabanan",
+    "regency": "Tabanan",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Yeh Gangga, Tabanan, Kab. Tabanan, Bali",
+    "maps": ""
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/1.jpg?v=e8e3889f",
+    "https://baliareproperty.com/img/wm/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/2.jpg?v=aeac61f0",
+    "https://baliareproperty.com/img/wm/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/3.jpg?v=15f8b7e5",
+    "https://baliareproperty.com/img/wm/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/4.jpg?v=27d07321",
+    "https://baliareproperty.com/img/wm/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/5.jpg?v=e68ef516",
+    "https://baliareproperty.com/img/wm/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/6.jpg?v=6d92a77e",
+    "https://baliareproperty.com/img/wm/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/7.jpg?v=f1a72393",
+    "https://baliareproperty.com/img/wm/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/8.jpg?v=d5275faa",
+    "https://baliareproperty.com/img/wm/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/9.jpg?v=da42e59b",
+    "https://baliareproperty.com/img/wm/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/10.jpg?v=afaeecae"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/1.jpg",
+    "https://baliareproperty.com/img/listing/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/2.jpg",
+    "https://baliareproperty.com/img/listing/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/3.jpg",
+    "https://baliareproperty.com/img/listing/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/4.jpg",
+    "https://baliareproperty.com/img/listing/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/5.jpg",
+    "https://baliareproperty.com/img/listing/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/6.jpg",
+    "https://baliareproperty.com/img/listing/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/7.jpg",
+    "https://baliareproperty.com/img/listing/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/8.jpg",
+    "https://baliareproperty.com/img/listing/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/9.jpg",
+    "https://baliareproperty.com/img/listing/rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga/10.jpg"
+   ],
+   "specs": [
+    [
+     "Kamar tidur",
+     "2"
+    ],
+    [
+     "Kamar mandi",
+     "2"
+    ],
+    [
+     "Ruang",
+     "Ruang keluarga & dapur terbuka, ruang laundry, taman"
+    ],
+    [
+     "Furnitur",
+     "Fully furnished"
+    ],
+    [
+     "View",
+     "Sawah & tepi sungai"
+    ],
+    [
+     "Penawaran",
+     "Jual freehold, leasehold 25 tahun, atau sewa 2 tahun"
+    ],
+    [
+     "Lokasi",
+     "Diberikan saat survei"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
