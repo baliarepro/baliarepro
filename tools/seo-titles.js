@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-hook-585-m2-di-jalan-ratna-ungasan": {
+    id: { t: "Dijual Tanah Hook 585 m² di Jalan Ratna Ungasan, Kuta Selatan Bali", d: "Tanah hook 585 m² di Jl. Ratna, Pura Masuka, Ungasan: SHM, zona permukiman, akses jalan 7 m, cocok untuk villa. Rp8 jt/m² nego (total Rp4,68 M). WhatsApp." },
+    en: { t: "585 m² Corner Land for Sale on Jalan Ratna, Ungasan, Bali", d: "585 m² corner plot on Jl. Ratna, Pura Masuka, Ungasan: SHM, residential zone, 7 m road, ideal for a villa. IDR 8M/m² negotiable (total IDR 4.68B). WhatsApp." },
+    ru: { t: "Продажа углового участка 585 м² на улице Ратна, Унгасан, Бали", d: "Угловой участок 585 м², Пура Масука, Унгасан: SHM, жилая зона, дорога 7 м, под виллу. 8 млн IDR/м², торг (итого 4,68 млрд IDR). Пишите в WhatsApp." } },
   "tanah-1-hektar-full-ocean-view-di-toyaning-ungasan": {
     id: { t: "Dijual Tanah 1 Hektar Full Ocean View di Toyaning Ungasan, Bali", d: "Tanah 10.000 m² full ocean view di Toyaning, Ungasan: SHM, ITR permukiman, muka jalan ±114 m, lingkungan villa mewah. Rp6,5 jt/m² (Rp65 M). WhatsApp." },
     en: { t: "1-Hectare Full Ocean View Land for Sale in Toyaning, Ungasan Bali", d: "10,000 m² full ocean view land in Toyaning, Ungasan: SHM, residential zone, ±114 m road frontage, luxury villa area. IDR 6.5M/m² (IDR 65B). WhatsApp." },
