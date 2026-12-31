@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga": {
+    id: { t: "Dijual / Disewakan Rumah 2 KT View Sawah di Yeh Gangga, Tabanan Bali", d: "Rumah 2 KT 2 KM fully furnished, view sawah & tepi sungai, dekat Pantai Yeh Gangga. Jual Rp1,5 M, leasehold 25 th Rp895 jt, sewa 2 th Rp175 jt. WhatsApp." },
+    en: { t: "2-Bedroom Rice Field View House for Sale or Lease in Yeh Gangga Bali", d: "Furnished 2-bed 2-bath house, rice field & river views near Yeh Gangga Beach. Freehold IDR 1.5B, 25-yr lease IDR 895M, 2-yr rent IDR 175M. WhatsApp." },
+    ru: { t: "Дом 2 спальни с видом на поля: продажа или аренда, Ех Ганга, Бали", d: "Дом с мебелью, 2 спальни, вид на поля и реку, у пляжа Ех Ганга. Продажа 1,5 млрд IDR, лизхолд 25 лет 895 млн, аренда 2 года 175 млн IDR." } },
   "tanah-519-m2-2-shm-di-jalan-anggrek-ungasan": {
     id: { t: "Dijual Tanah 519 m² 2 SHM Posisi Hook di Jalan Anggrek Ungasan Bali", d: "Tanah 519 m² (2 SHM: 250 + 269 m²) di Jl. Anggrek, Ungasan: hook, zona permukiman, jalan 5 m, lingkungan villa. Rp12 jt/m² (total Rp6,228 M). WhatsApp." },
     en: { t: "519 m² Corner Land (2 SHM) for Sale on Jalan Anggrek, Ungasan", d: "519 m² land (2 SHM: 250 + 269 m²) on Jl. Anggrek, Ungasan: corner, residential zone, 5 m road, villa area. IDR 12M/m² (total IDR 6.228B). WhatsApp." },
