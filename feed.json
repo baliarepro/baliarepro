@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-31T03:16:40.812Z",
+ "generated": "2026-12-31T04:40:13.285Z",
  "source": "https://baliareproperty.com/",
- "count": 119,
+ "count": 120,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -1283,6 +1283,87 @@
     [
      "Lokasi",
      "Gg. Pura Tambun, Toyaning, Ungasan"
+    ]
+   ],
+   "added": "2026-12-31",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-hook-585-m2-di-jalan-ratna-ungasan",
+   "url": "https://baliareproperty.com/listing/tanah-hook-585-m2-di-jalan-ratna-ungasan.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-hook-585-m2-di-jalan-ratna-ungasan.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-hook-585-m2-di-jalan-ratna-ungasan.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah hook 585 m² di Jalan Ratna, Ungasan",
+   "title_en": "585 m² corner land on Jalan Ratna, Ungasan",
+   "description": "Tanah 585 m² posisi hook di Jalan Ratna, kawasan Pura Masuka, Ungasan, Kuta Selatan. SHM, zona permukiman, akses jalan 7 m, di lingkungan villa dan hunian. Lokasi strategis untuk dibangun villa.",
+   "description_en": "585 m² corner plot on Jalan Ratna in the Pura Masuka area of Ungasan, South Kuta. SHM, residential zone, 7 m road access, surrounded by villas and homes. A strategic location for building a villa.",
+   "price": 4680000000,
+   "currency": "IDR",
+   "price_text": "Rp4,68 Miliar",
+   "price_label": "Total 585 m²",
+   "price_lines": "Harga per m² (nego) | Harga per are | Total 585 m²",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 585,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "SHM",
+   "zoning": "Permukiman",
+   "location": {
+    "area": "Jl. Ratna, Pura Masuka",
+    "district": "Ungasan",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Jl. Ratna, Pura Masuka, Ungasan, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/zmwyQRk3AbYmSXco6"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-hook-585-m2-di-jalan-ratna-ungasan/1.jpg?v=c7d54740",
+    "https://baliareproperty.com/img/wm/tanah-hook-585-m2-di-jalan-ratna-ungasan/2.jpg?v=1e67b809",
+    "https://baliareproperty.com/img/wm/tanah-hook-585-m2-di-jalan-ratna-ungasan/3.jpg?v=ddea981a",
+    "https://baliareproperty.com/img/wm/tanah-hook-585-m2-di-jalan-ratna-ungasan/4.jpg?v=b8c8792e"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/tanah-hook-585-m2-di-jalan-ratna-ungasan/1.jpg",
+    "https://baliareproperty.com/img/listing/tanah-hook-585-m2-di-jalan-ratna-ungasan/2.jpg",
+    "https://baliareproperty.com/img/listing/tanah-hook-585-m2-di-jalan-ratna-ungasan/3.jpg",
+    "https://baliareproperty.com/img/listing/tanah-hook-585-m2-di-jalan-ratna-ungasan/4.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "585 m² (5,85 are)"
+    ],
+    [
+     "Sertifikat",
+     "SHM"
+    ],
+    [
+     "Zona",
+     "Permukiman"
+    ],
+    [
+     "Posisi",
+     "Hook"
+    ],
+    [
+     "Akses jalan",
+     "Lebar 7 m"
+    ],
+    [
+     "Lokasi",
+     "Jl. Ratna, Pura Masuka, Ungasan, Kuta Selatan"
     ]
    ],
    "added": "",
