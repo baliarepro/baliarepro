@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "villa-baru-2-kamar-tidur-dijual-atau-disewakan-di-ungasan": {
+    id: { t: "Dijual / Disewakan Villa Baru 2 KT Private Pool di Ungasan, Bali", d: "Villa baru 2 lantai, tanah 100 m², bangunan 142 m², 2 KT 2 KM, private pool, furnished, SHM + PBG/SLF. Freehold Rp2,8 M / leasehold 25 th Rp2,6 M. WhatsApp." },
+    en: { t: "New 2-Bedroom Pool Villa for Sale or Leasehold in Ungasan, Bali", d: "New 2-storey villa, land 100 m², building 142 m², 2 bed 2 bath, private pool, furnished, SHM + PBG/SLF. Freehold IDR 2.8B / 25-yr lease IDR 2.6B. WhatsApp." },
+    ru: { t: "Новая вилла 2 спальни с бассейном: продажа или лизхолд, Унгасан", d: "Новая вилла, участок 100 м², дом 142 м², 2 спальни, бассейн, мебель, SHM + PBG/SLF. Фрихолд 2,8 млрд IDR / лизхолд 25 лет 2,6 млрд IDR. WhatsApp." } },
   "villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan": {
     id: { t: "Dijual Villa 3 KT Private Pool & Rooftop Ocean View di Ungasan Bali", d: "Villa freehold 3 KT, tanah 200 m², bangunan 168 m², private pool, rooftop view laut & GWK, SHM + PBG + SLF. 5 menit ke Melasti. Rp1,95 M. WhatsApp." },
     en: { t: "3-Bedroom Villa with Pool & Ocean-View Rooftop for Sale in Ungasan", d: "Freehold 3-bed villa, land 200 m², building 168 m², private pool, ocean & GWK view rooftop, SHM + PBG + SLF. 5 min to Melasti. IDR 1.95B. WhatsApp." },
