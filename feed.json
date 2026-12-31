@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-30T14:08:16.502Z",
+ "generated": "2026-12-31T01:34:16.656Z",
  "source": "https://baliareproperty.com/",
- "count": 114,
+ "count": 115,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -7394,6 +7394,107 @@
     ]
    ],
    "added": "2026-12-30",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan",
+   "url": "https://baliareproperty.com/listing/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan.html",
+   "url_en": "https://baliareproperty.com/en/listing/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan.html",
+   "type": "villa",
+   "offer": "sale",
+   "title": "Villa 3 kamar tidur private pool & rooftop ocean view di Ungasan",
+   "title_en": "3-bedroom villa with private pool & ocean-view rooftop in Ungasan",
+   "description": "Villa freehold 3 kamar tidur dengan kolam renang pribadi dan rooftop berpemandangan laut serta GWK di Ungasan, Kuta Selatan. Tanah 200 m², bangunan 168 m². Legalitas lengkap: SHM, PBG, dan SLF. Sekitar 5 menit ke Pantai Melasti, 10 menit ke Pantai Pandawa dan Tanah Barak, 15 menit ke Pantai Uluwatu.",
+   "description_en": "Freehold 3-bedroom villa with a private pool and a rooftop overlooking the ocean and GWK in Ungasan, South Kuta. Land 200 m², building 168 m². Complete legal documents: SHM, PBG and SLF. About 5 minutes to Melasti Beach, 10 minutes to Pandawa and Tanah Barak beaches, 15 minutes to Uluwatu Beach.",
+   "price": 1950000000,
+   "currency": "IDR",
+   "price_text": "Rp1,95 Miliar",
+   "price_label": "Harga (freehold)",
+   "price_lines": "Harga (freehold)",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 200,
+   "building_m2": 168,
+   "bedrooms": 3,
+   "bathrooms": null,
+   "certificate": "SHM (freehold)",
+   "zoning": "",
+   "location": {
+    "area": "Ungasan",
+    "district": "Kuta Selatan",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Ungasan, Kuta Selatan, Kab. Badung, Bali",
+    "maps": ""
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/1.jpg?v=274e94ee",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/2.jpg?v=127c94ee",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/3.jpg?v=bb47387c",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/4.jpg?v=160ae7e6",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/5.jpg?v=1659f0f7",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/6.jpg?v=6d3d6337",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/7.jpg?v=bf376920",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/8.jpg?v=ecd8d81a",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/9.jpg?v=aabd4c72",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/10.jpg?v=717b9719"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/1.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/2.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/3.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/4.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/5.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/6.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/7.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/8.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/9.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-private-pool-rooftop-ocean-view-ungasan/10.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "200 m² (2 are)"
+    ],
+    [
+     "Luas bangunan",
+     "168 m²"
+    ],
+    [
+     "Kamar tidur",
+     "3"
+    ],
+    [
+     "Kolam renang",
+     "Private pool"
+    ],
+    [
+     "Rooftop",
+     "Ocean view & GWK view"
+    ],
+    [
+     "Sertifikat",
+     "SHM (freehold)"
+    ],
+    [
+     "Izin",
+     "PBG & SLF"
+    ],
+    [
+     "Lokasi",
+     "Diberikan saat survei"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
