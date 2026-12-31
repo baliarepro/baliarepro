@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "villa-2-kamar-tidur-private-pool-di-tumbak-bayuh": {
+    id: { t: "Dijual Villa 2 Kamar Tidur Private Pool di Tumbak Bayuh, Mengwi Bali", d: "Villa 2 lantai modern tropis, tanah 100 m², bangunan 133 m², 2 KT kamar mandi dalam, private pool, listrik 7.700 W, WiFi & CCTV, dekat Canggu. Rp3,5 M. WhatsApp." },
+    en: { t: "2-Bedroom Villa with Private Pool for Sale in Tumbak Bayuh, Bali", d: "Modern tropical 2-storey villa near Canggu, land 100 m², building 133 m², 2 en-suite bedrooms, private pool, 7,700 W power, WiFi & CCTV. IDR 3.5B. WhatsApp." },
+    ru: { t: "Продажа виллы с 2 спальнями и бассейном в Тумбак Баюх, Бали", d: "Вилла у Чангу, участок 100 м², дом 133 м², 2 спальни с ванными, бассейн, 7 700 Вт, WiFi и камеры, с мебелью. 3,5 млрд IDR. Пишите в WhatsApp." } },
   "villa-3-kamar-tidur-private-pool-di-kerobokan": {
     id: { t: "Dijual Villa 3 Kamar Tidur Private Pool di Kerobokan, Kuta Utara Bali", d: "Villa 2 lantai bergaya Mediterania, tanah 110 m², bangunan 153 m², 3 KT kamar mandi dalam, private pool, listrik 7.700 W, WiFi & CCTV. Rp3,8 M. WhatsApp." },
     en: { t: "3-Bedroom Villa with Private Pool for Sale in Kerobokan, Bali", d: "Mediterranean-style 2-storey villa, land 110 m², building 153 m², 3 en-suite bedrooms, private pool, 7,700 W power, WiFi & CCTV. IDR 3.8B. WhatsApp." },
