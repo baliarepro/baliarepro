@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-31T02:03:23.177Z",
+ "generated": "2026-12-31T02:17:39.143Z",
  "source": "https://baliareproperty.com/",
- "count": 117,
+ "count": 118,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -9311,7 +9311,7 @@
      "Diberikan saat survei"
     ]
    ],
-   "added": "",
+   "added": "2026-12-31",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -9641,6 +9641,103 @@
     ]
    ],
    "added": "2026-11-29",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "villa-2-kamar-tidur-private-pool-di-tumbak-bayuh",
+   "url": "https://baliareproperty.com/listing/villa-2-kamar-tidur-private-pool-di-tumbak-bayuh.html",
+   "url_en": "https://baliareproperty.com/en/listing/villa-2-kamar-tidur-private-pool-di-tumbak-bayuh.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/villa-2-kamar-tidur-private-pool-di-tumbak-bayuh.html",
+   "type": "villa",
+   "offer": "sale",
+   "title": "Villa 2 kamar tidur dengan private pool di Tumbak Bayuh",
+   "title_en": "2-bedroom villa with private pool in Tumbak Bayuh",
+   "description": "Villa 2 lantai bergaya modern tropis di kawasan Tumbak Bayuh, Buduk, Mengwi, tidak jauh dari Canggu. Tanah 100 m², bangunan 133 m², 2 kamar tidur dengan kamar mandi dalam, ruang keluarga, ruang makan, dapur, dan kolam renang pribadi dengan deck. Listrik 7.700 watt, WiFi dan CCTV sudah terpasang. Furnished dan siap huni atau disewakan.",
+   "description_en": "Modern tropical 2-storey villa in the Tumbak Bayuh area of Buduk, Mengwi, not far from Canggu. Land 100 m², building 133 m², 2 en-suite bedrooms, living room, dining room, kitchen and a private pool with deck. 7,700-watt electricity, WiFi and CCTV installed. Furnished and ready to live in or rent out.",
+   "price": 3500000000,
+   "currency": "IDR",
+   "price_text": "Rp3,5 Miliar",
+   "price_label": "Harga",
+   "price_lines": "Harga",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 100,
+   "building_m2": 133,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "certificate": "",
+   "zoning": "",
+   "location": {
+    "area": "Tumbak Bayuh, Buduk",
+    "district": "Mengwi",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Tumbak Bayuh, Buduk, Mengwi, Kab. Badung, Bali",
+    "maps": ""
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/villa-2-kamar-tidur-private-pool-di-tumbak-bayuh/1.jpg?v=5e844b21",
+    "https://baliareproperty.com/img/wm/villa-2-kamar-tidur-private-pool-di-tumbak-bayuh/2.jpg?v=bc459e81",
+    "https://baliareproperty.com/img/wm/villa-2-kamar-tidur-private-pool-di-tumbak-bayuh/3.jpg?v=e0d39e18",
+    "https://baliareproperty.com/img/wm/villa-2-kamar-tidur-private-pool-di-tumbak-bayuh/4.jpg?v=6293c37b",
+    "https://baliareproperty.com/img/wm/villa-2-kamar-tidur-private-pool-di-tumbak-bayuh/5.jpg?v=8dc1b298",
+    "https://baliareproperty.com/img/wm/villa-2-kamar-tidur-private-pool-di-tumbak-bayuh/6.jpg?v=98632fce"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/villa-2-kamar-tidur-private-pool-di-tumbak-bayuh/1.jpg",
+    "https://baliareproperty.com/img/listing/villa-2-kamar-tidur-private-pool-di-tumbak-bayuh/2.jpg",
+    "https://baliareproperty.com/img/listing/villa-2-kamar-tidur-private-pool-di-tumbak-bayuh/3.jpg",
+    "https://baliareproperty.com/img/listing/villa-2-kamar-tidur-private-pool-di-tumbak-bayuh/4.jpg",
+    "https://baliareproperty.com/img/listing/villa-2-kamar-tidur-private-pool-di-tumbak-bayuh/5.jpg",
+    "https://baliareproperty.com/img/listing/villa-2-kamar-tidur-private-pool-di-tumbak-bayuh/6.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "100 m² (1 are)"
+    ],
+    [
+     "Luas bangunan",
+     "133 m²"
+    ],
+    [
+     "Kamar tidur",
+     "2 (semua kamar mandi dalam)"
+    ],
+    [
+     "Kamar mandi",
+     "2"
+    ],
+    [
+     "Kolam renang",
+     "Private pool"
+    ],
+    [
+     "Ruang",
+     "Ruang keluarga, ruang makan, dapur"
+    ],
+    [
+     "Listrik",
+     "7.700 watt"
+    ],
+    [
+     "Fasilitas",
+     "WiFi & CCTV"
+    ],
+    [
+     "Lokasi",
+     "Diberikan saat survei"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
