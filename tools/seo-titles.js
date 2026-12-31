@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "villa-3-kamar-tidur-private-pool-di-kerobokan": {
+    id: { t: "Dijual Villa 3 Kamar Tidur Private Pool di Kerobokan, Kuta Utara Bali", d: "Villa 2 lantai bergaya Mediterania, tanah 110 m², bangunan 153 m², 3 KT kamar mandi dalam, private pool, listrik 7.700 W, WiFi & CCTV. Rp3,8 M. WhatsApp." },
+    en: { t: "3-Bedroom Villa with Private Pool for Sale in Kerobokan, Bali", d: "Mediterranean-style 2-storey villa, land 110 m², building 153 m², 3 en-suite bedrooms, private pool, 7,700 W power, WiFi & CCTV. IDR 3.8B. WhatsApp." },
+    ru: { t: "Продажа виллы с 3 спальнями и бассейном в Керобокане, Бали", d: "Вилла в средиземноморском стиле, участок 110 м², дом 153 м², 3 спальни с ванными, бассейн, 7 700 Вт, WiFi и камеры. 3,8 млрд IDR. Пишите в WhatsApp." } },
   "villa-baru-2-kamar-tidur-dijual-atau-disewakan-di-ungasan": {
     id: { t: "Dijual / Disewakan Villa Baru 2 KT Private Pool di Ungasan, Bali", d: "Villa baru 2 lantai, tanah 100 m², bangunan 142 m², 2 KT 2 KM, private pool, furnished, SHM + PBG/SLF. Freehold Rp2,8 M / leasehold 25 th Rp2,6 M. WhatsApp." },
     en: { t: "New 2-Bedroom Pool Villa for Sale or Leasehold in Ungasan, Bali", d: "New 2-storey villa, land 100 m², building 142 m², 2 bed 2 bath, private pool, furnished, SHM + PBG/SLF. Freehold IDR 2.8B / 25-yr lease IDR 2.6B. WhatsApp." },
