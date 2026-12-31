@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-31T04:40:13.285Z",
+ "generated": "2026-12-31T04:54:23.659Z",
  "source": "https://baliareproperty.com/",
- "count": 120,
+ "count": 121,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -1364,6 +1364,99 @@
     [
      "Lokasi",
      "Jl. Ratna, Pura Masuka, Ungasan, Kuta Selatan"
+    ]
+   ],
+   "added": "2026-12-31",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-519-m2-2-shm-di-jalan-anggrek-ungasan",
+   "url": "https://baliareproperty.com/listing/tanah-519-m2-2-shm-di-jalan-anggrek-ungasan.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-519-m2-2-shm-di-jalan-anggrek-ungasan.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-519-m2-2-shm-di-jalan-anggrek-ungasan.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 519 m² (2 SHM) posisi hook di Jalan Anggrek, Ungasan",
+   "title_en": "519 m² corner land (2 SHM titles) on Jalan Anggrek, Ungasan",
+   "description": "Tanah 519 m² (5,19 are) di Jalan Anggrek, Ungasan, Kuta Selatan, terdiri dari 2 SHM: bidang depan 250 m² posisi hook dengan lebar depan 12 m, dan bidang belakang 269 m² dengan lebar 18 m. Zona permukiman, akses jalan 5 m, hadap barat dan utara. Lingkungan sudah banyak villa, strategis untuk villa dan investasi jangka panjang. Sekitar 4 menit ke Karma Kandara dan 9 menit ke Pantai Melasti.",
+   "description_en": "519 m² (5.19 are) of land on Jalan Anggrek, Ungasan, South Kuta, made up of 2 SHM titles: a 250 m² front corner plot with 12 m frontage and a 269 m² rear plot 18 m wide. Residential zone, 5 m road access, facing west and north. Already a villa neighbourhood — strategic for a villa and long-term investment. About 4 minutes to Karma Kandara and 9 minutes to Melasti Beach.",
+   "price": 6228000000,
+   "currency": "IDR",
+   "price_text": "Rp6,228 Miliar",
+   "price_label": "Total 519 m²",
+   "price_lines": "Harga per m² | Harga per are | Total 519 m²",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 519,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "2 SHM (250 m² + 269 m²)",
+   "zoning": "Permukiman",
+   "location": {
+    "area": "Jl. Anggrek",
+    "district": "Ungasan",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Jl. Anggrek, Ungasan, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/CQeZK96dNW4FVUVZ9"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-519-m2-2-shm-di-jalan-anggrek-ungasan/1.jpg?v=a6d4f381",
+    "https://baliareproperty.com/img/wm/tanah-519-m2-2-shm-di-jalan-anggrek-ungasan/2.jpg?v=d2dd2c7c",
+    "https://baliareproperty.com/img/wm/tanah-519-m2-2-shm-di-jalan-anggrek-ungasan/3.jpg?v=94707d27",
+    "https://baliareproperty.com/img/wm/tanah-519-m2-2-shm-di-jalan-anggrek-ungasan/4.jpg?v=80a5ca85",
+    "https://baliareproperty.com/img/wm/tanah-519-m2-2-shm-di-jalan-anggrek-ungasan/5.jpg?v=6afbddc1",
+    "https://baliareproperty.com/img/wm/tanah-519-m2-2-shm-di-jalan-anggrek-ungasan/6.jpg?v=cc914b78"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/tanah-519-m2-2-shm-di-jalan-anggrek-ungasan/1.jpg",
+    "https://baliareproperty.com/img/listing/tanah-519-m2-2-shm-di-jalan-anggrek-ungasan/2.jpg",
+    "https://baliareproperty.com/img/listing/tanah-519-m2-2-shm-di-jalan-anggrek-ungasan/3.jpg",
+    "https://baliareproperty.com/img/listing/tanah-519-m2-2-shm-di-jalan-anggrek-ungasan/4.jpg",
+    "https://baliareproperty.com/img/listing/tanah-519-m2-2-shm-di-jalan-anggrek-ungasan/5.jpg",
+    "https://baliareproperty.com/img/listing/tanah-519-m2-2-shm-di-jalan-anggrek-ungasan/6.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "519 m² (5,19 are)"
+    ],
+    [
+     "Sertifikat",
+     "2 SHM (250 m² + 269 m²)"
+    ],
+    [
+     "Bidang depan",
+     "250 m², hook, lebar depan 12 m"
+    ],
+    [
+     "Bidang belakang",
+     "269 m², lebar 18 m"
+    ],
+    [
+     "Zona",
+     "Permukiman"
+    ],
+    [
+     "Akses jalan",
+     "Lebar 5 m"
+    ],
+    [
+     "Hadap",
+     "Barat & Utara"
+    ],
+    [
+     "Lokasi",
+     "Jl. Anggrek, Ungasan, Kuta Selatan"
     ]
    ],
    "added": "",
