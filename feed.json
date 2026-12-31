@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-31T02:17:39.143Z",
+ "generated": "2026-12-31T03:16:40.812Z",
  "source": "https://baliareproperty.com/",
- "count": 118,
+ "count": 119,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -1185,6 +1185,107 @@
     ]
    ],
    "added": "2026-11-15",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-1-hektar-full-ocean-view-di-toyaning-ungasan",
+   "url": "https://baliareproperty.com/listing/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 1 hektar full ocean view di Toyaning, Ungasan",
+   "title_en": "1-hectare full ocean view land in Toyaning, Ungasan",
+   "description": "Lahan 1 hektar (10.000 m² / 100 are) dengan pemandangan laut penuh di Toyaning, Ungasan, Kuta Selatan. SHM, ITR permukiman, akses mobil, dengan muka jalan melebar ±114 m sehingga mudah dipecah menjadi beberapa kavling. Berada di lingkungan villa mewah, sangat cocok untuk villa resort.",
+   "description_en": "1-hectare plot (10,000 m² / 100 are) with full ocean views in Toyaning, Ungasan, South Kuta. SHM, residential zone (ITR), car access, with a wide ±114 m road frontage that makes it easy to subdivide into several plots. Set among luxury villas, ideal for a villa resort.",
+   "price": 65000000000,
+   "currency": "IDR",
+   "price_text": "Rp65 Miliar",
+   "price_label": "Total 10.000 m²",
+   "price_lines": "Harga per m² | Harga per are | Total 10.000 m²",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 10000,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "SHM",
+   "zoning": "Permukiman (ITR)",
+   "location": {
+    "area": "Toyaning",
+    "district": "Ungasan",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Toyaning, Ungasan, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/Um583pHadf7C1TTp7"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/1.jpg?v=451cf2c9",
+    "https://baliareproperty.com/img/wm/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/2.jpg?v=6723b1a7",
+    "https://baliareproperty.com/img/wm/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/3.jpg?v=b582af93",
+    "https://baliareproperty.com/img/wm/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/4.jpg?v=475107e7",
+    "https://baliareproperty.com/img/wm/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/5.jpg?v=3c3b1699",
+    "https://baliareproperty.com/img/wm/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/6.jpg?v=1321c45d",
+    "https://baliareproperty.com/img/wm/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/7.jpg?v=3d63394c",
+    "https://baliareproperty.com/img/wm/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/8.jpg?v=2bc675e0",
+    "https://baliareproperty.com/img/wm/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/9.jpg?v=3a1c7c21",
+    "https://baliareproperty.com/img/wm/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/10.jpg?v=9c480f36"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/1.jpg",
+    "https://baliareproperty.com/img/listing/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/2.jpg",
+    "https://baliareproperty.com/img/listing/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/3.jpg",
+    "https://baliareproperty.com/img/listing/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/4.jpg",
+    "https://baliareproperty.com/img/listing/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/5.jpg",
+    "https://baliareproperty.com/img/listing/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/6.jpg",
+    "https://baliareproperty.com/img/listing/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/7.jpg",
+    "https://baliareproperty.com/img/listing/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/8.jpg",
+    "https://baliareproperty.com/img/listing/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/9.jpg",
+    "https://baliareproperty.com/img/listing/tanah-1-hektar-full-ocean-view-di-toyaning-ungasan/10.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "10.000 m² (1 ha / 100 are)"
+    ],
+    [
+     "Sertifikat",
+     "SHM"
+    ],
+    [
+     "Zona",
+     "Permukiman (ITR)"
+    ],
+    [
+     "Muka jalan",
+     "±114 m"
+    ],
+    [
+     "Akses jalan",
+     "Akses mobil"
+    ],
+    [
+     "View",
+     "Full ocean view"
+    ],
+    [
+     "Lingkungan",
+     "Villa mewah"
+    ],
+    [
+     "Lokasi",
+     "Gg. Pura Tambun, Toyaning, Ungasan"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -9737,7 +9838,7 @@
      "Diberikan saat survei"
     ]
    ],
-   "added": "",
+   "added": "2026-12-31",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
