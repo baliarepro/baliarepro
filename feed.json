@@ -1,7 +1,7 @@
 {
- "generated": "2027-01-02T07:17:43.244Z",
+ "generated": "2027-01-02T07:55:32.275Z",
  "source": "https://baliareproperty.com/",
- "count": 124,
+ "count": 125,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -274,7 +274,7 @@
      "Diberikan saat survei"
     ]
    ],
-   "added": "",
+   "added": "2027-01-02",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -6458,6 +6458,89 @@
     ]
    ],
    "added": "2026-12-08",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-11360-m2-zona-perdagangan-dekat-pelabuhan-pengambengan",
+   "url": "https://baliareproperty.com/listing/tanah-11360-m2-zona-perdagangan-dekat-pelabuhan-pengambengan.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-11360-m2-zona-perdagangan-dekat-pelabuhan-pengambengan.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-11360-m2-zona-perdagangan-dekat-pelabuhan-pengambengan.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 11.360 m² zona perdagangan dekat Pelabuhan Pengambengan, Jembrana",
+   "title_en": "11,360 m² commercial-zone land near Pengambengan Port, Jembrana",
+   "description": "Lahan 11.360 m² (113,6 are) SHM di Pengambengan, Negara, Jembrana, dekat Pelabuhan Perikanan Pengambengan. Zona perdagangan & jasa, lebar depan 56 m menghadap jalan, lebar belakang 72 m, panjang ±186 m. Sangat cocok untuk industri, gudang, atau investasi jangka panjang karena dekat pelabuhan dan kawasan industri perikanan.",
+   "description_en": "Lahan 11,360 m² (113.6 are) SHM di Pengambengan, Negara, Jembrana, dekat Pelabuhan Perikanan Pengambengan. Zona perdagangan & jasa, lebar depan 56 m menghadap jalan, lebar belakang 72 m, panjang ±186 m. Sangat cocok untuk industri, gudang, atau investasi jangka panjang karena dekat pelabuhan dan kawasan industri perikanan.",
+   "price": 5680000000,
+   "currency": "IDR",
+   "price_text": "Rp5,68 Miliar",
+   "price_label": "Total 11.360 m²",
+   "price_lines": "Harga per are | Total 11.360 m²",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 11360,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "SHM",
+   "zoning": "Perdagangan & jasa",
+   "location": {
+    "area": "Pengambengan",
+    "district": "Negara, Jembrana",
+    "regency": "Jembrana",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Pengambengan, Negara, Jembrana, Kab. Jembrana, Bali",
+    "maps": "https://goo.gl/maps/Y5jWPGc3WiCrWYMV6"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-11360-m2-zona-perdagangan-dekat-pelabuhan-pengambengan/1.jpg?v=240ae2cd",
+    "https://baliareproperty.com/img/wm/tanah-11360-m2-zona-perdagangan-dekat-pelabuhan-pengambengan/2.jpg?v=dac27929",
+    "https://baliareproperty.com/img/wm/tanah-11360-m2-zona-perdagangan-dekat-pelabuhan-pengambengan/3.jpg?v=28f25e73"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/tanah-11360-m2-zona-perdagangan-dekat-pelabuhan-pengambengan/1.jpg",
+    "https://baliareproperty.com/img/listing/tanah-11360-m2-zona-perdagangan-dekat-pelabuhan-pengambengan/2.jpg",
+    "https://baliareproperty.com/img/listing/tanah-11360-m2-zona-perdagangan-dekat-pelabuhan-pengambengan/3.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "11.360 m² (113,6 are)"
+    ],
+    [
+     "Dimensi",
+     "Depan 56 m, belakang 72 m, panjang ±186 m"
+    ],
+    [
+     "Sertifikat",
+     "SHM"
+    ],
+    [
+     "Zona",
+     "Perdagangan & jasa"
+    ],
+    [
+     "Akses jalan",
+     "Muka jalan 56 m"
+    ],
+    [
+     "Dekat",
+     "Pelabuhan Perikanan Pengambengan"
+    ],
+    [
+     "Lokasi",
+     "Pengambengan, Negara, Jembrana"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
