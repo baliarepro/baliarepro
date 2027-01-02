@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-253-m2-zona-pariwisata-dekat-pantai-nunggalan-pecatu": {
+    id: { t: "Dijual Tanah 253 m² Zona Pariwisata Dekat Pantai Nunggalan Pecatu", d: "Tanah kosong 253 m² dekat Pantai Nunggalan, Pecatu: zona pariwisata, HGB, akses jalan 4 m, cocok untuk villa. Rp1,2 M/are nett (total Rp3,036 M). WhatsApp." },
+    en: { t: "253 m² Tourism Zone Land for Sale near Nunggalan Beach, Pecatu", d: "253 m² vacant land near Nunggalan Beach, Pecatu: tourism zone, HGB title, 4 m road, ideal for a villa. IDR 1.2B/are nett (total IDR 3.036B). WhatsApp." },
+    ru: { t: "Продажа участка 253 м² у пляжа Нунггалан, Пекату, Бали", d: "Участок 253 м² у пляжа Нунггалан: туристическая зона, HGB, дорога 4 м, под виллу. 1,2 млрд IDR/аре нетто (итого 3,036 млрд IDR). WhatsApp." } },
   "tanah-1500-m2-ocean-view-zona-pariwisata-dekat-golf-pandawa": {
     id: { t: "Dijual Tanah 1.500 m² Ocean View Zona Pink Dekat Golf Pandawa Bali", d: "Tanah 1.500 m² SHM zona pariwisata dengan view laut dekat Golf Pandawa, Kuta Selatan: 3 sisi jalan 5 m, cocok villa/resort. Rp785 jt/are (Rp11,775 M). WhatsApp." },
     en: { t: "1,500 m² Ocean View Pink Zone Land for Sale near Pandawa Golf, Bali", d: "1,500 m² SHM tourism-zone land with ocean views near Pandawa Golf, South Kuta: 5 m roads on 3 sides, ideal for villas. IDR 785M/are (IDR 11.775B). WhatsApp." },
