@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-11360-m2-zona-perdagangan-dekat-pelabuhan-pengambengan": {
+    id: { t: "Dijual Tanah 1,1 Ha Zona Perdagangan Dekat Pelabuhan Pengambengan Bali", d: "Tanah 11.360 m² SHM zona perdagangan & jasa dekat Pelabuhan Pengambengan, Jembrana: muka jalan 56 m, cocok industri/gudang. Rp50 jt/are (Rp5,68 M). WhatsApp." },
+    en: { t: "1.1 Ha Commercial Land for Sale near Pengambengan Port, Jembrana Bali", d: "11,360 m² SHM trade & services zone land near Pengambengan Port, Jembrana: 56 m frontage, ideal for industry/warehouse. IDR 50M/are (IDR 5.68B). WhatsApp." },
+    ru: { t: "Продажа участка 1,1 га у порта Пенгамбенган, Джембрана, Бали", d: "Участок 11 360 м² SHM, зона торговли и услуг у порта Пенгамбенган: фасад 56 м, под склад/производство. 50 млн IDR/аре (5,68 млрд IDR). WhatsApp." } },
   "tanah-636-m2-ocean-view-termasuk-rumah-di-balangan": {
     id: { t: "Dijual Tanah 636 m² Ocean View Termasuk Rumah di Balangan, Bali", d: "Tanah 636 m² SHM zona pink di Balangan, view laut tanpa halangan, termasuk rumah, jalan 5 m, listrik & PDAM. Rp650 jt/are (total Rp4,134 M). WhatsApp." },
     en: { t: "636 m² Ocean View Land with House for Sale in Balangan, Bali", d: "636 m² SHM pink-zone land in Balangan with unobstructed ocean views, house included, 5 m road, power & water. IDR 650M/are (total IDR 4.134B). WhatsApp." },
