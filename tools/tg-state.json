@@ -649,6 +649,11 @@
       "id": 752,
       "permalink": "https://t.me/baliareproperty/752",
       "at": "2027-01-02T10:12:29.456Z"
+    },
+    "tanah-1500-m2-ocean-view-zona-pariwisata-dekat-golf-pandawa": {
+      "id": 756,
+      "permalink": "https://t.me/baliareproperty/756",
+      "at": "2027-01-02T11:18:03.014Z"
     }
   },
   "drops": {
@@ -678,10 +683,5 @@
       "at": "2026-12-24T05:11:22.798Z"
     }
   },
-  "errors": {
-    "tanah-1500-m2-ocean-view-zona-pariwisata-dekat-golf-pandawa": {
-      "msg": "sendMediaGroup: Bad Request: failed to send message #1 with the error message \"WEBPAGE_CURL_FAILED\"",
-      "at": "2027-01-02T11:16:11.018Z"
-    }
-  }
+  "errors": {}
 }
