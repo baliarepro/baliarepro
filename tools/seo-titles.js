@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan": {
+    id: { t: "Dijual Villa 3 KT Fully Furnished Private Pool di Kesambi Kerobokan", d: "Villa 2 lantai siap huni, tanah 160 m², 3 KT 3 KM, private pool, parkir mobil, fully furnished, SHM zona kuning, jalan 5 m. Rp3,2 M. WhatsApp." },
+    en: { t: "Fully Furnished 3-Bedroom Pool Villa for Sale in Kesambi, Kerobokan", d: "Move-in ready 2-storey villa, land 160 m², 3 bed 3 bath, private pool, car parking, fully furnished, SHM freehold, 5 m road. IDR 3.2B. WhatsApp." },
+    ru: { t: "Продажа меблированной виллы с 3 спальнями в Кесамби, Керобокан", d: "Вилла готова к заселению: участок 160 м², 3 спальни, 3 ванные, бассейн, парковка, мебель, SHM фрихолд, дорога 5 м. 3,2 млрд IDR. WhatsApp." } },
   "tanah-300-m2-termasuk-villa-lama-di-pengubengan-kauh-kerobokan": {
     id: { t: "Dijual Tanah 300 m² Termasuk Villa Lama di Kerobokan, Kuta Utara Bali", d: "Tanah 300 m² di Pengubengan Kauh, Kerobokan, harga nilai tanah, villa lama 2 lantai ikut dijual, jalan 4 m, ±50 m dari jalan utama. Rp3 M. WhatsApp." },
     en: { t: "300 m² Land with Old Villa for Sale in Kerobokan, North Kuta, Bali", d: "300 m² land in Pengubengan Kauh, Kerobokan at land value, old 2-storey villa included, 4 m road, ±50 m from the main road. IDR 3B. WhatsApp." },
