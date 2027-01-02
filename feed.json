@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-31T05:47:19.416Z",
+ "generated": "2027-01-02T05:56:05.012Z",
  "source": "https://baliareproperty.com/",
- "count": 122,
+ "count": 123,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -2961,6 +2961,89 @@
     ]
    ],
    "added": "2026-11-04",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-420-m2-disewakan-di-cemongkak-pecatu",
+   "url": "https://baliareproperty.com/listing/tanah-420-m2-disewakan-di-cemongkak-pecatu.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-420-m2-disewakan-di-cemongkak-pecatu.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-420-m2-disewakan-di-cemongkak-pecatu.html",
+   "type": "land",
+   "offer": "rent",
+   "title": "Tanah 420 m² disewakan di Cemongkak, Pecatu",
+   "title_en": "420 m² land for lease in Cemongkak, Pecatu",
+   "description": "Tanah 420 m² (4,2 are) disewakan jangka panjang di Cemongkak, Pecatu, Kuta Selatan. SHM, zona pink, akses jalan 5 m, dikelilingi kompleks villa. Cocok untuk membangun villa sewa di kawasan Pecatu – Uluwatu yang terus berkembang.",
+   "description_en": "420 m² (4.2 are) plot for long-term lease in Cemongkak, Pecatu, South Kuta. SHM, pink zone, 5 m road access, surrounded by villa complexes. Ideal for building a rental villa in the fast-growing Pecatu – Uluwatu area.",
+   "price": 189000000,
+   "currency": "IDR",
+   "price_text": "Rp189 jt",
+   "price_label": "Sewa 4,2 are per tahun",
+   "price_lines": "Sewa per are/tahun | Sewa 4,2 are per tahun",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 420,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "SHM",
+   "zoning": "Pink",
+   "location": {
+    "area": "Cemongkak",
+    "district": "Pecatu",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Cemongkak, Pecatu, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/H7YjsKcKbZhn5JNX6"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-420-m2-disewakan-di-cemongkak-pecatu/1.jpg?v=dd9ef83f",
+    "https://baliareproperty.com/img/wm/tanah-420-m2-disewakan-di-cemongkak-pecatu/2.jpg?v=26d2f1f1",
+    "https://baliareproperty.com/img/wm/tanah-420-m2-disewakan-di-cemongkak-pecatu/3.jpg?v=146aff55"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/tanah-420-m2-disewakan-di-cemongkak-pecatu/1.jpg",
+    "https://baliareproperty.com/img/listing/tanah-420-m2-disewakan-di-cemongkak-pecatu/2.jpg",
+    "https://baliareproperty.com/img/listing/tanah-420-m2-disewakan-di-cemongkak-pecatu/3.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "420 m² (4,2 are)"
+    ],
+    [
+     "Sertifikat",
+     "SHM"
+    ],
+    [
+     "Zona",
+     "Pink"
+    ],
+    [
+     "Akses jalan",
+     "Lebar 5 m"
+    ],
+    [
+     "Lingkungan",
+     "Kompleks villa"
+    ],
+    [
+     "Penawaran",
+     "Sewa jangka panjang (leasehold)"
+    ],
+    [
+     "Lokasi",
+     "Cemongkak, Pecatu, Kuta Selatan"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -11851,7 +11934,7 @@
      "Diberikan saat survei"
     ]
    ],
-   "added": "",
+   "added": "2026-12-31",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
