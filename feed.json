@@ -1,7 +1,7 @@
 {
- "generated": "2027-01-02T10:08:22.710Z",
+ "generated": "2027-01-02T11:11:41.421Z",
  "source": "https://baliareproperty.com/",
- "count": 128,
+ "count": 129,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -4065,6 +4065,87 @@
     ]
    ],
    "added": "2027-01-02",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-1500-m2-ocean-view-zona-pariwisata-dekat-golf-pandawa",
+   "url": "https://baliareproperty.com/listing/tanah-1500-m2-ocean-view-zona-pariwisata-dekat-golf-pandawa.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-1500-m2-ocean-view-zona-pariwisata-dekat-golf-pandawa.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-1500-m2-ocean-view-zona-pariwisata-dekat-golf-pandawa.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 1.500 m² ocean view zona pariwisata dekat Golf Pandawa",
+   "title_en": "1,500 m² ocean view land in the tourism zone near Pandawa Golf",
+   "description": "Tanah kosong 1.500 m² (15 are) dengan pemandangan laut, dekat lapangan golf Bukit Pandawa, Kuta Selatan. SHM, zona pariwisata (pink), dengan 3 sisi akses jalan masing-masing selebar 5 m (±47 × 33 m). Cocok untuk kompleks villa, resort kecil, atau investasi.",
+   "description_en": "1,500 m² (15 are) vacant land with ocean views near the Bukit Pandawa golf course, South Kuta. SHM, tourism (pink) zone, with road access on 3 sides, each 5 m wide (±47 × 33 m). Ideal for a villa complex, boutique resort or investment.",
+   "price": 11775000000,
+   "currency": "IDR",
+   "price_text": "Rp11,775 Miliar",
+   "price_label": "Total 1.500 m²",
+   "price_lines": "Harga per are | Total 1.500 m²",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 1500,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "SHM",
+   "zoning": "Pariwisata (pink)",
+   "location": {
+    "area": "Dekat Golf Pandawa",
+    "district": "Kuta Selatan",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Dekat Golf Pandawa, Kuta Selatan, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/kLqzvwg8XBxEjq7g8"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-1500-m2-ocean-view-zona-pariwisata-dekat-golf-pandawa/1.jpg?v=21c50326",
+    "https://baliareproperty.com/img/wm/tanah-1500-m2-ocean-view-zona-pariwisata-dekat-golf-pandawa/2.jpg?v=a7b87941"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/tanah-1500-m2-ocean-view-zona-pariwisata-dekat-golf-pandawa/1.jpg",
+    "https://baliareproperty.com/img/listing/tanah-1500-m2-ocean-view-zona-pariwisata-dekat-golf-pandawa/2.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "1.500 m² (15 are)"
+    ],
+    [
+     "Dimensi",
+     "±47 × 33 m"
+    ],
+    [
+     "Sertifikat",
+     "SHM"
+    ],
+    [
+     "Zona",
+     "Pariwisata (pink)"
+    ],
+    [
+     "Akses jalan",
+     "3 sisi jalan, lebar 5 m"
+    ],
+    [
+     "View",
+     "Ocean view"
+    ],
+    [
+     "Lokasi",
+     "Dekat Golf Pandawa, Kuta Selatan"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -8422,7 +8503,7 @@
      "Diberikan saat survei"
     ]
    ],
-   "added": "",
+   "added": "2027-01-02",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
