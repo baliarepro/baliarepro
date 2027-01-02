@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-636-m2-ocean-view-termasuk-rumah-di-balangan": {
+    id: { t: "Dijual Tanah 636 m² Ocean View Termasuk Rumah di Balangan, Bali", d: "Tanah 636 m² SHM zona pink di Balangan, view laut tanpa halangan, termasuk rumah, jalan 5 m, listrik & PDAM. Rp650 jt/are (total Rp4,134 M). WhatsApp." },
+    en: { t: "636 m² Ocean View Land with House for Sale in Balangan, Bali", d: "636 m² SHM pink-zone land in Balangan with unobstructed ocean views, house included, 5 m road, power & water. IDR 650M/are (total IDR 4.134B). WhatsApp." },
+    ru: { t: "Продажа участка 636 м² с видом на океан и домом, Баланган, Бали", d: "Участок 636 м² SHM, розовая зона, открытый вид на океан, дом включён, дорога 5 м, свет и вода. 650 млн IDR/аре (итого 4,134 млрд IDR). WhatsApp." } },
   "tanah-420-m2-disewakan-di-cemongkak-pecatu": {
     id: { t: "Disewakan Tanah 420 m² Zona Pink di Cemongkak Pecatu, Bali", d: "Tanah 420 m² disewakan di Cemongkak, Pecatu: SHM, zona pink, akses jalan 5 m, lingkungan kompleks villa. Rp45 jt/are/tahun (Rp189 jt/tahun). WhatsApp." },
     en: { t: "420 m² Pink Zone Land for Lease in Cemongkak, Pecatu, Bali", d: "420 m² land for lease in Cemongkak, Pecatu: SHM, pink zone, 5 m road access, surrounded by villa complexes. IDR 45M/are/year (IDR 189M/year). WhatsApp." },
