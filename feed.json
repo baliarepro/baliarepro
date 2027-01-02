@@ -1,7 +1,7 @@
 {
- "generated": "2027-01-02T16:05:06.282Z",
+ "generated": "2027-01-02T16:20:38.256Z",
  "source": "https://baliareproperty.com/",
- "count": 132,
+ "count": 133,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -10474,6 +10474,119 @@
     [
      "Akses jalan",
      "Lebar 5 m"
+    ],
+    [
+     "Lokasi",
+     "Diberikan saat survei"
+    ]
+   ],
+   "added": "2027-01-03",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig",
+   "url": "https://baliareproperty.com/listing/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig.html",
+   "url_en": "https://baliareproperty.com/en/listing/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig.html",
+   "type": "villa",
+   "offer": "sale",
+   "title": "Villa 2 kamar tidur fully furnished dekat Pantai Batu Belig",
+   "title_en": "Fully furnished 2-bedroom villa near Batu Belig Beach",
+   "description": "Villa 2 lantai fully furnished di lokasi strategis Batu Belig, Kuta Utara, sekitar 650 m ke Pantai Batu Belig. Tanah 130 m², bangunan 140 m², 2 kamar tidur, 2 kamar mandi, ruang keluarga, ruang makan, dapur, kolam renang pribadi, dan garasi. Freehold SHM, IMB, akses jalan 4,5 m. Cocok untuk hunian pribadi maupun investasi villa sewa.",
+   "description_en": "Fully furnished 2-storey villa in a prime Batu Belig location, North Kuta, about 650 m from Batu Belig Beach. Land 130 m², building 140 m², 2 bedrooms, 2 bathrooms, living room, dining area, kitchen, private pool and garage. Freehold SHM, IMB, 4.5 m road access. Ideal as a private home or a rental villa investment.",
+   "price": 4500000000,
+   "currency": "IDR",
+   "price_text": "Rp4,5 Miliar",
+   "price_label": "Harga (freehold)",
+   "price_lines": "Harga (freehold)",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 130,
+   "building_m2": 140,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "certificate": "SHM (freehold)",
+   "zoning": "",
+   "location": {
+    "area": "Batu Belig",
+    "district": "Kuta Utara",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Batu Belig, Kuta Utara, Kab. Badung, Bali",
+    "maps": ""
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/1.jpg?v=382d50ee",
+    "https://baliareproperty.com/img/wm/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/2.jpg?v=5a035877",
+    "https://baliareproperty.com/img/wm/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/3.jpg?v=470cee29",
+    "https://baliareproperty.com/img/wm/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/4.jpg?v=88f6acd8",
+    "https://baliareproperty.com/img/wm/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/5.jpg?v=86f60922",
+    "https://baliareproperty.com/img/wm/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/6.jpg?v=ccdd94d9",
+    "https://baliareproperty.com/img/wm/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/7.jpg?v=2d63344b",
+    "https://baliareproperty.com/img/wm/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/8.jpg?v=7d205645",
+    "https://baliareproperty.com/img/wm/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/9.jpg?v=f549bf55",
+    "https://baliareproperty.com/img/wm/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/10.jpg?v=9801f39b"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/1.jpg",
+    "https://baliareproperty.com/img/listing/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/2.jpg",
+    "https://baliareproperty.com/img/listing/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/3.jpg",
+    "https://baliareproperty.com/img/listing/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/4.jpg",
+    "https://baliareproperty.com/img/listing/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/5.jpg",
+    "https://baliareproperty.com/img/listing/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/6.jpg",
+    "https://baliareproperty.com/img/listing/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/7.jpg",
+    "https://baliareproperty.com/img/listing/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/8.jpg",
+    "https://baliareproperty.com/img/listing/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/9.jpg",
+    "https://baliareproperty.com/img/listing/villa-2-kamar-tidur-fully-furnished-dekat-pantai-batu-belig/10.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "130 m² (1,3 are)"
+    ],
+    [
+     "Luas bangunan",
+     "140 m²"
+    ],
+    [
+     "Kamar tidur",
+     "2"
+    ],
+    [
+     "Kamar mandi",
+     "2"
+    ],
+    [
+     "Kolam renang",
+     "Private pool"
+    ],
+    [
+     "Fasilitas",
+     "Ruang keluarga, ruang makan, dapur, garasi"
+    ],
+    [
+     "Furnitur",
+     "Fully furnished"
+    ],
+    [
+     "Sertifikat",
+     "SHM (freehold)"
+    ],
+    [
+     "Izin",
+     "IMB ada"
+    ],
+    [
+     "Akses jalan",
+     "Lebar 4,5 m"
     ],
     [
      "Lokasi",
