@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-420-m2-disewakan-di-cemongkak-pecatu": {
+    id: { t: "Disewakan Tanah 420 m² Zona Pink di Cemongkak Pecatu, Bali", d: "Tanah 420 m² disewakan di Cemongkak, Pecatu: SHM, zona pink, akses jalan 5 m, lingkungan kompleks villa. Rp45 jt/are/tahun (Rp189 jt/tahun). WhatsApp." },
+    en: { t: "420 m² Pink Zone Land for Lease in Cemongkak, Pecatu, Bali", d: "420 m² land for lease in Cemongkak, Pecatu: SHM, pink zone, 5 m road access, surrounded by villa complexes. IDR 45M/are/year (IDR 189M/year). WhatsApp." },
+    ru: { t: "Аренда участка 420 м², розовая зона, Чемонгкак, Пекату, Бали", d: "Участок 420 м² в аренду, Пекату: SHM, розовая зона, дорога 5 м, рядом виллы. 45 млн IDR/аре/год (189 млн IDR в год). Пишите в WhatsApp." } },
   "rumah-2-kamar-tidur-view-sawah-dijual-atau-disewakan-di-yeh-gangga": {
     id: { t: "Dijual / Disewakan Rumah 2 KT View Sawah di Yeh Gangga, Tabanan Bali", d: "Rumah 2 KT 2 KM fully furnished, view sawah & tepi sungai, dekat Pantai Yeh Gangga. Jual Rp1,5 M, leasehold 25 th Rp895 jt, sewa 2 th Rp175 jt. WhatsApp." },
     en: { t: "2-Bedroom Rice Field View House for Sale or Lease in Yeh Gangga Bali", d: "Furnished 2-bed 2-bath house, rice field & river views near Yeh Gangga Beach. Freehold IDR 1.5B, 25-yr lease IDR 895M, 2-yr rent IDR 175M. WhatsApp." },
