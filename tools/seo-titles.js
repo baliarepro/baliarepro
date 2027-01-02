@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-470-m2-los-sungai-dekat-beraban-kedungu": {
+    id: { t: "Dijual Tanah 470 m² Los Sungai Dekat Beraban & Kedungu, Tabanan Bali", d: "Tanah 470 m² (15×32 m) los sungai, zona perumahan, hadap tenggara, lingkungan villa tenang dekat Kedungu & Tanah Lot. Rp575 jt/are (Rp2,7 M). WhatsApp." },
+    en: { t: "470 m² Riverside Land for Sale near Beraban & Kedungu, Tabanan Bali", d: "470 m² (15×32 m) riverside land, residential zone, south-east facing, quiet villa area near Kedungu & Tanah Lot. IDR 575M/are (IDR 2.7B). WhatsApp." },
+    ru: { t: "Продажа участка 470 м² у реки рядом с Кедунгу, Табанан, Бали", d: "Участок 470 м² (15×32 м) у реки, жилая зона, тихий район вилл у Кедунгу и Танах Лот. 575 млн IDR/аре (2,7 млрд IDR). Пишите в WhatsApp." } },
   "tanah-ocean-view-485-dan-515-m2-zona-pariwisata-nusa-dua-selatan": {
     id: { t: "Dijual Tanah Ocean View 485 & 515 m² Zona Pariwisata Nusa Dua Bali", d: "2 kavling tanah ocean view 485 & 515 m² di Benoa, Nusa Dua: SHM, zona pariwisata, jalan 6 m, PDAM, dekat hotel bintang 5. Rp1,2 M/are nego. WhatsApp." },
     en: { t: "Ocean View Land 485 & 515 m² in Tourism Zone for Sale, Nusa Dua Bali", d: "2 ocean view plots of 485 & 515 m² in Benoa, Nusa Dua: SHM, tourism zone, 6 m road, mains water, near 5-star hotels. IDR 1.2B/are, negotiable. WhatsApp." },
