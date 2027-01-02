@@ -1,7 +1,7 @@
 {
- "generated": "2027-01-02T08:32:09.971Z",
+ "generated": "2027-01-02T08:45:14.455Z",
  "source": "https://baliareproperty.com/",
- "count": 126,
+ "count": 127,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -4064,7 +4064,7 @@
      "Benoa, Nusa Dua, Kuta Selatan"
     ]
    ],
-   "added": "",
+   "added": "2027-01-02",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -6116,6 +6116,93 @@
     ]
    ],
    "added": "2026-12-08",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-470-m2-los-sungai-dekat-beraban-kedungu",
+   "url": "https://baliareproperty.com/listing/tanah-470-m2-los-sungai-dekat-beraban-kedungu.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-470-m2-los-sungai-dekat-beraban-kedungu.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-470-m2-los-sungai-dekat-beraban-kedungu.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 470 m² los sungai dekat Beraban & Kedungu, Tabanan",
+   "title_en": "470 m² riverside land near Beraban & Kedungu, Tabanan",
+   "description": "Lahan eksklusif 470 m² (4,7 are) los sungai di lingkungan villa yang tenang, dekat akses Beraban, Kedungu, dan Tanah Lot, Tabanan. Dimensi 15 × 32 m, zona perumahan (kuning), hadap tenggara, siap dibangun. Dikelilingi sawah dan pepohonan hijau dengan sungai di belakang lahan.",
+   "description_en": "Exclusive 470 m² (4.7 are) riverside plot in a quiet villa neighbourhood, close to Beraban, Kedungu and Tanah Lot, Tabanan. 15 × 32 m, residential (yellow) zone, south-east facing, ready to build. Surrounded by rice fields and greenery with the river behind the plot.",
+   "price": 2702500000,
+   "currency": "IDR",
+   "price_text": "Rp2,7025 Miliar",
+   "price_label": "Total 470 m²",
+   "price_lines": "Harga per are | Total 470 m²",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 470,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "",
+   "zoning": "Perumahan (kuning)",
+   "location": {
+    "area": "Beraban",
+    "district": "Kediri",
+    "regency": "Tabanan",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Beraban, Kediri, Kab. Tabanan, Bali",
+    "maps": "https://maps.app.goo.gl/4QkFiyxHoWGQKw477"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-470-m2-los-sungai-dekat-beraban-kedungu/1.jpg?v=9e55bab2",
+    "https://baliareproperty.com/img/wm/tanah-470-m2-los-sungai-dekat-beraban-kedungu/2.jpg?v=68297cc7",
+    "https://baliareproperty.com/img/wm/tanah-470-m2-los-sungai-dekat-beraban-kedungu/3.jpg?v=4100f54e",
+    "https://baliareproperty.com/img/wm/tanah-470-m2-los-sungai-dekat-beraban-kedungu/4.jpg?v=842a9ecc",
+    "https://baliareproperty.com/img/wm/tanah-470-m2-los-sungai-dekat-beraban-kedungu/5.jpg?v=5b84ea9b"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/tanah-470-m2-los-sungai-dekat-beraban-kedungu/1.jpg",
+    "https://baliareproperty.com/img/listing/tanah-470-m2-los-sungai-dekat-beraban-kedungu/2.jpg",
+    "https://baliareproperty.com/img/listing/tanah-470-m2-los-sungai-dekat-beraban-kedungu/3.jpg",
+    "https://baliareproperty.com/img/listing/tanah-470-m2-los-sungai-dekat-beraban-kedungu/4.jpg",
+    "https://baliareproperty.com/img/listing/tanah-470-m2-los-sungai-dekat-beraban-kedungu/5.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "470 m² (4,7 are)"
+    ],
+    [
+     "Dimensi",
+     "15 × 32 m"
+    ],
+    [
+     "Zona",
+     "Perumahan (kuning)"
+    ],
+    [
+     "Hadap",
+     "Tenggara"
+    ],
+    [
+     "View",
+     "Los sungai, sawah"
+    ],
+    [
+     "Lingkungan",
+     "Villa, tenang"
+    ],
+    [
+     "Lokasi",
+     "Dekat Beraban, Kedungu & Tanah Lot, Tabanan"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
