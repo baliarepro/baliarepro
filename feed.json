@@ -1,7 +1,7 @@
 {
- "generated": "2027-01-02T15:51:00.537Z",
+ "generated": "2027-01-02T16:05:06.282Z",
  "source": "https://baliareproperty.com/",
- "count": 131,
+ "count": 132,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -5739,7 +5739,7 @@
      "Diberikan saat survei"
     ]
    ],
-   "added": "",
+   "added": "2027-01-02",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -10364,6 +10364,123 @@
     ]
    ],
    "added": "2026-12-31",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan",
+   "url": "https://baliareproperty.com/listing/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan.html",
+   "url_en": "https://baliareproperty.com/en/listing/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan.html",
+   "type": "villa",
+   "offer": "sale",
+   "title": "Villa 3 kamar tidur fully furnished di Kesambi, Kerobokan",
+   "title_en": "Fully furnished 3-bedroom villa in Kesambi, Kerobokan",
+   "description": "Villa 2 lantai fully furnished dan siap huni di Kesambi, Kerobokan, Kuta Utara. Tanah 160 m², 3 kamar tidur, 3 kamar mandi, ruang keluarga, dapur dengan meja bar, kolam renang pribadi, dan parkir mobil. Freehold SHM, zona perumahan (kuning), akses jalan 5 m, SLF dalam proses. Cocok untuk hunian pribadi maupun investasi villa sewa.",
+   "description_en": "Fully furnished, move-in ready 2-storey villa in Kesambi, Kerobokan, North Kuta. Land 160 m², 3 bedrooms, 3 bathrooms, living room, kitchen with breakfast bar, private pool and car parking. Freehold SHM, residential (yellow) zone, 5 m road access, SLF in process. Suitable as a private home or a rental villa investment.",
+   "price": 3200000000,
+   "currency": "IDR",
+   "price_text": "Rp3,2 Miliar",
+   "price_label": "Harga (freehold)",
+   "price_lines": "Harga (freehold)",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 160,
+   "building_m2": null,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "certificate": "SHM (freehold)",
+   "zoning": "Perumahan (kuning)",
+   "location": {
+    "area": "Kesambi, Kerobokan",
+    "district": "Kuta Utara",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Kesambi, Kerobokan, Kuta Utara, Kab. Badung, Bali",
+    "maps": ""
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/1.jpg?v=25060d6f",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/2.jpg?v=80f7293f",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/3.jpg?v=18407088",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/4.jpg?v=b5a5167b",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/5.jpg?v=670830fa",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/6.jpg?v=0844b358",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/7.jpg?v=80111ee3",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/8.jpg?v=0896100e",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/9.jpg?v=1d786253",
+    "https://baliareproperty.com/img/wm/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/10.jpg?v=67023fed"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/1.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/2.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/3.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/4.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/5.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/6.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/7.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/8.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/9.jpg",
+    "https://baliareproperty.com/img/listing/villa-3-kamar-tidur-fully-furnished-di-kesambi-kerobokan/10.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "160 m²"
+    ],
+    [
+     "Bangunan",
+     "2 lantai"
+    ],
+    [
+     "Kamar tidur",
+     "3"
+    ],
+    [
+     "Kamar mandi",
+     "3"
+    ],
+    [
+     "Kolam renang",
+     "Private pool"
+    ],
+    [
+     "Fasilitas",
+     "Ruang keluarga, dapur, parkir mobil"
+    ],
+    [
+     "Furnitur",
+     "Fully furnished"
+    ],
+    [
+     "Sertifikat",
+     "SHM (freehold)"
+    ],
+    [
+     "Zona",
+     "Perumahan (kuning)"
+    ],
+    [
+     "Izin",
+     "SLF dalam proses"
+    ],
+    [
+     "Akses jalan",
+     "Lebar 5 m"
+    ],
+    [
+     "Lokasi",
+     "Diberikan saat survei"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
