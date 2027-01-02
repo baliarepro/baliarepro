@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-ocean-view-485-dan-515-m2-zona-pariwisata-nusa-dua-selatan": {
+    id: { t: "Dijual Tanah Ocean View 485 & 515 m² Zona Pariwisata Nusa Dua Bali", d: "2 kavling tanah ocean view 485 & 515 m² di Benoa, Nusa Dua: SHM, zona pariwisata, jalan 6 m, PDAM, dekat hotel bintang 5. Rp1,2 M/are nego. WhatsApp." },
+    en: { t: "Ocean View Land 485 & 515 m² in Tourism Zone for Sale, Nusa Dua Bali", d: "2 ocean view plots of 485 & 515 m² in Benoa, Nusa Dua: SHM, tourism zone, 6 m road, mains water, near 5-star hotels. IDR 1.2B/are, negotiable. WhatsApp." },
+    ru: { t: "Продажа участков 485 и 515 м² с видом на океан, Нуса Дуа, Бали", d: "2 участка с видом на океан в Беноа, Нуса Дуа: SHM, туристическая зона, дорога 6 м, водопровод, у 5* отелей. 1,2 млрд IDR/аре, торг. WhatsApp." } },
   "tanah-11360-m2-zona-perdagangan-dekat-pelabuhan-pengambengan": {
     id: { t: "Dijual Tanah 1,1 Ha Zona Perdagangan Dekat Pelabuhan Pengambengan Bali", d: "Tanah 11.360 m² SHM zona perdagangan & jasa dekat Pelabuhan Pengambengan, Jembrana: muka jalan 56 m, cocok industri/gudang. Rp50 jt/are (Rp5,68 M). WhatsApp." },
     en: { t: "1.1 Ha Commercial Land for Sale near Pengambengan Port, Jembrana Bali", d: "11,360 m² SHM trade & services zone land near Pengambengan Port, Jembrana: 56 m frontage, ideal for industry/warehouse. IDR 50M/are (IDR 5.68B). WhatsApp." },
