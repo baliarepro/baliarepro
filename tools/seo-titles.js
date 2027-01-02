@@ -7,6 +7,10 @@ module.exports = {
     id: { t: "Dijual Villa 4 Kamar Tidur Ocean View Rooftop 360° di Ungasan Bali", d: "Villa modern 4 KT, bangunan 716 m², tanah 570 m², rooftop 360° view laut & GWK, kolam, home cinema, garasi 2 mobil, full furnished. Rp15,5 M. Info via WhatsApp." },
     en: { t: "4-Bedroom Ocean-View Villa with 360° Rooftop for Sale in Ungasan, Bali", d: "Modern 4-bed villa, 716 m² building, 570 m² land, 360° rooftop with ocean & GWK views, pool, home cinema, 2-car garage, furnished. IDR 15.5B. WhatsApp us." },
     ru: { t: "Продажа виллы с 4 спальнями и руфтопом 360° в Унгасане, Бали", d: "Вилла 4 спальни, дом 716 м², участок 570 м², руфтоп 360° с видом на океан и GWK, бассейн, кинотеатр, гараж, мебель. 15,5 млрд IDR. Пишите в WhatsApp." } },
+  "tanah-1500-m2-ocean-view-zona-pariwisata-dekat-golf-pandawa": {
+    id: { t: "Dijual Tanah 1.500 m² Ocean View Zona Pink Dekat Golf Pandawa Bali", d: "Tanah 1.500 m² SHM zona pariwisata dengan view laut dekat Golf Pandawa, Kuta Selatan: 3 sisi jalan 5 m, cocok villa/resort. Rp785 jt/are (Rp11,775 M). WhatsApp." },
+    en: { t: "1,500 m² Ocean View Pink Zone Land for Sale near Pandawa Golf, Bali", d: "1,500 m² SHM tourism-zone land with ocean views near Pandawa Golf, South Kuta: 5 m roads on 3 sides, ideal for villas. IDR 785M/are (IDR 11.775B). WhatsApp." },
+    ru: { t: "Продажа участка 1 500 м² с видом на океан у гольфа Пандава, Бали", d: "Участок 1 500 м² SHM, туристическая зона, вид на океан, дороги с 3 сторон, под виллы. 785 млн IDR/аре (11,775 млрд IDR). Пишите в WhatsApp." } },
   "villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu": {
     id: { t: "Dijual Villa Leasehold 2 KT Private Pool Dekat Pantai Dreamland Bali", d: "4 unit villa 2 KT private pool, 2 menit ke Pantai Dreamland, Pecatu. Leasehold s.d. 2050 mulai Rp3 M, paket 4 villa Rp10,85 M, sewa Rp345 jt/th. WhatsApp." },
     en: { t: "Leasehold 2-Bedroom Pool Villas for Sale near Dreamland Beach, Bali", d: "4 two-bed pool villas 2 min from Dreamland Beach, Pecatu. Leasehold to 2050 from IDR 3B, 4-villa package IDR 10.85B, rent IDR 345M/yr. WhatsApp." },
