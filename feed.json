@@ -1,7 +1,7 @@
 {
- "generated": "2027-01-02T08:45:14.455Z",
+ "generated": "2027-01-02T10:08:22.710Z",
  "source": "https://baliareproperty.com/",
- "count": 127,
+ "count": 128,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -6202,7 +6202,7 @@
      "Dekat Beraban, Kedungu & Tanah Lot, Tabanan"
     ]
    ],
-   "added": "",
+   "added": "2027-01-02",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -8318,6 +8318,111 @@
     ]
    ],
    "added": "2026-12-31",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu",
+   "url": "https://baliareproperty.com/listing/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu.html",
+   "url_en": "https://baliareproperty.com/en/listing/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu.html",
+   "type": "villa",
+   "offer": "leasehold",
+   "title": "Villa leasehold 2 kamar tidur (4 unit) dekat Pantai Dreamland, Pecatu",
+   "title_en": "Leasehold 2-bedroom villas (4 units) near Dreamland Beach, Pecatu",
+   "description": "4 unit villa 2 kamar tidur dengan kolam renang pribadi di kawasan tenang dekat Pantai Dreamland, Pecatu, Kuta Selatan — sekitar 2 menit ke pantai. Tanah ±104–114 m², bangunan 96–139 m². Villa A dan D fully furnished (D dengan view laut dan sunset), villa B dan C bisa dibeli belum selesai atau diselesaikan. Leasehold sampai 2050 (±24 tahun), opsi 49 tahun sampai 2075, bisa beli per unit atau paket 4 villa. Juga bisa disewa 3, 6, atau 12 bulan.",
+   "description_en": "4 two-bedroom villas with private pools in a quiet area near Dreamland Beach, Pecatu, South Kuta — about 2 minutes to the beach. Land ±104–114 m², buildings 96–139 m². Villas A and D are fully furnished (D with ocean and sunset views); villas B and C can be bought unfinished or completed. Leasehold until 2050 (±24 years), 49-year option until 2075; buy a single unit or all 4 as a package. Also available for 3, 6 or 12-month rental.",
+   "price": 3000000000,
+   "currency": "IDR",
+   "price_text": "Rp3 Miliar",
+   "price_label": "Leasehold s.d. 2050 (±24 th), mulai",
+   "price_lines": "Villa A (furnished) · s.d. 2050 | Villa B · s.d. 2050 | Villa D (furnished, view laut) · s.d. 2050 | Leasehold 49 tahun (s.d. 2075) | Paket 4 villa · s.d. 2050 | Sewa per tahun | Leasehold s.d. 2050 (±24 th), mulai",
+   "price_usd": null,
+   "lease_years": 24,
+   "land_m2": 104,
+   "building_m2": 96,
+   "bedrooms": 2,
+   "bathrooms": null,
+   "certificate": "",
+   "zoning": "",
+   "location": {
+    "area": "Pecatu",
+    "district": "Kuta Selatan",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Pecatu, Kuta Selatan, Kab. Badung, Bali",
+    "maps": ""
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/1.jpg?v=3f8d8420",
+    "https://baliareproperty.com/img/wm/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/2.jpg?v=5c33baa2",
+    "https://baliareproperty.com/img/wm/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/3.jpg?v=688dd943",
+    "https://baliareproperty.com/img/wm/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/4.jpg?v=eb4d6de8",
+    "https://baliareproperty.com/img/wm/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/5.jpg?v=9d0f0c0d",
+    "https://baliareproperty.com/img/wm/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/6.jpg?v=6adb800c",
+    "https://baliareproperty.com/img/wm/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/7.jpg?v=c488b60c",
+    "https://baliareproperty.com/img/wm/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/8.jpg?v=cbfa9c66",
+    "https://baliareproperty.com/img/wm/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/9.jpg?v=84206f16",
+    "https://baliareproperty.com/img/wm/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/10.jpg?v=ad50af69"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/1.jpg",
+    "https://baliareproperty.com/img/listing/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/2.jpg",
+    "https://baliareproperty.com/img/listing/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/3.jpg",
+    "https://baliareproperty.com/img/listing/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/4.jpg",
+    "https://baliareproperty.com/img/listing/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/5.jpg",
+    "https://baliareproperty.com/img/listing/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/6.jpg",
+    "https://baliareproperty.com/img/listing/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/7.jpg",
+    "https://baliareproperty.com/img/listing/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/8.jpg",
+    "https://baliareproperty.com/img/listing/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/9.jpg",
+    "https://baliareproperty.com/img/listing/villa-leasehold-2-kamar-tidur-4-unit-dekat-pantai-dreamland-pecatu/10.jpg"
+   ],
+   "specs": [
+    [
+     "Jumlah unit",
+     "4 villa (A, B, C, D)"
+    ],
+    [
+     "Kamar tidur",
+     "2 per villa"
+    ],
+    [
+     "Luas tanah",
+     "±104–114 m² per villa"
+    ],
+    [
+     "Luas bangunan",
+     "96 m² (A, C) · 139,2 m² (B, D)"
+    ],
+    [
+     "Kolam renang",
+     "Private pool"
+    ],
+    [
+     "Kondisi",
+     "A & D fully furnished · B & C belum selesai"
+    ],
+    [
+     "Kepemilikan",
+     "Leasehold s.d. 2050, opsi s.d. 2075"
+    ],
+    [
+     "Sewa",
+     "3 bln Rp95 jt · 6 bln Rp190 jt · 12 bln Rp345 jt"
+    ],
+    [
+     "Lokasi",
+     "Diberikan saat survei"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
