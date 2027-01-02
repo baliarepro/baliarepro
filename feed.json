@@ -1,7 +1,7 @@
 {
- "generated": "2027-01-02T11:26:22.412Z",
+ "generated": "2027-01-02T15:51:00.537Z",
  "source": "https://baliareproperty.com/",
- "count": 130,
+ "count": 131,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -3209,7 +3209,7 @@
      "Dekat Pantai Nunggalan, Pecatu, Kuta Selatan"
     ]
    ],
-   "added": "",
+   "added": "2027-01-02",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -5661,6 +5661,85 @@
     ]
    ],
    "added": "2026-12-20",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-300-m2-termasuk-villa-lama-di-pengubengan-kauh-kerobokan",
+   "url": "https://baliareproperty.com/listing/tanah-300-m2-termasuk-villa-lama-di-pengubengan-kauh-kerobokan.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-300-m2-termasuk-villa-lama-di-pengubengan-kauh-kerobokan.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-300-m2-termasuk-villa-lama-di-pengubengan-kauh-kerobokan.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 300 m² termasuk villa lama di Pengubengan Kauh, Kerobokan",
+   "title_en": "300 m² land with old villa included in Pengubengan Kauh, Kerobokan",
+   "description": "Tanah 300 m² (3 are) di Pengubengan Kauh, Kerobokan, Kuta Utara, dijual dengan harga nilai tanah. Sudah ada villa lama 2 lantai di atasnya yang ikut dijual — bisa direnovasi atau dibangun ulang. Akses jalan 4 m, sekitar 50 m dari jalan utama.",
+   "description_en": "300 m² (3 are) of land in Pengubengan Kauh, Kerobokan, North Kuta, offered at land value. The existing 2-storey old villa is included in the sale — renovate it or rebuild. 4 m road access, about 50 m from the main road.",
+   "price": 3000000000,
+   "currency": "IDR",
+   "price_text": "Rp3 Miliar",
+   "price_label": "Total 300 m² (termasuk villa lama)",
+   "price_lines": "Setara per are | Total 300 m² (termasuk villa lama)",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 300,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "",
+   "zoning": "",
+   "location": {
+    "area": "Kerobokan",
+    "district": "Kuta Utara",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Kerobokan, Kuta Utara, Kab. Badung, Bali",
+    "maps": ""
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-300-m2-termasuk-villa-lama-di-pengubengan-kauh-kerobokan/1.jpg?v=487fdd13",
+    "https://baliareproperty.com/img/wm/tanah-300-m2-termasuk-villa-lama-di-pengubengan-kauh-kerobokan/2.jpg?v=7354de3b",
+    "https://baliareproperty.com/img/wm/tanah-300-m2-termasuk-villa-lama-di-pengubengan-kauh-kerobokan/3.jpg?v=a62cce00"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/tanah-300-m2-termasuk-villa-lama-di-pengubengan-kauh-kerobokan/1.jpg",
+    "https://baliareproperty.com/img/listing/tanah-300-m2-termasuk-villa-lama-di-pengubengan-kauh-kerobokan/2.jpg",
+    "https://baliareproperty.com/img/listing/tanah-300-m2-termasuk-villa-lama-di-pengubengan-kauh-kerobokan/3.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "300 m² (3 are)"
+    ],
+    [
+     "Bangunan",
+     "Villa lama 2 lantai (ikut dijual)"
+    ],
+    [
+     "Izin",
+     "IMB ada"
+    ],
+    [
+     "Akses jalan",
+     "Lebar 4 m"
+    ],
+    [
+     "Jarak ke jalan utama",
+     "±50 m"
+    ],
+    [
+     "Lokasi",
+     "Diberikan saat survei"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
