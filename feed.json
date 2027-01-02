@@ -1,7 +1,7 @@
 {
- "generated": "2027-01-02T11:11:41.421Z",
+ "generated": "2027-01-02T11:26:22.412Z",
  "source": "https://baliareproperty.com/",
- "count": 129,
+ "count": 130,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -3141,6 +3141,85 @@
    }
   },
   {
+   "id": "tanah-253-m2-zona-pariwisata-dekat-pantai-nunggalan-pecatu",
+   "url": "https://baliareproperty.com/listing/tanah-253-m2-zona-pariwisata-dekat-pantai-nunggalan-pecatu.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-253-m2-zona-pariwisata-dekat-pantai-nunggalan-pecatu.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-253-m2-zona-pariwisata-dekat-pantai-nunggalan-pecatu.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 253 m² zona pariwisata dekat Pantai Nunggalan, Pecatu",
+   "title_en": "253 m² tourism-zone land near Nunggalan Beach, Pecatu",
+   "description": "Tanah kosong 253 m² (2,53 are) di lokasi strategis dekat Pantai Nunggalan, Pecatu, Kuta Selatan. Zona pariwisata (ITR pariwisata), sertifikat HGB, akses jalan 4 m. Cocok untuk pembangunan villa atau investasi properti. Harga nett.",
+   "description_en": "253 m² (2.53 are) vacant land in a strategic spot near Nunggalan Beach, Pecatu, South Kuta. Tourism zone (ITR), HGB (right to build) certificate, 4 m road access. Suitable for villa development or property investment. Nett price.",
+   "price": 3036000000,
+   "currency": "IDR",
+   "price_text": "Rp3,036 Miliar",
+   "price_label": "Total 253 m² (nett)",
+   "price_lines": "Harga per are (nett) | Total 253 m² (nett)",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 253,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "HGB (Hak Guna Bangunan)",
+   "zoning": "Pariwisata (ITR)",
+   "location": {
+    "area": "Nunggalan",
+    "district": "Pecatu",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Nunggalan, Pecatu, Kab. Badung, Bali",
+    "maps": "https://maps.app.goo.gl/9iPdcjWnac9PJ4rq9"
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-253-m2-zona-pariwisata-dekat-pantai-nunggalan-pecatu/1.jpg?v=515b8b21",
+    "https://baliareproperty.com/img/wm/tanah-253-m2-zona-pariwisata-dekat-pantai-nunggalan-pecatu/2.jpg?v=18a9db5f",
+    "https://baliareproperty.com/img/wm/tanah-253-m2-zona-pariwisata-dekat-pantai-nunggalan-pecatu/3.jpg?v=f4a30ddf"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/tanah-253-m2-zona-pariwisata-dekat-pantai-nunggalan-pecatu/1.jpg",
+    "https://baliareproperty.com/img/listing/tanah-253-m2-zona-pariwisata-dekat-pantai-nunggalan-pecatu/2.jpg",
+    "https://baliareproperty.com/img/listing/tanah-253-m2-zona-pariwisata-dekat-pantai-nunggalan-pecatu/3.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "253 m² (2,53 are)"
+    ],
+    [
+     "Dimensi",
+     "±11–12 × 22 m"
+    ],
+    [
+     "Sertifikat",
+     "HGB (Hak Guna Bangunan)"
+    ],
+    [
+     "Zona",
+     "Pariwisata (ITR)"
+    ],
+    [
+     "Akses jalan",
+     "Lebar 4 m"
+    ],
+    [
+     "Lokasi",
+     "Dekat Pantai Nunggalan, Pecatu, Kuta Selatan"
+    ]
+   ],
+   "added": "",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
    "id": "tanah-6000-m2-zona-pariwisata-dekat-bulgari-pecatu",
    "url": "https://baliareproperty.com/listing/tanah-6000-m2-zona-pariwisata-dekat-bulgari-pecatu.html",
    "url_en": "https://baliareproperty.com/en/listing/tanah-6000-m2-zona-pariwisata-dekat-bulgari-pecatu.html",
@@ -4145,7 +4224,7 @@
      "Dekat Golf Pandawa, Kuta Selatan"
     ]
    ],
-   "added": "",
+   "added": "2027-01-02",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
