@@ -1,7 +1,7 @@
 {
- "generated": "2027-01-02T05:56:05.012Z",
+ "generated": "2027-01-02T07:17:43.244Z",
  "source": "https://baliareproperty.com/",
- "count": 123,
+ "count": 124,
  "listings": [
   {
    "id": "tanah-6000-m2-dekat-pantai-balangan",
@@ -188,6 +188,93 @@
     ]
    ],
    "added": "2026-11-04",
+   "price_drop": "",
+   "agent": {
+    "name": "Bagoes – Bali Are Property",
+    "phone": "+62812868080",
+    "whatsapp": "https://wa.me/62812868080",
+    "email": "",
+    "office": "Jl. Sedap Malam No.18, Sanur Kaja, Denpasar Selatan 80237"
+   }
+  },
+  {
+   "id": "tanah-636-m2-ocean-view-termasuk-rumah-di-balangan",
+   "url": "https://baliareproperty.com/listing/tanah-636-m2-ocean-view-termasuk-rumah-di-balangan.html",
+   "url_en": "https://baliareproperty.com/en/listing/tanah-636-m2-ocean-view-termasuk-rumah-di-balangan.html",
+   "url_ru": "https://baliareproperty.com/ru/listing/tanah-636-m2-ocean-view-termasuk-rumah-di-balangan.html",
+   "type": "land",
+   "offer": "sale",
+   "title": "Tanah 636 m² ocean view termasuk rumah di Balangan",
+   "title_en": "636 m² ocean view land with house included in Balangan",
+   "description": "Tanah 636 m² (6,36 are) freehold SHM dengan pemandangan laut lepas di Balangan, Kuta Selatan, sudah termasuk rumah di atasnya. Zona pink, akses jalan 5 m, listrik dan PDAM tersedia. Sekitar 10 menit ke Pantai Balangan, 15 menit ke Bingin, dan 30 menit ke Uluwatu. Potensial untuk hunian maupun pengembangan villa investasi.",
+   "description_en": "636 m² (6.36 are) freehold SHM land with unobstructed ocean views in Balangan, South Kuta, with the existing house included. Pink zone, 5 m road access, electricity and mains water available. About 10 minutes to Balangan Beach, 15 minutes to Bingin and 30 minutes to Uluwatu. Great potential for a home or villa investment development.",
+   "price": 4134000000,
+   "currency": "IDR",
+   "price_text": "Rp4,134 Miliar",
+   "price_label": "Total 636 m²",
+   "price_lines": "Harga per are | Total 636 m²",
+   "price_usd": null,
+   "lease_years": null,
+   "land_m2": 636,
+   "building_m2": null,
+   "bedrooms": null,
+   "bathrooms": null,
+   "certificate": "SHM (freehold)",
+   "zoning": "Pink",
+   "location": {
+    "area": "Balangan",
+    "district": "Kuta Selatan",
+    "regency": "Badung",
+    "province": "Bali",
+    "country": "ID",
+    "address": "Balangan, Kuta Selatan, Kab. Badung, Bali",
+    "maps": ""
+   },
+   "images": [
+    "https://baliareproperty.com/img/wm/tanah-636-m2-ocean-view-termasuk-rumah-di-balangan/1.jpg?v=d8515e4e",
+    "https://baliareproperty.com/img/wm/tanah-636-m2-ocean-view-termasuk-rumah-di-balangan/2.jpg?v=fdf96f08",
+    "https://baliareproperty.com/img/wm/tanah-636-m2-ocean-view-termasuk-rumah-di-balangan/3.jpg?v=24b6e536"
+   ],
+   "images_clean": [
+    "https://baliareproperty.com/img/listing/tanah-636-m2-ocean-view-termasuk-rumah-di-balangan/1.jpg",
+    "https://baliareproperty.com/img/listing/tanah-636-m2-ocean-view-termasuk-rumah-di-balangan/2.jpg",
+    "https://baliareproperty.com/img/listing/tanah-636-m2-ocean-view-termasuk-rumah-di-balangan/3.jpg"
+   ],
+   "specs": [
+    [
+     "Luas tanah",
+     "636 m² (6,36 are)"
+    ],
+    [
+     "Sertifikat",
+     "SHM (freehold)"
+    ],
+    [
+     "Zona",
+     "Pink"
+    ],
+    [
+     "Bangunan",
+     "Rumah (termasuk dalam harga)"
+    ],
+    [
+     "Akses jalan",
+     "Lebar 5 m"
+    ],
+    [
+     "Utilitas",
+     "Listrik & PDAM"
+    ],
+    [
+     "View",
+     "Ocean view tanpa halangan"
+    ],
+    [
+     "Lokasi",
+     "Diberikan saat survei"
+    ]
+   ],
+   "added": "",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
@@ -3043,7 +3130,7 @@
      "Cemongkak, Pecatu, Kuta Selatan"
     ]
    ],
-   "added": "",
+   "added": "2027-01-02",
    "price_drop": "",
    "agent": {
     "name": "Bagoes – Bali Are Property",
